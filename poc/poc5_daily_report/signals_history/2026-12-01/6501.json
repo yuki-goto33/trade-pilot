@@ -1,0 +1,230 @@
+{
+  "code": "6501",
+  "name": "日立製作所",
+  "generated_at": "2026-12-01T19:53:52+09:00",
+  "price_as_of": "2026-12-01",
+  "signal": {
+    "signal": "hold",
+    "confidence": 65,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 60,
+    "reasons": [
+      {
+        "reason": "直近（2026-11-25）に同一銘柄への買シグナルを発行しており、その継続監視のため、本ルールに基づき新規の買シグナルは発行しない。",
+        "evidence": "reference.recent_buy"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家は、堅調な業績成長、新規事業展開、株主還元姿勢、および良好なマクロ環境（製造業PMI拡大）を根拠に強気の見解を示している。",
+        "evidence": "fundamental_view.stance=bullish (strength=80), fundamental_view.points[0], fundamental_view.points[1], fundamental_view.points[2], fundamental_view.points[3]"
+      },
+      {
+        "reason": "テクニカル専門家も、5日線と25日線のゴールデンクロス形成、MACDの好転、米国ADRの大幅高、市場の強気地合いを背景に強い上昇モメンタムを指摘している。",
+        "evidence": "technical_view.stance=bullish (strength=85), technical_view.points[0], technical_view.points[1], technical_view.points[2], technical_view.points[3]"
+      },
+      {
+        "reason": "両専門家ともに強気の見解を示しているが、このような「両者強気」の状況での新規買いシグナルは、過去のバックテストで材料織り込み済みと判断されパフォーマンスが悪化する傾向にあるため、本ルールに基づきholdとする。",
+        "evidence": "統合判断のルール1"
+      }
+    ],
+    "risks": [
+      "PERが30倍を超えており、市場の期待値が高い水準にあるため、今後の業績進捗に下振れがあった場合、調整リスクがある。",
+      "次回の日銀金融政策決定会合（2026-12-17〜2026-12-18）が保有期間に含まれており、金融政策に関する市場の動向が株価に影響を与える可能性がある。",
+      "直近の取引日（12月1日）に一時的な下落が見られており、短期的な調整や利益確定売りが続く可能性がある。",
+      "日本公庫の中小企業景況調査で中小企業のコスト圧迫が継続しており、サプライチェーン上の潜在的なリスクとなる可能性がある。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 65,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 60,\n \"reasons\": [\n  {\n   \"reason\": \"直近（2026-11-25）に同一銘柄への買シグナルを発行しており、その継続監視のため、本ルールに基づき新規の買シグナルは発行しない。\",\n   \"evidence\": \"reference.recent_buy\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家は、堅調な業績成長、新規事業展開、株主還元姿勢、および良好なマクロ環境（製造業PMI拡大）を根拠に強気の見解を示している。\",\n   \"evidence\": \"fundamental_view.stance=bullish (strength=80), fundamental_view.points[0], fundamental_view.points[1], fundamental_view.points[2], fundamental_view.points[3]\"\n  },\n  {\n   \"reason\": \"テクニカル専門家も、5日線と25日線のゴールデンクロス形成、MACDの好転、米国ADRの大幅高、市場の強気地合いを背景に強い上昇モメンタムを指摘している。\",\n   \"evidence\": \"technical_view.stance=bullish (strength=85), technical_view.points[0], technical_view.points[1], technical_view.points[2], technical_view.points[3]\"\n  },\n  {\n   \"reason\": \"両専門家ともに強気の見解を示しているが、このような「両者強気」の状況での新規買いシグナルは、過去のバックテストで材料織り込み済みと判断されパフォーマンスが悪化する傾向にあるため、本ルールに基づきholdとする。\",\n   \"evidence\": \"統合判断のルール1\"\n  }\n ],\n \"risks\": [\n  \"PERが30倍を超えており、市場の期待値が高い水準にあるため、今後の業績進捗に下振れがあった場合、調整リスクがある。\",\n  \"次回の日銀金融政策決定会合（2026-12-17〜2026-12-18）が保有期間に含まれており、金融政策に関する市場の動向が株価に影響を与える可能性がある。\",\n  \"直近の取引日（12月1日）に一時的な下落が見られており、短期的な調整や利益確定売りが続く可能性がある。\",\n  \"日本公庫の中小企業景況調査で中小企業のコスト圧迫が継続しており、サプライチェーン上の潜在的なリスクとなる可能性がある。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 85,
+      "summary": "日立製作所の株価は移動平均線のゴールデンクロスとMACDの好転により上昇トレンドに転換しており、前夜の米国ADRも大幅高で短期的な上昇モメンタムが強いと見られます。",
+      "points": [
+        {
+          "point": "5日移動平均線が25日移動平均線を上回り「ゴールデンクロス」を形成しており、明確な上昇トレンドを示唆しています。",
+          "evidence": "price_technical.sma5_vs_sma25='golden(5日線が25日線の上)'"
+        },
+        {
+          "point": "MACDがシグナルラインを上回り、ヒストグラムもプラス圏で拡大していることから、買い圧力が強い状況です。",
+          "evidence": "price_technical.macd=-37.32, price_technical.macd_signal=-128.17, price_technical.macd_histogram=90.85"
+        },
+        {
+          "point": "前夜のNY市場で日立製作所のADRが5%以上上昇しており、本日の取引開始に向けて強い買いが期待されます。",
+          "evidence": "us_overnight.adr.change_1d_pct=5.51"
+        },
+        {
+          "point": "市場全体の地合いもTOPIXが25日線を上回り「uptrend」と判定されており、株価の上昇を後押しする環境です。",
+          "evidence": "macro.market_regime.market_regime='uptrend'"
+        },
+        {
+          "point": "直近60営業日でTOPIXに対する相対騰落率がプラスであり、市場平均を上回るパフォーマンスを見せています。",
+          "evidence": "price_technical.trend_60d.relative_to_topix_60d_pct=3.98"
+        }
+      ],
+      "cautions": [
+        "直近の取引日（12月1日）には-2.5%の下落となっており、短期的な調整が入る可能性も考慮する必要があります。",
+        "前夜のADR高は寄り付きである程度織り込まれる可能性があり、その後の値動きには注意が必要です。",
+        "RSI14が58.6と過熱感は低いものの、短期間で急騰した反動で一時的に利益確定売りが出る可能性があります。"
+      ],
+      "key_levels": {
+        "support": 5204.2,
+        "resistance": 5510.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 80,
+      "summary": "堅調な業績トレンドに加え、製造業向け新サービスの展開や事業再編、自己株式取得など複数の好材料が直近で確認されており、マクロ環境も日立製作所の事業を後押ししています。",
+      "points": [
+        {
+          "point": "年次および直近四半期で堅調な業績成長トレンドが継続しており、2026年3月期も増収増益計画です。",
+          "evidence": "fundamentals.earnings_trend.annual[0].revenue_oku_jpy=105868, fundamentals.earnings_trend.annual[0].operating_income_oku_jpy=11993, fundamentals.earnings_trend.annual[0].net_income_oku_jpy=8024, fundamentals.earnings_trend.quarterly[0].revenue_oku_jpy=29044, fundamentals.earnings_trend.quarterly[0].operating_income_oku_jpy=3490, fundamentals.earnings_trend.quarterly[0].net_income_oku_jpy=2272"
+        },
+        {
+          "point": "直近のニュースとして、製造業向けに「設計製造ナレッジプラットフォーム」の提供開始や、ビル・電力・空調の3社統合による新会社設立など、事業成長と効率化に繋がる複数のポジティブな材料が確認されています。",
+          "evidence": "news.headlines[1].title=\"日立製作所－4日ぶり反落 製造業向けに「設計製造ナレッジプラットフォーム」の提供を開始\", news.headlines[2].title=\"日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減\", news.headlines[3].title=\"日立製作所、ビル・電力・空調の3社を統合 従業員約1万3800名の新会社を2027年4月発足\""
+        },
+        {
+          "point": "直近の開示では、自己株式の取得状況が報告されており、株主還元への意識が伺えます。",
+          "evidence": "disclosures.items[0].date=\"2026-11-04 15:30:00\", disclosures.items[0].title=\"自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)\""
+        },
+        {
+          "point": "マクロ環境では、日立製作所の主要事業と関連性の高い日本の製造業PMIが拡大を加速しており、日銀短観の大企業製造業DIも改善しているなど、事業環境は良好です。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6, macro.japan_pmi.manufacturing.latest_month=\"2026-11\", macro.boj.tankan.di.large_manufacturing.current_di=24.0, macro.boj.tankan.di.large_manufacturing.change_from_prev=2.0"
+        }
+      ],
+      "cautions": [
+        "PERが30倍を超えており、市場の期待値が高い水準にあるため、今後の業績進捗に下振れがあれば調整リスクがあります。",
+        "次回の日銀金融政策決定会合が2026-12-17〜2026-12-18に控えており、金融政策に関する市場の動向が株価に影響を与える可能性があります。",
+        "日本公庫の中小企業景況調査では、販売価格DIと仕入価格DIの差が依然として大きく、中小企業のコスト圧迫が継続している点はサプライチェーン上の潜在的リスクです。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-11-25",
+    "days_ago": 6,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHdPYnhhd3NWUk0xamp3c3ZVeDdUd3d2UU4tb2VqNmd3TDFDQVJTN09lcktqbjg3RTQ3Y2VYSXdqN3dyTGE3TE5iZ3dLVk9UZHdOVVVMQmlHX25qckpZbXhHU2dQRGg3YnVhVnl0U20wWkVKT1doYTk4WUF0Rm04a1ZXOFpEbzg?oc=5",
+        "published": "Tue, 01 Dec 2026 06:46:40 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日立製作所－4日ぶり反落 製造業向けに「設計製造ナレッジプラットフォーム」の提供を開始 - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RWlDTnhsUU9TcHIycU1fQk9hc0lLQWVJODlIT3FUTjJ5U24zZTRVWFBlV0syS3ZvaHJBU3NmeFFrdHh6VG5yMDFVelVRMk5YeXRrUkhkWEQ3Q2pjMk15Y21DSVhPbWw3VmQwSkdYelA?oc=5",
+        "published": "Tue, 01 Dec 2026 03:48:23 GMT",
+        "publisher": "TradingView"
+      },
+      {
+        "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース - MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5",
+        "published": "Tue, 01 Dec 2026 07:00:00 GMT",
+        "publisher": "MONOist"
+      },
+      {
+        "title": "日立製作所、ビル・電力・空調の3社を統合 従業員約1万3800名の新会社を2027年4月発足 ｜Seizo Trend - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EdUliMnctSWtYd3Y5cEtVRk5FcmVGZHV0R1VkVTE3bE5VMElnWHZNVlBqaW54aEROamtmTGlTaW55RWFYeHBpcnp4R1NmYTg?oc=5",
+        "published": "Mon, 30 Nov 2026 20:47:00 GMT",
+        "publisher": "ビジネス+IT"
+      },
+      {
+        "title": "スポーツ - 日刊スポーツ",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRExONGFXNXZMNllBNVhjNGd2YWlfd2t5Q2FJNnpMVS1BU08xSkp5VG5PVkM2VTNJZk1PcDgxVnZYZVUweFlVVVRpaGxOSlNCVldWaHpHUzVqYmx4dDZFaUxfNTdmc0xLWVdGMkJQaWEwdTQ5cm5xZ29zUzA4b0V4STAwTlUtdUNwQlpWVU4tZHp2a2dCTkswS0FRU3dlQnFmMC04MlY1bERTUUoz?oc=5",
+        "published": "Tue, 01 Dec 2026 06:43:35 GMT",
+        "publisher": "日刊スポーツ"
+      },
+      {
+        "title": "日立、設計書や不具合情報を因果関係でつなぐ製造業向けデータベースを提供 - IT Leaders",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5TG5iTlZqWGFseWJNWW1LVnhsZ2ZleGE1YkFYUDFGY2M4VjVDUG85SkhDdjRkSURpbjlObXUtcEVUYnIxc0paZGR0dF9ZejJJRGZr?oc=5",
+        "published": "Tue, 01 Dec 2026 01:04:20 GMT",
+        "publisher": "IT Leaders"
+      },
+      {
+        "title": "日立製作所－4日ぶり反落 製造業向けに「設計製造ナレッジプラットフォーム」の提供を開始(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmtGR0wwZ2Y4ZldTaUdPM2QyMldnYW1DeEdMZ3Jsb00xNW5uc1ZlRW96dXFIclNCVFJhSnhKcGpfRndXTUwzd0FnRFRvaDNBby1JUmpKVGZZZmtDLXltTzRsczVuTFRhUVUzdlNOQ0VsTVB2enNyb1A0a1ZEZ3F6VzRBb0FhSlU?oc=5",
+        "published": "Tue, 01 Dec 2026 03:49:03 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日立、ビル・電力・空調3社を統合 AIで施設一括管理 27年4月に新会社 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41T3N5TWREU3JvclhRVGpKa2xPLWtSTVJnZjJlVHN3Qk5ZM255UUJiNHo0QWhibE9aTVNFcENPRGdGOVpnRFRwbmZWX3ZDMUo1N3ZKeWZrRFcxZEhpdWk1QU1udFppUk04YVhteDF0YWRpWS1T?oc=5",
+        "published": "Mon, 30 Nov 2026 22:25:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "(株)日立製作所【HTHIY】：株価・株式情報 - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sbW5DNlQwVHN5dlZ4RkdjaXVnbjJ4TGtWVWstLVdjcWtGcjdSdmlXSXRKVmdIdl9Fa0lIZ0YyUm5WU1lLZ1hFSWhmU2Q1eHhy?oc=5",
+        "published": "Mon, 30 Nov 2026 22:46:23 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日立製作所、ビル・電力・空調の3社を統合 従業員約1万3800名の新会社を2027年4月発足 (ビジネス＋IT) - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2h6N3BWVUFyaUFLNjVTYkc3R2FoUWowYk9ZX3BaQ0Nrd1RjT0dENDVYdmpZc2RIcXdya1lkdEhfblN0eDBSQlYwWGNzUjFEM1BWdjVVOFhNLWtWVndCRE9rX3ZkdWluVEhsUjVEa3RlVmFQaDJlemszSHM2bEtERHNMV0ZneUs1cVgzeDVB?oc=5",
+        "published": "Mon, 30 Nov 2026 23:11:27 GMT",
+        "publisher": "Yahoo!ニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564131.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CEO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562975.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CFO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562979.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期 (中間期) 決算短信〔IFRS〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557937.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期連結決算の概要",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557945.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "剰余金の配当(中間配当)に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557955.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "役員向け株式報酬制度に係る「役員報酬BIP信託」の導入に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557959.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545344.pdf",
+        "date": "2026-10-02 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260902530692.pdf",
+        "date": "2026-09-02 15:30:00"
+      },
+      {
+        "title": "個別決算における投資有価証券売却益(特別利益)の計上に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260819523052.pdf",
+        "date": "2026-08-19 15:30:00"
+      }
+    ]
+  }
+}

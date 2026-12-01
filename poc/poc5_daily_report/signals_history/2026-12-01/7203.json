@@ -1,0 +1,211 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-01T19:39:41+09:00",
+  "price_as_of": "2026-12-01",
+  "signal": {
+    "signal": "hold",
+    "confidence": 55,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "テクニカル面で強気のサインが出ているが、統合ルールに基づき『テクニカルが強気の時点では材料が既に織り込まれている』と判断し、新規エントリーを控える。",
+        "evidence": "technical_view.stance=bullish (strength=75)"
+      },
+      {
+        "reason": "ファンダメンタルズの確信度が低く、buy の必須条件である strength 70 以上を満たしていないため、様子見が妥当である。",
+        "evidence": "fundamental_view.strength=55"
+      },
+      {
+        "reason": "業績の減益トレンドや国内新車販売の減少といった重石があり、株価をさらに押し上げる強力なカタリストが不足している。",
+        "evidence": "fundamental_view.points[0]: 業績の減益トレンド, fundamental_view.points[1]: 11月の新車販売台数マイナス"
+      },
+      {
+        "reason": "2026年12月中旬の日銀金融政策決定会合という重要イベントを控えており、為替感応度の高い銘柄として不確実性が高い。",
+        "evidence": "reference.next_boj_meeting=2026-12-17, fundamental_view.cautions[0]"
+      }
+    ],
+    "risks": [
+      "日銀会合での追加利上げ示唆による急激な円高進行と輸出採算の悪化",
+      "国内新車販売の低迷が続き、市場予想を下回る通期業績への下方修正リスク",
+      "米国市場（ADR）の軟調さが国内市場の寄り付きに与える売り圧力",
+      "中小サプライヤーへの価格転嫁コスト増大による利益率の圧迫"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 55,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"テクニカル面で強気のサインが出ているが、統合ルールに基づき『テクニカルが強気の時点では材料が既に織り込まれている』と判断し、新規エントリーを控える。\",\n   \"evidence\": \"technical_view.stance=bullish (strength=75)\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズの確信度が低く、buy の必須条件である strength 70 以上を満たしていないため、様子見が妥当である。\",\n   \"evidence\": \"fundamental_view.strength=55\"\n  },\n  {\n   \"reason\": \"業績の減益トレンドや国内新車販売の減少といった重石があり、株価をさらに押し上げる強力なカタリストが不足している。\",\n   \"evidence\": \"fundamental_view.points[0]: 業績の減益トレンド, fundamental_view.points[1]: 11月の新車販売台数マイナス\"\n  },\n  {\n   \"reason\": \"2026年12月中旬の日銀金融政策決定会合という重要イベントを控えており、為替感応度の高い銘柄として不確実性が高い。\",\n   \"evidence\": \"reference.next_boj_meeting=2026-12-17, fundamental_view.cautions[0]\"\n  }\n ],\n \"risks\": [\n  \"日銀会合での追加利上げ示唆による急激な円高進行と輸出採算の悪化\",\n  \"国内新車販売の低迷が続き、市場予想を下回る通期業績への下方修正リスク\",\n  \"米国市場（ADR）の軟調さが国内市場の寄り付きに与える売り圧力\",\n  \"中小サプライヤーへの価格転嫁コスト増大による利益率の圧迫\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "中期トレンドがTOPIXを大幅にアウトパフォームする強気圏にあり、直近でも5日・25日移動平均線の上方で推移するなど短期的な反発基調が鮮明です。",
+      "points": [
+        {
+          "point": "中期的なトレンドが非常に強力で、対TOPIX相対騰落率でも市場を圧倒するパフォーマンスを示しています。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=9.09, price_technical.trend_60d.relative_to_topix_60d_pct=14.28"
+        },
+        {
+          "point": "5日線が25日線を上回るゴールデンクロス状態にあり、直近3営業日連続で上昇するなど短期モメンタムが良好です。",
+          "evidence": "price_technical.sma5_vs_sma25=golden, price_technical.recent_5_days(11/27-12/1)"
+        },
+        {
+          "point": "市場レジームが上昇トレンド（uptrend）にあり、日経平均やTOPIXの堅調な地合いが株価の支えとなっています。",
+          "evidence": "macro.market_regime.market_regime=uptrend, macro.indices[0].change_5d_pct=5.87"
+        }
+      ],
+      "cautions": [
+        "前夜の米国ADRが-1.16%と下落しており、当日の寄り付きは売り先行で始まる可能性があります（us_overnight.adr.change_1d_pct=-1.16）。",
+        "MACDは依然としてシグナルを下回っており、ヒストグラムもマイナス圏にあるため、上昇の勢いが一時的に鈍化するリスクがあります（price_technical.macd_histogram=-4.1）。"
+      ],
+      "key_levels": {
+        "support": 3311.44,
+        "resistance": 3533.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "円安推移や製造業PMIの拡大は追い風だが、通期業績の減益トレンドに加え、直近の国内新車販売の減少が重石となっている。日銀金融政策決定会合を控え、マクロ環境の変化に対する警戒感もあり、短期的には方向感に欠ける展開を予想する。",
+      "points": [
+        {
+          "point": "業績の減益トレンドが継続しており、収益拡大へのカタリストが不足している。2024年3月期をピークに、2026年3月期の営業利益は大幅な減少が計画されている。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "直近の国内販売が苦戦しており、11月の新車販売台数が2カ月連続のマイナスとなった。小型車が足かせとなっており、国内市場の需要停滞が懸念される。",
+          "evidence": "news.headlines[2].title"
+        },
+        {
+          "point": "マクロ環境は輸出企業にとって良好な水準。製造業PMIは53.6と拡大を示し、159円台の円安水準も為替差益を通じた利益下支え要因として機能している。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6, macro.indices[2].close=159.75"
+        }
+      ],
+      "cautions": [
+        "2026年12月17日から開催される日銀金融政策決定会合。金利上昇や円高方向への巻き戻しが発生した場合、輸出株には強い逆風となる（macro.boj.monetary_policy_meeting.next_meeting）。",
+        "販売価格と仕入価格のDI差から、中小サプライヤーを含めた価格転嫁コストの増大が利益率を圧迫するリスク（macro.jfc_sme_survey）。",
+        "次回決算発表（2027年2月4日）における通期見通しの修正可否。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "ランドクルーザー“FJ” - トヨタ自動車株式会社 公式企業サイト",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kX20teGpqdWVrOWtXa1ZSODgwWkY5X2tpeFdaSEVpMzlVejRaT1ctcDdnTEgyR1cxOUs1YVlJOXd5RzM0NTZDNnIxSW9YMFQ5M01EMHFtcEJCSHM?oc=5",
+        "published": "Tue, 01 Dec 2026 04:33:10 GMT",
+        "publisher": "トヨタ自動車株式会社 公式企業サイト"
+      },
+      {
+        "title": "「部品・工賃を15%割引」…レクサス・トヨタ自動車、冬季サービスキャンペーン - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ieURPcGZMN29YVEd2cUM0Yk04QXlqbHo0OTRMYlUwS29LcmZ6bEl5Wm5SakcxZUdyaUtMckdFZEJqaDhTZ25Fakl0dHB1bHFwRzcw?oc=5",
+        "published": "Tue, 01 Dec 2026 06:27:36 GMT",
+        "publisher": "매일경제"
+      },
+      {
+        "title": "11月の国内新車販売、2カ月連続減 トヨタの小型車が足かせ - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PWWpoSXV5MW00RTRzZ3Q4ME9XQncwckxxX2M1WllrUXU3UHQ1UWtLQndNZm1hanM0dWtQb1RyRkZsSkRNNmlucEZLTzRJb2xMcFNXRmV1TzkxUDEzZVhjV3NSbTZsZGw2OExtSEtyTmp1eDlo?oc=5",
+        "published": "Tue, 01 Dec 2026 08:57:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "トヨタ『ランドクルーザーFJ』一部改良、丸目ヘッドランプとアドベンチャーバンパーセット新設定…2027年1月発売 - StartYourEngines",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWxsVEI3T1lEemV5UTFFeHJ4Vm9Za0k3dUR5QlhsbzNIUXQyWXItVXhqR19Ua0lGd1g5M2ljQ2ZYd1UyNDU5NWxSSUhQdEZmc3V1MDZhRFptaUx2U3NuaWRqTQ?oc=5",
+        "published": "Tue, 01 Dec 2026 09:04:00 GMT",
+        "publisher": "StartYourEngines"
+      },
+      {
+        "title": "トヨタ『ランドクルーザーFJ』一部改良、丸目ヘッドランプとアドベンチャーバンパーセット新設定…2027年1月発売 2枚目の写真・画像 - レスポンス（Response.jp）",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTh4Q3REUUdIaWs3bllKbjZRdjRTS0NNZnItUjdiMFBtUGgyVEt6TS1CRlJuclh5OGpPSnFycFc5RHp0dGZpMnVZajAyMkE4cURNNGp0RVk5eXctb0tIbHNqUFZuRUpiUXF3STc5MzBtYXJZYnFtWGNtdHVlTTZ4VFZiSzlvOGtGLTFiekd3VQ?oc=5",
+        "published": "Tue, 01 Dec 2026 08:00:03 GMT",
+        "publisher": "レスポンス（Response.jp）"
+      },
+      {
+        "title": "プロ野球ドラフト会議 - 日刊スポーツ",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSl8tT0xaOFV5WEZzZkJUc3lMVFVtUGpoYjJJQjB1bjdFdFZTS3BVVV9qa1V5bzVrbkJGTF85YmJlc2FXb0FSSUVGanJweHgxdEdsTXJWa3ppYkhmb2VMcGMxUVZYQ1NLQVdyWW8tLU9fbEpSVXZnT2lobU9OZkFzUEctMmppc2dISE8ydlJJdExQNzlqUWc?oc=5",
+        "published": "Tue, 01 Dec 2026 06:15:23 GMT",
+        "publisher": "日刊スポーツ"
+      },
+      {
+        "title": "トヨタグループとウィーン国立歌劇場の特別協力による『トヨタ・マスター・プレイヤーズ，ウィーン』27年春に全国7都市で開催 - ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEWDZ5U1o0NlpGSGJCVHM2b0ZHSXdVRmdhWWNTVERPazVMYlZldlVhMG0ycEM0UmNjdXprQVVEaThXWEQ2aDJzWW5RLVFCUmY1a3BzWEpoMm1hV0JxQ3RGeThfeXhuSkhCQzY5eWJpeDF6cmFYdHAxOGtrSQ?oc=5",
+        "published": "Tue, 01 Dec 2026 07:18:19 GMT",
+        "publisher": "ニコニコニュース"
+      },
+      {
+        "title": "米自動車殿堂入り「全員の栄誉」 トヨタ会長、式典であいさつ - 山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xOEM3RjlKTF9VQU9lNDFwVWRZMzdzQ2dYZVRETl9LdXkwTmJXbklhREJIbHBabGtxVWhDNWdmN1RuUkcwdFZUTXh6YlpXQl9lZUlmWHRrYnRqclAzZW9oRkoxbUFFTlE?oc=5",
+        "published": "Mon, 30 Nov 2026 23:56:12 GMT",
+        "publisher": "山陽新聞"
+      },
+      {
+        "title": "トヨタ自動車コリア、車いす乗車対応の「シエナWAV」を9685万5000ウォンで発売 : 企業·産業 : 財経日報 - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGVmN5M3pEczJaNE83bTItaFBtX2pHaDVSWUkxa1Fuall3a1BRZThkYXpiRTBkUGFfR2tYc0pSMm01Q3hsVk03c1FNMHprSkFrZWpqREVLZTBWOXpnWkJidW96cw?oc=5",
+        "published": "Tue, 01 Dec 2026 01:25:09 GMT",
+        "publisher": "재경일보"
+      },
+      {
+        "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51bzE0bEVKMjIxMHE2VGZGSG5VS1ZCYmtxNXJiMFVjUUZMZzZaa0kySS1xbGxLNHEwTDBSTTA2U01vRlp2SmRtUnJDbExXM2cta0gyNFlzSGRpa2Z4allaczY3RzRyMWNseFRFbkxR?oc=5",
+        "published": "Mon, 30 Nov 2026 20:21:00 GMT",
+        "publisher": "au Webポータル"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正）「2027年3月期 第1四半期決算短信〔IFRS〕（連結)」補足資料の一部訂正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807513909.pdf",
+        "date": "2026-08-07 12:00:00"
+      },
+      {
+        "title": "2027年３月期 第１四半期決算 投資家向け決算説明会　質疑応答（要旨）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260804507895.pdf",
+        "date": "2026-08-04 19:30:00"
+      }
+    ]
+  }
+}

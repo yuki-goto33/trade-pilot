@@ -1,0 +1,221 @@
+{
+  "code": "6758",
+  "name": "ソニーグループ",
+  "generated_at": "2026-12-01T19:45:15+09:00",
+  "price_as_of": "2026-12-01",
+  "signal": {
+    "signal": "hold",
+    "confidence": 65,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-11-17）に buy シグナルを発行済みであり、統合判断ルールに従い新規エントリーを抑制し継続監視とする。",
+        "evidence": "reference.recent_buy.date=2026-11-17"
+      },
+      {
+        "reason": "テクニカル指標が強気（strength=70）に揃っており、材料の多くが既に株価に織り込まれた「追随の遅い局面」である可能性が高いため。",
+        "evidence": "technical_view.stance=bullish, technical_view.strength=70"
+      },
+      {
+        "reason": "ファンダメンタルズは営業利益の伸長や事業譲渡による構造改革を高く評価しているが、短期的には調整局面に入っている。",
+        "evidence": "fundamental_view.strength=72, technical_view.cautions[0]: 直近1営業日で-2.98%の大幅反落"
+      }
+    ],
+    "risks": [
+      "16日後に控える日銀金融政策決定会合に伴う、円高進行や国内金利上昇によるバリュエーション圧迫リスク。",
+      "前夜ADRの下落や5日移動平均線を下回る短期的調整の継続。",
+      "2026年3月期の通期連結業績における最終赤字計画の存在。"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 65,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"直近14日以内（2026-11-17）に buy シグナルを発行済みであり、統合判断ルールに従い新規エントリーを抑制し継続監視とする。\",\n      \"evidence\": \"reference.recent_buy.date=2026-11-17\"\n    },\n    {\n      \"reason\": \"テクニカル指標が強気（strength=70）に揃っており、材料の多くが既に株価に織り込まれた「追随の遅い局面」である可能性が高いため。\",\n      \"evidence\": \"technical_view.stance=bullish, technical_view.strength=70\"\n    },\n    {\n      \"reason\": \"ファンダメンタルズは営業利益の伸長や事業譲渡による構造改革を高く評価しているが、短期的には調整局面に入っている。\",\n      \"evidence\": \"fundamental_view.strength=72, technical_view.cautions[0]: 直近1営業日で-2.98%の大幅反落\"\n    }\n  ],\n  \"risks\": [\n    \"16日後に控える日銀金融政策決定会合に伴う、円高進行や国内金利上昇によるバリュエーション圧迫リスク。\",\n    \"前夜ADRの下落や5日移動平均線を下回る短期的調整の継続。\",\n    \"2026年3月期の通期連結業績における最終赤字計画の存在。\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 70,
+      "summary": "中期トレンドは市場を大きくアウトパフォームする上昇基調にあり、MACDの好転も継続しているが、短期的には急騰後の押し目形成の局面にある。",
+      "points": [
+        {
+          "point": "中期トレンドが非常に強力で、対TOPIXでも大幅なプラス乖離を維持している。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=7.79, relative_to_topix_60d_pct=12.98"
+        },
+        {
+          "point": "移動平均線はゴールデンクロス状態にあり、価格は依然として25日線の上位をキープしている。",
+          "evidence": "price_technical.sma5_vs_sma25=golden, last_close=4329.0, sma25=4226.88"
+        },
+        {
+          "point": "MACDがシグナルを上回る推移を続けており、ヒストグラムも正の値を維持している。",
+          "evidence": "price_technical.macd=96.09, macd_signal=93.04, macd_histogram=3.05"
+        },
+        {
+          "point": "市場全体の地合いが上昇レジームにあり、リスクオンの環境が追い風となっている。",
+          "evidence": "macro.market_regime.market_regime=uptrend"
+        }
+      ],
+      "cautions": [
+        "直近1営業日で-2.98%の大幅反落となり、5日移動平均線を下回る短期的調整が入っている。",
+        "前夜のADRが下落しており、寄り付き直後の売り圧力に注意が必要。",
+        "RSIが54.7と中立圏まで低下しており、反発の勢いを確認するまで時間を要する可能性がある。"
+      ],
+      "key_levels": {
+        "support": 4226.88,
+        "resistance": 4563.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 72,
+      "summary": "直近四半期の営業利益が大幅に伸長しており、半導体・AI需要の拡大を背景とした製造業PMIの改善も追い風。車載カメラ事業の譲渡による構造改革や自社株買いの継続が評価される一方、通期最終赤字の見通しと金利上昇リスクが上値を抑制する。",
+      "points": [
+        {
+          "point": "直近の2026年9月中間期の営業利益が6,451億円と高水準であり、AI・半導体関連の需要増が業績の牽引役となっている。",
+          "evidence": "fundamentals.earnings_trend.quarterly[2026-09].operating_income_oku_jpy=6451"
+        },
+        {
+          "point": "車載カメラモジュール事業を台湾フォックスコンへ譲渡することが報じられた。不採算・非中核領域の整理による資本効率の改善が期待される。",
+          "evidence": "news.headlines[2026-12-01].title=\"ソニーセミコンダクタソリューションズの車載カメラモジュール事業、台湾フォックスコンが取得へ\""
+        },
+        {
+          "point": "継続的な自己株式の取得状況が公表されており、株主還元への姿勢と需給の下支えがポジティブに機能している。",
+          "evidence": "disclosures.items[2026-11-05].title=\"自己株式の取得状況に関するお知らせ\""
+        },
+        {
+          "point": "日本の製造業PMIが53.6まで上昇し、特に半導体やAI関連部品の需要が拡大していることは、同社のイメージセンサ事業にとって好環境である。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6"
+        }
+      ],
+      "cautions": [
+        "2026年3月期の通期連結業績において、3,269億円の最終赤字を計上する計画となっている (fundamentals.earnings_trend.annual[2026-03])。",
+        "16日後に日銀金融政策決定会合を控えており、円高進行や国内金利上昇がバリュエーションを圧迫するリスクがある (macro.boj.monetary_policy_meeting.days_until_next=16)。",
+        "オプション市場において95万ドル規模の大口コール売りが観測されており、短期的には上値が重くなる可能性がある (news.headlines[2026-11-30].title)。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-11-17",
+    "days_ago": 14,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "ホスキンソン氏、ソニー系取引所への上場を「ミッドナイトの成長がカルダノのADAを押し上げる証拠」と主張 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBucjVBSnN2YTBNVS1RZ3FzU1JOYjFZWHVXZU9CZFlIeXZCWm54WXRLSUJUOFdTdXRDYl8xQl93akJnLU51TkFFcUlJYnlYaFZnRDVwZE4wRGlSWXBwbmJiaGsydVJqNk0tSGk0Q0U1MHZzSGNG?oc=5",
+        "published": "Tue, 01 Dec 2026 07:55:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "「先端技術研究成果活用推進機構」理事長候補にソニーＧの北野宏明氏…政府が来年度設立目指す - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zLVBvc1BDSkRrMUpwVVAycEJkV0owRWpRTTdVOFNDLXN1OWZRNUpTTExrX0NSeFFJSkdnMEh5bjR5c190dGZnUnFCWk1ncEJScXpBZ0dNWFZXQUZkeFJ3ZkNFU01HclFFcVNOcGtR?oc=5",
+        "published": "Tue, 01 Dec 2026 10:12:00 GMT",
+        "publisher": "au Webポータル"
+      },
+      {
+        "title": "なぜ「大型新作に頼らず」ゲーム株8社が軒並み増益？ 億り人ゲーム投資家が注目する収益構造の変化 - みんかぶ（マガジン）",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG14X05pd3lUdzJKSU9kUHpWTkhYemdGOEJwNTRvMHFjTHBSR1o3clBIQ2RPQW5rUXRTdjdPX000eHNxWGQwLUlOalRDMTlRcU5NNEV3RTZzMkphcTdUMEw0LTBxWmhCWXl4cWk2akVDSW5RbXpjUW5IbThHOW02TlRVRDAtd2ZwRlFScVo4MlFOaTZuQnZoR0VScnlCTU91ZFRISGlJOTI?oc=5",
+        "published": "Tue, 01 Dec 2026 10:00:00 GMT",
+        "publisher": "みんかぶ（マガジン）"
+      },
+      {
+        "title": "ソニーセミコンダクタソリューションズの車載カメラモジュール事業、台湾フォックスコンが取得へ - レスポンス（Response.jp）",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuRVNBV1NyUHN1cHNJUmZXUVdRQ2N3M0JFOEVSek04SlpiZ0h1NGxCOTdkdHNSU1FMcllEdktpWXhMcS16bG9DdUZNekRFM1lVdDN6VzZGM1otblAySTNj?oc=5",
+        "published": "Tue, 01 Dec 2026 08:45:03 GMT",
+        "publisher": "レスポンス（Response.jp）"
+      },
+      {
+        "title": "日経平均サマリー（1日午前） - OANDA証券",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFcG1OVTlvaW9hVXcwTzU4UmlXN3dGcFhHVjhRaGF5NHhweWh3UnNWZmF0NHROdHRqam1jMTRGbnFPUE9RbGVPZFBtZmFjcDN2MzVEN1UzTHNkNGUwNjNKU1htWVNReTFwaE1FX2E2bDFkb3hnQ3Y5aHU2TQ?oc=5",
+        "published": "Tue, 01 Dec 2026 02:57:07 GMT",
+        "publisher": "OANDA証券"
+      },
+      {
+        "title": "日経平均4日続伸、AI・半導体株と配当再投資が支え 6万0355円で大引け - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Vbk5BY3lUU0FjZDVLNjM2Ujd3ZEt3Z0FNUkoyN2oxVzdUY283N0RmR2NXS2tWME5HNVFoa3Q3NXp3ZDZwWHpGdlpfZW5oODJEVHVHQmoyTkVpZ2FnYjJrb1lfa3lGWldLM2RyR01WSDZhYjhx?oc=5",
+        "published": "Tue, 01 Dec 2026 07:25:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "オプション大口取引速報：$SONYで95万ドル規模のコール売り - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NOGVsblRHMzhOa3JFZ1hSdFhKemthZE5yckNTYU1wSVp0MUdjZ2o4MEdMNlBZWTZhNkFoOTdQQzF3Z0lHT3RaOEtrMS1haV9jNWJQMkRHa1NNZw?oc=5",
+        "published": "Mon, 30 Nov 2026 22:47:22 GMT",
+        "publisher": "Moomoo"
+      },
+      {
+        "title": "ソニーセミコンダクタソリューションズの車載カメラモジュール事業、台湾フォックスコンが取得へ 1枚目の写真・画像 - レスポンス（Response.jp）",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0NGSWh1ZzVkY09keW5Ya2txMUpzSGNEakxoNldkNklsRFB4ZE9PLTZISFMyZVZVOXoxMmZtajJoaWc0UHZCMG9HQlRSZkcxT3BCWHhBMGV0azhJbzd6Wk5RSUF2Z05YMEtfN0ZIV1lQTm9qUjFLWjJ3LV9CakUzWXA2eXZFakJsQkJTb1lnbkg?oc=5",
+        "published": "Tue, 01 Dec 2026 08:45:03 GMT",
+        "publisher": "レスポンス（Response.jp）"
+      },
+      {
+        "title": "《社名クイズ》「東京通信工業」って今のどの会社？ヒントは日本発の世界的エンタメ・エレクトロニクス企業「ソ〇ー」！ビジネスパーソンなら常識かも？ - イザ！",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDem43cTd3b1dweVBkRnRyZlZMaWF4TWI5Umk0bl9iNldUaFJUWnVyNno5S193V0MycVlFSEUzdG9vc2dCbUZyMGtYZHFMYlc0RjlFWldzaGFCVnUteVZoazZYVGpNdnFLSnpHRXVfN21RYlV60gGIAUFVX3lxTE0tbzZvYm0ySTRQTXVtQUZXOTRNcFNnbXdKcTRzb3FsTktlYlF3TDRrN09vZ2hFNGthNmFmQ012QmZtYW1RNFFlTzdGdV9TM3F3ZUhKNTZvLUtxbWJGd3E3ODhMNk5kQzRlNW95U1A5Nkx5M2tIM1VpRlRxX2ZzMDB3Tm1VR3ZtZGU?oc=5",
+        "published": "Tue, 01 Dec 2026 03:00:00 GMT",
+        "publisher": "イザ！"
+      },
+      {
+        "title": "日経平均、3日で3000円超上昇の反動か 半導体株高で6万0355円に続伸 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rLXFoWTdyLXpyTGpCZ0ROQ0RCaEhGdXZvQV9DLTNYMGJyVWtsb1c4UTFoRnFONXN2QU55VkgweXd2Qi1jY0FPam9LQWxDQkYtSUszTjIzQ1BrQVVyZS1sQjBCbnVnSnhjX05Fb0F3ajBKVkFJ?oc=5",
+        "published": "Tue, 01 Dec 2026 07:25:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "譲渡制限付株式ユニット（RSU）の権利確定に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578684.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564860.pdf",
+        "date": "2026-11-05 15:30:00"
+      },
+      {
+        "title": "2026年度第２四半期連結業績概要（決算説明会資料）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564884.pdf",
+        "date": "2026-11-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105564929.pdf",
+        "date": "2026-11-05 11:30:00"
+      },
+      {
+        "title": "業績連動型株式ユニット（PSU）による事後交付型株式報酬制度の導入に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560394.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "業績連動型株式ユニット（PSU）の付与に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560415.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "譲渡制限付株式ユニット（RSU）の付与に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560428.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545702.pdf",
+        "date": "2026-10-05 11:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903530947.pdf",
+        "date": "2026-09-03 11:30:00"
+      },
+      {
+        "title": "ソニーセミコンダクタソリューションズとTSMCとの合弁会社設立に関する確定契約締結のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260811517496.pdf",
+        "date": "2026-08-11 18:30:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "code": "4568",
+  "name": "第一三共",
+  "generated_at": "2026-12-01T19:55:48+09:00",
+  "price_as_of": "2026-12-01",
+  "signal": {
+    "signal": "hold",
+    "confidence": 55,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 90,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家は、直近四半期業績の回復基調と製造業PMIの好調を背景に、投資価値が上向きであると強気の見解を示しています。",
+        "evidence": "fundamental_view.stance=bullish (strength=75), fundamental_view.summary"
+      },
+      {
+        "reason": "テクニカル専門家も、5日移動平均線が25日線を上回るゴールデンクロス形成やMACDの好転から、短期的な上昇トレンド継続の可能性が高いと強気の見解です。",
+        "evidence": "technical_view.stance=bullish (strength=75), technical_view.summary"
+      },
+      {
+        "reason": "ファンダメンタルズが強気（strength=75）であるものの、テクニカルも強気の見解を示しているため、材料が既に株価に織り込まれている可能性があり、新規の買いエントリーは見送ります。",
+        "evidence": "Integration Rule 1: 'テクニカルも bullish → hold'"
+      }
+    ],
+    "risks": [
+      "2026年3月期の通期業績計画に対する今後の進捗が、増収ながら減益見込みのため不確実性として残ります。",
+      "次回決算発表日（2027年1月29日）が近く、発表内容によっては株価が変動するイベントリスクがあります。",
+      "2026年12月17日〜18日の日銀金融政策決定会合において、金融政策の変更が市場全体に影響を及ぼす可能性があります。",
+      "NTKからの損害賠償等請求訴訟の控訴審が進行中であり、法的係争による不透明感が依然として存在します。",
+      "期間高値である3104.0円が近い上値抵抗線として意識され、上昇を抑制する可能性があります。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 55,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 90,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家は、直近四半期業績の回復基調と製造業PMIの好調を背景に、投資価値が上向きであると強気の見解を示しています。\",\n   \"evidence\": \"fundamental_view.stance=bullish (strength=75), fundamental_view.summary\"\n  },\n  {\n   \"reason\": \"テクニカル専門家も、5日移動平均線が25日線を上回るゴールデンクロス形成やMACDの好転から、短期的な上昇トレンド継続の可能性が高いと強気の見解です。\",\n   \"evidence\": \"technical_view.stance=bullish (strength=75), technical_view.summary\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズが強気（strength=75）であるものの、テクニカルも強気の見解を示しているため、材料が既に株価に織り込まれている可能性があり、新規の買いエントリーは見送ります。\",\n   \"evidence\": \"Integration Rule 1: 'テクニカルも bullish → hold'\"\n  }\n ],\n \"risks\": [\n  \"2026年3月期の通期業績計画に対する今後の進捗が、増収ながら減益見込みのため不確実性として残ります。\",\n  \"次回決算発表日（2027年1月29日）が近く、発表内容によっては株価が変動するイベントリスクがあります。\",\n  \"2026年12月17日〜18日の日銀金融政策決定会合において、金融政策の変更が市場全体に影響を及ぼす可能性があります。\",\n  \"NTKからの損害賠償等請求訴訟の控訴審が進行中であり、法的係争による不透明感が依然として存在します。\",\n  \"期間高値である3104.0円が近い上値抵抗線として意識され、上昇を抑制する可能性があります。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "5日移動平均線が25日移動平均線を上回るゴールデンクロスを形成し、MACDも好転していることから、短期的な上昇トレンドが継続する可能性が高いと判断します。",
+      "points": [
+        {
+          "point": "短期移動平均線である5日線が25日線を上回るゴールデンクロスを形成しており、上昇トレンドが明確です。",
+          "evidence": "price_technical.sma5_vs_sma25='golden(5日線が25日線の上)'"
+        },
+        {
+          "point": "MACDがシグナルラインを上回り、ヒストグラムも陽転していることから、買いの勢いが優勢となっています。",
+          "evidence": "price_technical.macd=16.77, price_technical.macd_signal=11.94, price_technical.macd_histogram=4.83"
+        },
+        {
+          "point": "過去60営業日で株価は上昇し、TOPIXに対しても高い相対パフォーマンスを示しており、中期的な強さが確認できます。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=0.19, price_technical.trend_60d.relative_to_topix_60d_pct=5.38"
+        },
+        {
+          "point": "市場全体も上昇トレンドにあり、銘柄の地合いを後押しする環境です。",
+          "evidence": "macro.market_regime.market_regime='uptrend'"
+        },
+        {
+          "point": "RSI14は59.5と買われすぎの水準にはなく、さらなる上昇余地があることを示唆しています。",
+          "evidence": "price_technical.rsi14=59.5"
+        }
+      ],
+      "cautions": [
+        "直近4営業日は小幅な調整（下落）が続いており、短期的な過熱感が一旦落ち着いている可能性があります。",
+        "前夜のNY市場では、当該銘柄のADRが-1.16%下落、ヘルスケアセクターETFも-0.49%下落しており、翌日の寄り付きにネガティブな影響を与える可能性があります。",
+        "期間高値である3104.0円が近い上値抵抗線として意識される可能性があります。"
+      ],
+      "key_levels": {
+        "support": 2805.4,
+        "resistance": 3104.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "直近四半期業績の回復基調と製造業PMIの好調、市場全体の改善トレンドを背景に、第一三共の投資価値は上向きと判断します。",
+      "points": [
+        {
+          "point": "直近の四半期業績は回復基調にあります。2026年9月期の売上、営業利益、純利益は前四半期比で増加しており、前年度末の営業赤字から脱却しています。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0].revenue_oku_jpy=5925, fundamentals.earnings_trend.quarterly[0].operating_income_oku_jpy=1087, fundamentals.earnings_trend.quarterly[0].net_income_oku_jpy=829, fundamentals.earnings_trend.quarterly[1].revenue_oku_jpy=5747, fundamentals.earnings_trend.quarterly[1].operating_income_oku_jpy=851, fundamentals.earnings_trend.quarterly[1].net_income_oku_jpy=686, fundamentals.earnings_trend.quarterly[2].operating_income_oku_jpy=-47"
+        },
+        {
+          "point": "日本の製造業PMIは50を超えて景気拡大を示しており、11月は前月からも上昇しているため、医薬品製造業である同社にとってマクロ環境は追い風です。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6, macro.japan_pmi.manufacturing.monthly[2026-10]=53.3, macro.japan_pmi.manufacturing.latest_month=2026-11"
+        },
+        {
+          "point": "直近では新たな代表取締役副社長兼COOの就任や新製品の発売ニュースがあり、企業活動の活発さを示唆しています。",
+          "evidence": "news.headlines[0].title='2007年4月1日付で代表取締役副社長 兼COOに上野司津子氏就任 第一三共', news.headlines[1].title='スポーツ向けの栄養食品 第一三共ヘルスケア「クレアチン・モノハイドレート」'"
+        },
+        {
+          "point": "市場全体も好調なトレンドにあり、TOPIX連動ETFは25日移動平均線を上回り、直近5日間の騰落率もプラスで「uptrend」と判断されています。",
+          "evidence": "macro.market_regime.market_regime='uptrend', macro.market_regime.topix_close_vs_sma25='above', macro.market_regime.topix_return_5d_pct=3.81"
+        }
+      ],
+      "cautions": [
+        "2026年3月期の通期業績計画では、増収ながら営業利益と純利益が前年比で減益となる見込みであり、この計画に対する今後の進捗が不確実性として残ります。",
+        "次回決算発表日は2027年1月29日であり、発表内容によっては株価が変動するイベントリスクがあります。",
+        "2026年12月17日〜18日には日銀の金融政策決定会合が予定されており、金融政策の変更が市場全体に影響を及ぼす可能性があります。",
+        "当社に対するNTKからの損害賠償等請求訴訟において一度は勝訴したものの、相手方が控訴しているため、法的係争による不透明感が依然として存在します。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "2007年4月1日付で代表取締役副社長 兼COOに上野司津子氏就任 第一三共 - 医薬通信社",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOY1V1azI4cjFuN2MzQ1Bua1Vvdi1ORTdwVjNKNzhQemk1TndKUVJQX2piYlQ3SjJ0aGFudG55T1RURjB4czc5c1YybEF2b0FyWmstaDNmUXN5VGQ2T3JIdl8xN1U1UHNEaG9OTFRGY0diTXpJNnRJTnhVSGdESjJRN3JaaFNmaXU0RENaOXlCN053YkphRGdsaVZWelFjMnVhN0s0WkFkQk42OG94a3B5UnZ6a0ZZSXNBbHd5UXBUS3JNd2N6aDdvYXdRU19OZFJmX1hFcDRHcnVpNmNiTU1qMm5rQTRla1RNUzFKX3VlWm1Oc3pvbTJEVTBjSUhEV0RwSEpZZ0RsWl9zT0I1QVJPQ2ZNNUlFdm5rRDF6bGxqRzZEOTNTRW1yckF4bWdFXzBSVTVuWU51OWhRQVVBRE43NG43U1ZXTncyaHR3azkzc2pRQWtINGVNUl9RYw?oc=5",
+        "published": "Tue, 01 Dec 2026 07:22:37 GMT",
+        "publisher": "医薬通信社"
+      },
+      {
+        "title": "スポーツ向けの栄養食品 第一三共ヘルスケア「クレアチン・モノハイドレート」 - スポニチ Sponichi Annex",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzRiTFhKejM3YmFBLXU4LUVEcVVRaG9Hc0RlM2ZxQ3U2U0J6REtYbV9QT1FiN2FHTDJaMmZEcXUtNlhzaTVMODdudThEdzlSY0IzekY5a0NEb3lQUFhVcWpTMnZ1MTBkd0hMaFJ5dEpGbXplY0JUX09kN0d1S29ac3BVVVBydTJwbnNoWWE2Yw?oc=5",
+        "published": "Mon, 30 Nov 2026 23:00:00 GMT",
+        "publisher": "スポニチ Sponichi Annex"
+      },
+      {
+        "title": "＜画像2 / 4＞石塚英彦とANZEN漫才(みやぞん・あらぽん)がメキシカン風ユニットでデビュー!? - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aOFV4b1drMVhyTTZsSjB1cmVHZG5FWURjX0ZnX0VSR3N2RXhxZDhMX3FGeV9zcFExX0N1bWJkS25VNFJsODhqOWFxQ3lEQ2gwQ3luQ29ocW1mOVBXbG1KUkQzUldEOWhpeEUw?oc=5",
+        "published": "Mon, 30 Nov 2026 12:55:13 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "塩野義、1280億円で英F2Gを買収／武田薬品、R＆Dトップにテバのヒューズ氏｜製薬業界きょうのニュースまとめ読み（2026年12月1日） - Answers（アンサーズ）",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HdGF0NVN6NUJmQVp0c21ZSXZaZGhZckRkZVlDbUdLeW1xVi05bXpmNElPMHo5OERmMnNxekx2LTJhR1dfdlBITVl3NFNuT0hpQnVGQmRpZw?oc=5",
+        "published": "Tue, 01 Dec 2026 09:18:00 GMT",
+        "publisher": "Answers（アンサーズ）"
+      },
+      {
+        "title": "27社のキーパーソンが語る「2027年、クリエイティブへの期待」（1） - 宣伝会議",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGRINTU0ZHFYXzZidGJqNGY0VEhCeWhxbmhTMGpSbk0zZEhXTlg2dWVqRWZUQnp1ejR2Mks0UFpQRmZpQmJ6SVdlRTRVUGVNU3lSRHNKUFptRGtVdEhOQWhGN3lGSlRPYk5ZbDcya0RDeWRmZENPVzNQTWpnQ0g4UmJ3YWZDOTd2?oc=5",
+        "published": "Tue, 01 Dec 2026 01:49:58 GMT",
+        "publisher": "宣伝会議"
+      },
+      {
+        "title": "日本株ＡＤＲ・円換算終値 - みんかぶ FX/為替",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xYVZpUEZPSDR3dzZadzBCeG5jVjlkb1AyekpyT04yQ0xVbWZpWW9MUE8wNUhsQnJXdEUwTV9EcjN1UWNGcm0xLQ?oc=5",
+        "published": "Mon, 30 Nov 2026 22:40:50 GMT",
+        "publisher": "みんかぶ FX/為替"
+      },
+      {
+        "title": "＜医薬品セクターの最新配当＞アステラス製薬の年間配当金は今期80円の予想、11月の中間決算では通期予想を上方修正 - LIMO | くらしとお金の経済メディア",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UUGVKbmFTcUNiMXVaaHRUVVBLRE1SVVNRVjhCRUwtZlYyXzA3WDZTVlVLRXN6SFRqN19qdEhwOWRvZEVlVUszWnVCS0o?oc=5",
+        "published": "Tue, 01 Dec 2026 03:00:00 GMT",
+        "publisher": "LIMO | くらしとお金の経済メディア"
+      },
+      {
+        "title": "米国株式市場は続伸、AI・半導体株の買い戻しが支援 | マーケット速報 | 企業情報FISCO - 投資情報のフィスコ",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rZElBc3A5T2NmLXViYlRSdTF0QnBsbk1FejZPZktBY3k2MVUxTHBxTXZKdDZhVkdkSVVwOFBWdEk2X1R1OHNkVGIweDJ5SDZPMkNTSE8wblpweWliQkxacEtaeHhfSG9Gekx2UlRqRERYZDB4elROR0llRQ?oc=5",
+        "published": "Mon, 30 Nov 2026 23:05:00 GMT",
+        "publisher": "投資情報のフィスコ"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028556619.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "決算補足資料（2026年度 第2四半期決算）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028558606.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "2026年度 第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028558612.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "当社に対するNTKからの損害賠償等請求訴訟における控訴提起のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260925540546.pdf",
+        "date": "2026-09-28 08:45:00"
+      },
+      {
+        "title": "当社に対するNTKからの損害賠償等請求訴訟に関する判決（勝訴）のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260910534407.pdf",
+        "date": "2026-09-10 17:00:00"
+      },
+      {
+        "title": "（開示事項の変更）第一三共ビジネスアソシエの吸収合併（簡易合併・略式合併）の効力発生日変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260824525305.pdf",
+        "date": "2026-08-28 15:30:00"
+      },
+      {
+        "title": "（再訂正）「2025年度 決算補足資料」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514622.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正）「2025年度決算および第6期中期経営計画説明会」資料の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514744.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正・数値データ訂正）「2026年３月期 決算短信〔IFRS基準〕(連結)」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730504176.pdf",
+        "date": "2026-07-31 13:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730504099.pdf",
+        "date": "2026-07-31 13:00:00"
+      }
+    ]
+  }
+}
