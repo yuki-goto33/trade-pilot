@@ -1,0 +1,202 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-04T20:11:57+09:00",
+  "price_as_of": "2026-12-04",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家は中立（strength=50）と判断しており、PER約10倍の割安感はあるものの、通期減益傾向や地震に伴う工場稼働停止の延長など懸念材料があり、明確な買いカタリストに欠けています。",
+        "evidence": "fundamental_view.stance=neutral (strength=50), fundamental_view.points[0], fundamental_view.points[1]"
+      },
+      {
+        "reason": "テクニカル専門家は強気（strength=75）で地合い急落下の逆行高や移動平均線の上方推移を評価していますが、ファンダメンタルズが強気基準（strength≥70）を満たさないため、ルールに従いテクニカル先行の高値追いを避けて様子見とします。",
+        "evidence": "technical_view.stance=bullish (strength=75), technical_view.points[0], technical_view.points[2]"
+      }
+    ],
+    "risks": [
+      "想定保有期間内に控える次回日銀金融政策決定会合（2026-12-17〜2026-12-18）で政策修正観測が強まり、急激な円高が進行して業績・株価に悪影響を与えるリスク。",
+      "地震による工場稼働停止が長期化し、生産・納車遅延に伴う追加コストや業績下振れが発生するリスク。",
+      "市場全体の地合い悪化やVIX急伸（20.5）の影響を受け、期間高値（3533.0円）手前でモメンタムが失速し調整入りするリスク。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家は中立（strength=50）と判断しており、PER約10倍の割安感はあるものの、通期減益傾向や地震に伴う工場稼働停止の延長など懸念材料があり、明確な買いカタリストに欠けています。\",\n   \"evidence\": \"fundamental_view.stance=neutral (strength=50), fundamental_view.points[0], fundamental_view.points[1]\"\n  },\n  {\n   \"reason\": \"テクニカル専門家は強気（strength=75）で地合い急落下の逆行高や移動平均線の上方推移を評価していますが、ファンダメンタルズが強気基準（strength≥70）を満たさないため、ルールに従いテクニカル先行の高値追いを避けて様子見とします。\",\n   \"evidence\": \"technical_view.stance=bullish (strength=75), technical_view.points[0], technical_view.points[2]\"\n  }\n ],\n \"risks\": [\n  \"想定保有期間内に控える次回日銀金融政策決定会合（2026-12-17〜2026-12-18）で政策修正観測が強まり、急激な円高が進行して業績・株価に悪影響を与えるリスク。\",\n  \"地震による工場稼働停止が長期化し、生産・納車遅延に伴う追加コストや業績下振れが発生するリスク。\",\n  \"市場全体の地合い悪化やVIX急伸（20.5）の影響を受け、期間高値（3533.0円）手前でモメンタムが失速し調整入りするリスク。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "株価は5日線・25日線の上で推移し中期でもTOPIXを大幅にアウトパフォームしており、地合い急落のなかでも逆行高を見せるなど強い上昇トレンドを維持しています。",
+      "points": [
+        {
+          "point": "株価（3474.0円）は5日線（3436.4円）および25日線（3353.84円）の上方にあり、ゴールデンクロスを維持した上昇基調が継続しています。",
+          "evidence": "price_technical.last_close=3474.0, price_technical.sma5=3436.4, price_technical.sma25=3353.84, price_technical.sma5_vs_sma25=golden"
+        },
+        {
+          "point": "60営業日騰落率が+11.45%、対TOPIX相対騰落率が+15.2%と中期トレンドにおいて極めて強いモメンタムを示しています。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=11.45, price_technical.trend_60d.relative_to_topix_60d_pct=15.2"
+        },
+        {
+          "point": "日経平均が-2.70%、TOPIXが-1.81%と市場全体が大幅安となった12月4日においても、+0.78%の逆行高を記録し相対的な買い意欲の強さが確認できます。",
+          "evidence": "price_technical.recent_5_days[4].change_pct=0.78, macro.indices[0].change_1d_pct=-2.7, macro.indices[1].change_1d_pct=-1.81"
+        }
+      ],
+      "cautions": [
+        "MACDヒストグラムが-1.69とシグナルを下回っており、短期的には上昇モメンタムの減速や期間高値（3533.0円）付近でのもみ合いが生じる可能性があります。",
+        "日経平均の大幅安やVIXの急伸（20.5、+11.05%）に見られる市場全体の地合い悪化に引きずられて調整するリスクがあります。"
+      ],
+      "key_levels": {
+        "support": 3436.4,
+        "resistance": 3533.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "PER約10倍の割安感や円安水準が下値を支える一方、通期の減益基調に加え、直近の工場停止延長や日銀会合接近に伴う不確実性があり方向感に欠ける。",
+      "points": [
+        {
+          "point": "売上高は増加基調にあるものの、営業利益は2024年3月期の5兆3529億円から2026年3月期に3兆7662億円まで減益傾向にあり、直近2026年9月四半期の純利益も前四半期比で減少している。",
+          "evidence": "fundamentals.earnings_trend.annual および fundamentals.earnings_trend.quarterly"
+        },
+        {
+          "point": "地震の影響による工場停止の延長が直近ニュースで報じられており、短期的な生産・納車遅延による業績への下振れ懸念が生じている。",
+          "evidence": "news.headlines (2026-12-03: トヨタと日産、工場停止を延長 安全や物流考慮、地震の影響拡大)"
+        },
+        {
+          "point": "実績PER9.95倍・PBR1.09倍とバリュエーション面の割安感があり、ドル円161円台の円安水準や自社株買いの継続は下支え要因だが、強力な上昇カタリストには至っていない。",
+          "evidence": "fundamentals.valuation.trailing_pe=9.954, fundamentals.valuation.price_to_book=1.093, macro.indices[ドル円=161.07], disclosures.items[2026-12-03]"
+        }
+      ],
+      "cautions": [
+        "2026年12月17〜18日に日銀金融政策決定会合が控えており、政策修正観測や急激な円高進行による業績圧迫リスクがある。",
+        "地震による工場稼働停止が長期化した場合、サプライチェーン混乱に伴う追加コストや機会損失が発生する懸念がある。",
+        "次回決算発表（2027年2月4日）に向けた業績進捗や通期見通しの下方修正リスク。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "トヨタ自動車－近藤産興 観戦記（愛知県新春選抜リーグ戦出場チーム決定トーナメント） : 愛知野球通信＋ - タグマ！",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4UExQWERETEZxNThWNTllYl9sRkcxUGxyME54bHB0UUJsTGZLa29SWHVGemRHMkpWcWdaam1kMjZoUlZhRE94ZWYzZlQtODdyUk5XSHBXeHROZ0FaZWduUFl5SjFUUQ?oc=5",
+        "published": "Thu, 03 Dec 2026 22:00:03 GMT",
+        "publisher": "タグマ！"
+      },
+      {
+        "title": "【陸上】男子１万m日本記録保持者の鈴木芽吹「申し訳なさがすごくあった」アジア大会欠場を言及 - 日刊スポーツ",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmZTUE9YMGRFYVZMMVNNeEp4TEVlOW9vVks0VDJpV1dtdUo2OTNkVjNnUjFrSkIxNWNma1ZrYWJHdXNpVDZfQ1BfU0tFS3Y0eHlSZzZmVW9NejUwYjlUcUE5ekJZYjdOUnM5R19GcjlnNWFpVEh4NmtGbEVFZVVmcVQxRjlUWTFselJZb1F6TVJ0MUdBNkt1ZkV3?oc=5",
+        "published": "Fri, 04 Dec 2026 09:03:00 GMT",
+        "publisher": "日刊スポーツ"
+      },
+      {
+        "title": "トヨタ自動車東日本×専門学校HAL、カーデザイン学科4年生が小型モビリティ提案…産学連携の最終発表で3作品が受賞 - CAR CARE PLUS",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44RDFLXzdWeW10dG5WdW5VcnlHN0JOVXFjcEcwX3kwOEJmOUZZb3ZoYjR6STBZM0tXNlFUM0xBVkd6eU50aE1uNFVMb2lRd3BndEFPZkhGM0hManZzQUxUelBn?oc=5",
+        "published": "Fri, 04 Dec 2026 01:09:24 GMT",
+        "publisher": "CAR CARE PLUS"
+      },
+      {
+        "title": "トヨタ営業利益3.9兆円でも「危機感」? 絶好調の裏側の不安要素 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02V0lINGNtSEdaSTgzUHJHdnc2MmNWTHF4TUZqUmZ3b1JxQXFOSktQSlRJQVpPaUROZWhZNDZFLWM5NnVzMkJxMnpvOVVHbEE4MEh6aDFvdnlyamQ0TV9WR2wxakRzUzQ?oc=5",
+        "published": "Thu, 03 Dec 2026 21:50:00 GMT",
+        "publisher": "朝日新聞"
+      },
+      {
+        "title": "【本日の買い売り優勢状況】12/04トヨタ自動車の買い優勢金額は71.85億円 - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1N0NlVVRmNZLWdfeFBkbVpTZVZFT25KQzFZR1dDWDlWamZ5eHE5MkZzX1pEOE9nYjRRdXZsQVRPOF9fZC1JMG9obFVHVUhpWU1WRTRyaXg3QXZ3c3l1OTQzdnhtczdqSnp6NHFMTDF6RVd2NEh3SlFHWTJxQ2hIcW9nQmxwYXRjOHBzYWVialhDaUswa2hMcQ?oc=5",
+        "published": "Fri, 04 Dec 2026 06:45:01 GMT",
+        "publisher": "Moomoo"
+      },
+      {
+        "title": "トヨタ自動車の次世代戦略に熱視線 - 化学工業日報 電子版",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85S1NLSmdFMHVLRlRHLXNDVWhra09NRXhNN0lCYVp1S2dBSWZ0M3dpUGtOajVOVmFBWGFqbHA4VzN1U2NNNXd1M0I1TS1VM0xKRTUw?oc=5",
+        "published": "Thu, 03 Dec 2026 20:04:10 GMT",
+        "publisher": "化学工業日報 電子版"
+      },
+      {
+        "title": "【アナリスト予想】トヨタ自動車、27年3月期経常予想。対前週0.1%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdThhRWxEWTJsRXNQTVplakFmWll5bHc1NHFDYmtLa1hhbHVoSTNHNUxzTGVud2FYcWc0aEp3ZWNUMGVWaWR0Q3VXNVJMZ3RCeEFnLUNmc0dpQWQyNXhiZDJtcFY2c2NXS1BGemtRZUI0cGJ3MmVOZXhyekZXQ1h3cWRqYS1BajQ?oc=5",
+        "published": "Thu, 03 Dec 2026 13:46:47 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "トヨタと日産、工場停止を延長 安全や物流考慮、地震の影響拡大 - 山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82TUdXTjJNa0diWEttQU9tajRuYnhpdHlsN0ViZGpkWGVSbV9PdWM4cjNfdDdUeWRETkI0X0hISThHZ0MxSk1vRmFZUHpLVWJRUVN6VTBlcVB3eHgzM2kzQmtVSVkyaGxCd1BwbFh1OA?oc=5",
+        "published": "Thu, 03 Dec 2026 22:40:02 GMT",
+        "publisher": "山陽新聞"
+      },
+      {
+        "title": "欧州ＥＶ優遇、加盟国二分 - 埼玉新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZYi1feFkxSDQtczhmejZRWGlMYzV5NFZibWNHQ00tTUM0SE5MdnJJTTA2b0ZQazJvR3dQRVNHNkd5WmZSYjh2TzlyZktweVd2bktfQXB0RQ?oc=5",
+        "published": "Thu, 03 Dec 2026 20:59:00 GMT",
+        "publisher": "埼玉新聞"
+      },
+      {
+        "title": "「長所を磨くことが皆さんのミッション」 トヨタ自動車豊田章男会長 高校生に熱い授業【愛媛・今治市】 - TVer",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kQjlNNmZVSUVwTGlxdHBJRFh4MUw5VmpCOXctcHBDV0tJaFR0eUUwYlRqR19WVzUwcWx5SXZUUmhCNTM2QU1rQjBkMA?oc=5",
+        "published": "Thu, 03 Dec 2026 11:40:34 GMT",
+        "publisher": "TVer"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
+        "date": "2026-12-03 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正）「2027年3月期 第1四半期決算短信〔IFRS〕（連結)」補足資料の一部訂正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807513909.pdf",
+        "date": "2026-08-07 12:00:00"
+      }
+    ]
+  }
+}
