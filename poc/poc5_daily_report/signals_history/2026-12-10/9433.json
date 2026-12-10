@@ -1,0 +1,206 @@
+{
+  "code": "9433",
+  "name": "KDDI",
+  "generated_at": "2026-12-10T19:41:59+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近の四半期決算での約13.6%の営業減益に加え、株価の下支え要因だった自己株式取得が終了しており、短期的には上昇に向けた材料（カタリスト）が不足している。",
+        "evidence": "fundamental_view.points[0], fundamental_view.points[1]"
+      },
+      {
+        "reason": "60日騰落率が-5.09%と市場平均に劣後しており、25日移動平均線を下回る戻り売りの強いテクニカル形状を維持しているため、安易な買いは推奨されない。",
+        "evidence": "technical_view.points[0], technical_view.points[1], reference.last_close"
+      },
+      {
+        "reason": "国内10年債金利の上昇により、配当利回り（2.95%）の相対的な魅力が低下しており、マクロ環境がバリュエーションの重石となっている。",
+        "evidence": "fundamental_view.points[2], macro.rates.jgb_10y_percent=2.694"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日の日銀金融政策決定会合による金融政策変更に伴う金利上昇リスク",
+      "テクニカル上の抵抗線となっている25日線（2842.8円）を明確に上放れることができない場合の、直近安値（2719.5円）への下押しリスク",
+      "Forward PERの異常値に示唆される利益予想の急変や、データ算出の不確実性によるボラティリティの上昇"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"直近の四半期決算での約13.6%の営業減益に加え、株価の下支え要因だった自己株式取得が終了しており、短期的には上昇に向けた材料（カタリスト）が不足している。\",\n   \"evidence\": \"fundamental_view.points[0], fundamental_view.points[1]\"\n  },\n  {\n   \"reason\": \"60日騰落率が-5.09%と市場平均に劣後しており、25日移動平均線を下回る戻り売りの強いテクニカル形状を維持しているため、安易な買いは推奨されない。\",\n   \"evidence\": \"technical_view.points[0], technical_view.points[1], reference.last_close\"\n  },\n  {\n   \"reason\": \"国内10年債金利の上昇により、配当利回り（2.95%）の相対的な魅力が低下しており、マクロ環境がバリュエーションの重石となっている。\",\n   \"evidence\": \"fundamental_view.points[2], macro.rates.jgb_10y_percent=2.694\"\n  }\n ],\n \"risks\": [\n  \"2026年12月17日〜18日の日銀金融政策決定会合による金融政策変更に伴う金利上昇リスク\",\n  \"テクニカル上の抵抗線となっている25日線（2842.8円）を明確に上放れることができない場合の、直近安値（2719.5円）への下押しリスク\",\n  \"Forward PERの異常値に示唆される利益予想の急変や、データ算出の不確実性によるボラティリティの上昇\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 75,
+      "summary": "60日騰落率および対TOPIX相対騰落率がともにマイナスであり、中期的な下落トレンドが継続しています。テクニカル面でも25日線の下落とMACDの弱含みが続いており、戻り売りの圧力が強い局面と判断されます。",
+      "points": [
+        {
+          "point": "中期トレンドの明らかな悪化。60日騰落率（-5.09%）および対TOPIX相対騰落率（-2.34%）がいずれもマイナスとなっており、市場平均に対して劣後する下落基調にあります。",
+          "evidence": "price_technical.trend_60d"
+        },
+        {
+          "point": "短期移動平均線によるデッドクロス。5日線が25日線を下回る状態で推移しており、株価も25日線（2842.8円）を回復できていません。",
+          "evidence": "price_technical.sma5_vs_sma25, price_technical.last_close, price_technical.sma25"
+        },
+        {
+          "point": "MACDによる弱気シグナルの継続。MACDがシグナルを下回って推移（-3.87）しており、ヒストグラムもマイナス圏で反転の兆しが見られません。",
+          "evidence": "price_technical.macd, price_technical.macd_histogram"
+        }
+      ],
+      "cautions": [
+        "前夜のADRが+0.46%と上昇しており、寄り付き直後は買い戻しが先行する可能性があるため、飛びつき売りはリスクが高い。",
+        "RSI14が45.6と中立圏にあるため、明確な下落トレンド加速には直近安値の更新が必要です。"
+      ],
+      "key_levels": {
+        "support": 2719.5,
+        "resistance": 2842.8
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "直近の四半期決算での営業減益に加え、株価を下支えしてきた自己株式の取得が終了したことで、短期的にはカタリスト不足の状態にある。次週の日銀金融政策決定会合を控え、金利上昇局面での配当利回りの相対的な魅力度も意識されやすい。",
+      "points": [
+        {
+          "point": "直近四半期における営業利益の減少。2026年9月期の四半期営業利益は2,334億円と、前年同期（2,702億円）から約13.6%減少しており、利益成長の鈍化が懸念される。",
+          "evidence": "fundamentals.earnings_trend.quarterly"
+        },
+        {
+          "point": "自己株式取得の終了。2026年11月13日に発表された自己株式の取得終了により、需給面での強力なサポート要因が当面消失した形となっている。",
+          "evidence": "disclosures.items[0].title"
+        },
+        {
+          "point": "マクロ環境の変化と金利上昇。日本の10年債金利が2.694%まで上昇する中で、2.95%の配当利回りは優位性が低下しつつある。また、サービス業PMIも50.9へと低下傾向にある。",
+          "evidence": "macro.rates.jgb_10y_percent=2.694, fundamentals.valuation.dividend_yield_percent=2.95, macro.japan_pmi.services.latest_value=50.9"
+        }
+      ],
+      "cautions": [
+        "次回の日銀金融政策決定会合（12月17日〜18日）が1週間後に迫っており、金融政策の変更による金利上昇リスクがある。",
+        "Forward PERが1212.446という異常値を示しており、市場の利益予想が急減しているか、テクニカルな算出上の不確実性が存在している。",
+        "ディフェンシブ株としての特性から、全体相場が強気な局面では相対的なパフォーマンスが劣後する可能性がある。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "2025年度「経営マネジメント講座」受講生による同窓会・KDDI高輪本社見学会を開催しました。 - 埼玉大学",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaXFodVM5SXN1Rmx1OEt5eXVDY3JSb2Rhem8yMDczbW5UaWtBQkdaS0M3ZFdBbmhSb2ZMdFRuLTBDcVJTSXd4WklHMXdhU0xnQ2liRW5QaGY2d1QxNWdPUDRSeTVSaTg?oc=5",
+        "published": "Thu, 10 Dec 2026 03:33:47 GMT",
+        "publisher": "埼玉大学"
+      },
+      {
+        "title": "KDDI、羽生結弦選手の演技を「ゼロ距離」で体感できる「氷奏のゼロ」上映 1月15日から全国8会場で（ケータイ Watch） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHT2xxalcyLVhiMW9nRmxRaVlUaHNmY1dONGhHVnRPLVJ6am50Q0RrUVVad0RXZGVDUmFjODlvSVdxRXQ1UEZuZTdZbUo3NGZtSDB3TVFJeE5IdERRX1A3bXJrSjJnTlZkZGM2cEt5M2twanpEeUhJMW9TekdYMm8?oc=5",
+        "published": "Thu, 10 Dec 2026 09:10:00 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "「OPPO Find X10」をauから12月17日に発売 - KDDI ニュースルーム",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fNkxxc0N3YTFZR3hsY2x6UWNWQmppQ0xJZ3h2bW1RUUx4WkZOcm84Y0NNT1V1UFBreFZJdTRiTVB0TzhpM3c1SjVfV0VoSk5XRUNPWGwtaXlOTGVhMURiNE1MVV9TQkVBaW9jOQ?oc=5",
+        "published": "Thu, 10 Dec 2026 01:00:00 GMT",
+        "publisher": "KDDI ニュースルーム"
+      },
+      {
+        "title": "KDDI、羽生結弦のXRシアター作品『氷奏のゼロ』を全国8会場で上映 - Mogura VR",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yaEFLcVpKaWJ4bmo4ZkF6N1JGb1EwOWdvbXZvRlg0Z0p0TTZKNjMycXdnY29NWDFESlA2NDdwMDVmMzZmdWhPdkVOdXJZWnllejJZVVhIU3JwVEtwTThvVjVNUWRtcDhlTE1KTml1c2xSV0s5OXc?oc=5",
+        "published": "Thu, 10 Dec 2026 05:06:03 GMT",
+        "publisher": "Mogura VR"
+      },
+      {
+        "title": "KDDIら、羽生結弦のVR作品『氷奏のゼロ』を2027年1月15日から映画館で上映 - dreamseed.blog",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NRmtGVWJrNVZZMXBDbjVSMGhkMWhtR2FoVDZwTDgxSHY4cmFZT3RNSGp1UmppeXBELUhTTmhWYlJaOEpUWF9MY1Rrcw?oc=5",
+        "published": "Thu, 10 Dec 2026 07:35:52 GMT",
+        "publisher": "dreamseed.blog"
+      },
+      {
+        "title": "羽生結弦選手の演技をゼロ距離で体感！KDDI「HANEW EXPERIENCE」Immersive Zero 羽生結弦『氷奏のゼロ』 - Dtimes",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtZmtwd2J5QjJZRUJucXlsTzZ5SEV4YVJ4OWlYUG5LTDB2aXNkVXROWk8xcF83VERjVGJKYWU5UWNCU0ZDUnc?oc=5",
+        "published": "Thu, 10 Dec 2026 08:02:29 GMT",
+        "publisher": "Dtimes"
+      },
+      {
+        "title": "KDDIらがドローンと衛星との直接通信に対応、衛星通信でドローンはどう変わるのか - マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoT08xSDV0Q1VlMFNGbUI0QVdEQkRrLU1iV0tTTlB0cmhGSHRaMG1DUkozWkZxR21EUlBoQmFzZU5ENzRaa0Q1ajZLTU9qa3V1VDNXM3VJbGMzVzdETFo5TG5VRTZmUlFTc3JURUVwcw?oc=5",
+        "published": "Thu, 10 Dec 2026 01:51:43 GMT",
+        "publisher": "マイナビニュース"
+      },
+      {
+        "title": "「スピードと品質の両立」を実現、KDDIがAI駆動開発体感ワークショップ開催 - NewsTV",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE80eG5DcnN1d190UnZ0NWM0c2lyS1BsX0t0ekhqdHVDM2pDN1FrMUFUaWZTTjJIUThTal9ZVkNaUjdVVFVM?oc=5",
+        "published": "Thu, 10 Dec 2026 01:42:39 GMT",
+        "publisher": "NewsTV"
+      },
+      {
+        "title": "「Immersive Zero 羽生結弦『氷奏のゼロ』」先行体験会、アイスリンクに入り込んで観る感覚 - ナタリー",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56NVRTMmRvNnBCclJ5b0k4bUktUDRhNjYweEhMazhZMkVaMnlPNGw1UjU5bDhGLS16RDNfc3hWbGdlaFpiNEVRdG05R2c?oc=5",
+        "published": "Thu, 10 Dec 2026 09:41:00 GMT",
+        "publisher": "ナタリー"
+      },
+      {
+        "title": "来店を待つのではなく会いに行く KDDIが山口県で移動型店舗を展開 - PR EDGE",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBTUEVWbWRPc2s2eTBRblBsdUU0cTFmdjNIelZDZnZZRWUtLVJlQVZXdER4a2IzcTBxSFdGYTBR?oc=5",
+        "published": "Wed, 09 Dec 2026 22:00:27 GMT",
+        "publisher": "PR EDGE"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578145.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期　第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566017.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566585.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算詳細資料（データブック）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566593.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566603.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545526.pdf",
+        "date": "2026-10-06 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533350.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "業績連動型株式報酬制度の継続に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512616.pdf",
+        "date": "2026-08-07 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512648.pdf",
+        "date": "2026-08-07 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第1四半期決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806511956.pdf",
+        "date": "2026-08-07 15:45:00"
+      }
+    ]
+  }
+}

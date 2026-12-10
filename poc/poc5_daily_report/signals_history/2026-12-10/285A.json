@@ -1,0 +1,211 @@
+{
+  "code": "285A",
+  "name": "キオクシアホールディングス",
+  "generated_at": "2026-12-10T19:47:49+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "直近14日以内に同一銘柄（2026-12-01）への buy シグナルが存在するため、再エントリー抑制のルールに基づき hold（継続監視）とする。",
+        "evidence": "reference.recent_buy"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家の strength が 50 と買基準（70以上）を満たさず、強弱材料が拮抗している。",
+        "evidence": "fundamental_view.strength=50"
+      },
+      {
+        "reason": "テクニカル専門家も stance が neutral であり、中期的な下落トレンドと短期的な反発期待が混在している。",
+        "evidence": "technical_view.stance='neutral'"
+      }
+    ],
+    "risks": [
+      "次回決算発表（2027年1月28日）を控えており、業績動向への警戒感が高まるリスクがある。",
+      "日銀の金融政策決定会合（2026年12月17日〜18日）による為替や金利変動の影響を受ける可能性がある。",
+      "NAND価格の急落や工事停止報道といったファンダメンタルズ上の逆風による株価乱高下リスク。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内に同一銘柄（2026-12-01）への buy シグナルが存在するため、再エントリー抑制のルールに基づき hold（継続監視）とする。\",\n   \"evidence\": \"reference.recent_buy\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家の strength が 50 と買基準（70以上）を満たさず、強弱材料が拮抗している。\",\n   \"evidence\": \"fundamental_view.strength=50\"\n  },\n  {\n   \"reason\": \"テクニカル専門家も stance が neutral であり、中期的な下落トレンドと短期的な反発期待が混在している。\",\n   \"evidence\": \"technical_view.stance='neutral'\"\n  }\n ],\n \"risks\": [\n  \"次回決算発表（2027年1月28日）を控えており、業績動向への警戒感が高まるリスクがある。\",\n  \"日銀の金融政策決定会合（2026年12月17日〜18日）による為替や金利変動の影響を受ける可能性がある。\",\n  \"NAND価格の急落や工事停止報道といったファンダメンタルズ上の逆風による株価乱高下リスク。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "短期的なゴールデンクロスやMACDのヒストグラム改善が見られる一方で、60営業日で-49.86%の大幅下落という強い中期下落トレンドが継続しており、強弱の材料が拮抗している。",
+      "points": [
+        {
+          "point": "5日線が25日線上にあるゴールデンクロスを形成し、MACDヒストグラムもプラス圏で推移している。",
+          "evidence": "price_technical.sma5_vs_sma25='golden(5日線が25日線の上)', price_technical.macd_histogram=314.76"
+        },
+        {
+          "point": "直近60営業日の騰落率が-49.86%と対TOPIX相対でも大幅なマイナスであり、中期的な下落トレンドから脱却できていない。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-49.86, price_technical.trend_60d.relative_to_topix_60d_pct=-47.11"
+        },
+        {
+          "point": "前夜のNY市場で半導体セクターETFやSOX指数が3%超の上昇を見せており、寄り付きへのプラス影響が期待できる。",
+          "evidence": "us_overnight.sector_proxy.change_1d_pct=3.04, us_overnight.sox_index.change_1d_pct=3.29"
+        }
+      ],
+      "cautions": [
+        "中期下落トレンドが継続しているため、直近の反発や前夜の米国半導体株高が一時的なリバウンドに留まるリスクがある。",
+        "ボラティリティが高く、数日単位で大きな陰線を伴う下落（12月4日の-6.05%や12月9日の-5.68%など）が再発する可能性がある。"
+      ],
+      "key_levels": {
+        "support": 8879.48,
+        "resistance": 9745.6
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近の好決算や大規模な株主還元方針の一方で、NAND価格急落や工事停止報道といった逆風が重荷となっており、強弱材料が拮抗している。",
+      "points": [
+        {
+          "point": "2026年3月期および直近の四半期において大幅な増収増益を記録している。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "大規模な自己株式の取得枠設定や米国預託株式の新規公開に向けた動きなど、積極的な資本政策が示されている。",
+          "evidence": "disclosures"
+        },
+        {
+          "point": "NAND価格急落やNscale工事停止報道が重荷となり、株価が乱高下している。",
+          "evidence": "news"
+        }
+      ],
+      "cautions": [
+        "次回決算発表（2027年1月28日）を控えている。",
+        "日銀の金融政策決定会合（2026年12月17日〜18日）による金利や為替への影響に注意が必要である。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-01",
+    "days_ago": 9,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "2兆2,149億円の配当金！キオクシアHDで注目の「臨時決算」とは？子会社配当と株主還元の関係を解説 - トウシル",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QNUpVZklUcldVWnhadTdJUlFJTk9CSVN0ZUMtQ3VuQjBKbTF3MlBBTnppVzUyMlVTZ19UWFNkYzJYaWI3eDVTQnN4V1pDXzNFSU81RkpQQjUyZw?oc=5",
+        "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+        "publisher": "トウシル"
+      },
+      {
+        "title": "キオクシア、一時8%高から一転失速 NAND価格急落とNscale工事停止報道が重荷 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNzRzR2ZfYm9zMVpjYS1PQjFVTnVUcEVYNDNlVThhWE5vbTc0N2dETkYzRUdmMlQ4MVM0TnVMdkx2LTRvUlRaR0FaaW1neENGWENEeGQ5SXM0WFB1WGJ1Qmc4RzJsVG1tQl9NVHZtMUdzbW80?oc=5",
+        "published": "Thu, 10 Dec 2026 08:26:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "キオクシア巨大自社株買い「2.2兆円・25％」の数字だけでは見えてこないその本質 投資家が注目すべきは「買った株の行方」、ポイントとなる米国預託株式と臨時決算（マネーポストWEB） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTG5OZ09iQUdSb2FveFhNMHhkQm1CMEVKblZGN0wwblV0RXRQYjhCVTJlNFlhU0g4SF8ydW4ybGZFRkxBRXJQNThCeS1ldW9QZ1htcXFhYWlNNjBaZE8tdndsUW9rN3ZjZGg5VFYzQmlPQmV4OWt3LV9JR2RlOHJRajRtQjlnRGtoSXN1dGJB?oc=5",
+        "published": "Thu, 10 Dec 2026 08:15:00 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "＜特別気配＞ キオクシア、ＳＢＧ、アドテストが買い気配 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzT2NMQlljbjkxX0FueWs1UjI0NlFHQ044amVOZEtyWXoxQzYyZ3J1S2diRkNGYU0yR1gxYzJ5SjRxMzBSNGYyMmZkRm15M0c4aW5tMlRxaUlLSE5fS3BHbw?oc=5",
+        "published": "Thu, 10 Dec 2026 00:03:42 GMT",
+        "publisher": "株探"
+      },
+      {
+        "title": "ホンダ社長に四竈氏、幹部が明かす「異例の早期内定」の裏事情とは？・【27年の証券業界】最高益水準の好決算に潜む“死角”・【ちょる子×kenmo】キオクシア乱高下「モメチン相場」は復活するのか？ - ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84V0tEekhkaUwzd3VfT29fbTJGUGNnd2l2RHVIbnpfNE9aQkJEQ2xUTUpuSzJGS0ZvSEdaUkdDS21BbDFFb0xOVGcwaEQ?oc=5",
+        "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "publisher": "ダイヤモンド・オンライン"
+      },
+      {
+        "title": "日経平均は反落、半導体株の失速が重荷に キオクシアは大幅安 - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXJwRS1xNUdvMjFqcXZoTm45VlRHWDdRWjcwczZSRHNlSWtVUDlXeFBhM1A1cmtyMkZoSEI4QXVIcmFwczlFdmNNZ3JLMFZiVmg3aGNwaXUyTi1mU0JIbWhuUTdHblNfbFRwSUpvZzhVMDRfMFlpdFpMc3FpeHZHSEk0SUsxMjA4YkJ2a29lWVdnSFd3WGgwU1FoQUpJbEhtUVVrNm5lMGNKakhtQ2RxZ3hJSTR1ci1ycXluYg?oc=5",
+        "published": "Thu, 10 Dec 2026 08:45:49 GMT",
+        "publisher": "Moomoo"
+      },
+      {
+        "title": "キオクシア株、一時8%高も上げ幅縮小｜Nscale報道で半導体に売り、NAND安も重荷 - CRYPTO TIMES",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wYUZ4b1Z4YjRub05mODFNMTB5UDVJOWh3X2tSUlRNdGVsM3M2ZUJOYkhTSG9ZZFdwRnVnaW9qLVZweDBuWDQ5UFZaTjQ0QkdKWHA4RlVsWDBLai13M2RFVmF3TmpiODA0dlRGb0kzbw?oc=5",
+        "published": "Thu, 10 Dec 2026 08:04:34 GMT",
+        "publisher": "CRYPTO TIMES"
+      },
+      {
+        "title": "キオクシア+1.59％高、SUMCO+1.31％高など「半導体・AI関連株7選」10日の終値・騰落まとめ（12月10日） - LIMO | くらしとお金の経済メディア",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VbHhjdC0wZzcwaFVvUlFqQUdQUGNOeGZLNm9uMnp5S01qOWNLUVBxTjdOb05xemVIOWV6VXRWZWRUVEVjZHdEbDV0WWI?oc=5",
+        "published": "Thu, 10 Dec 2026 07:20:00 GMT",
+        "publisher": "LIMO | くらしとお金の経済メディア"
+      },
+      {
+        "title": "キオクシアＨＤ---25日線を支持線としたリバウンドに期待 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOMVBEeEdkMm9CTXk1YUFHZFpPYXFmNEFmRVVCaVBweVdVY1FURXQ0QXM4X2xOal84RU4xZUwtX1ZaR3V1elN4ZUN3RzQ1dU9wOXZON0MyUDRjbG1HREw3Nw?oc=5",
+        "published": "Wed, 09 Dec 2026 23:33:38 GMT",
+        "publisher": "株探"
+      },
+      {
+        "title": "キオクシアＨＤ---25日線を支持線としたリバウンドに期待 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RNmxtR1lIQUFsVkZFMGROLVZuNWV1SXJZcG1RbUdITklPVTZOTnl0NDlKT1NkS0VoYzNOZ0NETXVpR3FiWUJOUE5lLWNvTE03Q2c3V3Q2cnYtdzJVa3UzRExIcHNkYUJwX2x4N3A2NnQ?oc=5",
+        "published": "Wed, 09 Dec 2026 23:33:00 GMT",
+        "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "当社普通株式を裏付けとする米国預託株式の米国内での新規公開に向けたForm F-1登録届出書ドラフトのコンフィデンシャル・サブミッションに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592017.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得枠設定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592015.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "連結子会社からの配当金受領に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261125585950.pdf",
+        "date": "2026-11-25 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561535.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "株主還元方針及び剰余金の配当（中間配当・初配）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561562.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "連結子会社間の合併に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561544.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "サンディスクコーポレーションとの投資計画に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260827527338.pdf",
+        "date": "2026-08-27 17:50:00"
+      },
+      {
+        "title": "（訂正）「主要株主である筆頭株主の異動に関するお知らせ」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260817521854.pdf",
+        "date": "2026-08-17 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517251.pdf",
+        "date": "2026-08-10 18:15:00"
+      },
+      {
+        "title": "主要株主である筆頭株主の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517256.pdf",
+        "date": "2026-08-10 18:15:00"
+      }
+    ]
+  }
+}

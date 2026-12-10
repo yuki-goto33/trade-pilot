@@ -1,0 +1,202 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-10T19:30:43+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家の strength が 60 であり、買付基準である 70 に満たず、カタリスト不足のため様子見とする。",
+        "evidence": "fundamental_view.strength=60"
+      },
+      {
+        "reason": "テクニカル専門家の stance が neutral であり、短期的な調整圧力（MACDの下落など）が強いため押し目確認が必要である。",
+        "evidence": "technical_view.stance=neutral, technical_view.points[1]: macd_histogram=-14.35"
+      }
+    ],
+    "risks": [
+      "7日後に次回日銀金融政策決定会合（2026-12-17〜2026-12-18）を控えており、円高方向への急激な為替変動リスクが存在する。",
+      "短期的には25日移動平均線（3410.56円）を下回っており、調整が長引く可能性がある。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家の strength が 60 であり、買付基準である 70 に満たず、カタリスト不足のため様子見とする。\",\n   \"evidence\": \"fundamental_view.strength=60\"\n  },\n  {\n   \"reason\": \"テクニカル専門家の stance が neutral であり、短期的な調整圧力（MACDの下落など）が強いため押し目確認が必要である。\",\n   \"evidence\": \"technical_view.stance=neutral, technical_view.points[1]: macd_histogram=-14.35\"\n  }\n ],\n \"risks\": [\n  \"7日後に次回日銀金融政策決定会合（2026-12-17〜2026-12-18）を控えており、円高方向への急激な為替変動リスクが存在する。\",\n  \"短期的には25日移動平均線（3410.56円）を下回っており、調整が長引く可能性がある。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 65,
+      "summary": "中期トレンドはTOPIXを大幅にアウトパフォームする強気圏を維持しているが、短期的には25日移動平均線を割り込み、MACDヒストグラムのマイナス幅が拡大するなど調整圧力が強まっている。",
+      "points": [
+        {
+          "point": "中期的な上昇トレンドは依然として強固であり、60営業日騰落率は対TOPIXでも大幅なプラスを維持している。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=13.53, relative_to_topix_60d_pct=16.28"
+        },
+        {
+          "point": "短期的にはMACDがシグナルを下回り、ヒストグラムがマイナス圏で拡大を続けており、下落モメンタムの強まりを示唆している。",
+          "evidence": "price_technical.macd_histogram=-14.35, macd=47.31 < macd_signal=61.66"
+        },
+        {
+          "point": "株価がSMA5およびSMA25の両方を下抜けており、直近の高値圏からの調整が明確化している。",
+          "evidence": "price_technical.last_close=3373.0, sma5=3423.6, sma25=3410.56"
+        }
+      ],
+      "cautions": [
+        "前夜のADRが-1.15%と軟調であり、翌営業日の寄り付き段階から売りが先行するリスクがある（us_overnight.adr.change_1d_pct=-1.15）。",
+        "市場全体のボラティリティを示すVIX指数が上昇傾向にあり、地合いの不安定化が懸念される（macro.indices.vix.change_1d_pct=3.23）。",
+        "25日移動平均線（3410.56円）を早期に回復できない場合、調整が長引く可能性がある。"
+      ],
+      "key_levels": {
+        "support": 2981.5,
+        "resistance": 3410.56
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "業績のピークアウト感と年次減益トレンドが重石となる一方、歴史的な円安水準と堅調な製造業PMIが下値を支える構図。直近で自社株買いの結果公表といった還元材料が出たものの、1週間後の日銀会合を控えた為替変動リスクへの警戒から、現時点では中立的な判断とする。",
+      "points": [
+        {
+          "point": "本業の利益成長の鈍化。連結営業利益は2024年3月期の5.3兆円をピークに、2026年3月期には3.7兆円規模まで減少するトレンドにある。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "継続的な株主還元の実施。2026年12月8日に自己株式の公開買付け結果を開示するなど、資本効率向上と株主還元への積極姿勢を継続している。",
+          "evidence": "disclosures (2026-12-08)"
+        },
+        {
+          "point": "輸出採算に有利なマクロ環境。ドル円161円台の円安推移に加え、日本の製造業PMIが53.6と拡大を示しており、外需の底堅さが業績をサポートする要因となっている。",
+          "evidence": "macro.indices.ドル円=161.07, macro.japan_pmi.manufacturing.latest_value=53.6"
+        }
+      ],
+      "cautions": [
+        "次回の日銀金融政策決定会合が7日後に控えており、円高方向への急激な揺り戻しは輸出企業の業績予想を大きく下振れさせるリスクがある (macro.boj.monetary_policy_meeting)",
+        "中国メーカーの台頭による世界シェア25%への肉薄など、既存の競争環境が激化している (news: 中国車が世界シェア25%に迫る)",
+        "中小企業景況調査における仕入価格DIと販売価格DIの乖離（36.9 vs 18.1）が大きく、サプライチェーン全体でのコスト転嫁圧力が利益率を圧迫する懸念がある (macro.jfc_sme_survey)"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "トヨタ自動車/トヨタグループ株式ファンド【7931603B】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JV1VLT19ZNXNfQkxlaUo1NWtJRjZrcGZ2Q2dVMmtjVWpxSUhUbXg4Wjc1dDRBN0ZHV0JhdHRuWTQzdHZ2YkNuYWFLaEJ6U0xBZlluZQ?oc=5",
+        "published": "Thu, 10 Dec 2026 07:31:30 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日本郵船／トヨタ自動車など4社合同で女性管理職交流会を開催、40人が参加 - 物流ニュースのLNEWS",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15aDFSRnlfeE9Uand0LTkzNF9XY2tZMXAtQm02QWFRZEV0eTJYNE80Y1hxMnVmUzFKaHBVZE9OSFY2RHJqR29kak45RmQyRlE0RUpDNQ?oc=5",
+        "published": "Thu, 10 Dec 2026 06:17:02 GMT",
+        "publisher": "物流ニュースのLNEWS"
+      },
+      {
+        "title": "「物価高でありがたい…」熊本トヨタ自動車が 県こども食堂ネットワークに米160キロを贈りました。 - 日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2dOUFRSRlk0SUp4dkRaQldjRGRsZEZFZnlKaF9BdGtTSk1HeHo0MzlPY3o4Q01yWUh6VXdSZXllVktwWWFMaEd2V2JPbUlvUTEwYXVHdXNkS0xkMWw5ZXhRWGdWa25yMmFUeFBtMElIbVlxTlA0ejZERGl0Zm9FTFFyNXE3UVE?oc=5",
+        "published": "Thu, 10 Dec 2026 07:32:00 GMT",
+        "publisher": "日テレNEWS NNN"
+      },
+      {
+        "title": "「物価高でありがたい…」熊本トヨタ自動車が 県こども食堂ネットワークに米160キロを贈りました。 - TVer",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVTRyWUkzTmQtTTYyOGFsNk4yal9VcWxucVd1UmNnallzSWNMamV5U1BuYi13UTg5Y19WU3AwMHhCZkxRbDlnelNiSQ?oc=5",
+        "published": "Thu, 10 Dec 2026 09:15:20 GMT",
+        "publisher": "TVer"
+      },
+      {
+        "title": "国学院大野球部が卒業生の進路を公表 前主将の赤堀颯はトヨタ自動車 日本通運、西部ガス、積水ハウス… 野球継続は11人 - サンスポ",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySmRwdUNOcEZiRE4yWXJwSExEQk11cVp2UkNqcXFBdmJPbks2a25pWWFhOEljWnk3a0c5U1cxVnpuOENjdnJXQ1M4Wm5RYVk5dW94S05NN0t3RDFjTGRhMWNvbkZHNGpDQm1GbUdXTUUwRHR5dkE?oc=5",
+        "published": "Thu, 10 Dec 2026 08:39:26 GMT",
+        "publisher": "サンスポ"
+      },
+      {
+        "title": "トヨタ自動車開発「次世代モビリティ」で何する？島根大学の学生が活用法提案へ「地域をつなぐ存在に」 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZi1rTnRfNm5LVUhrQXNGVGZsdHhhTTZPdGhLMnRKeUNQWl8ydkhQOEo2WHliUXlMcTZ4QXg0MWFRQnc1cDNGX05tZ2NKdVV4REVCcEdJb0R6V0FQSWgxN2hOQU9HNEJfX2pobURvSzg5dGRQZU1sSkhCbnd2aG1PUXctTGxyVGxm0gGIAUFVX3lxTE9mLWtOdF82bktVSGtBc0ZUZmx0eGFNNk90aEsydEp5Q1BaXzJ2SFA4SjZYeWJReUxxNnhBeDQxYVFCdzVwM0ZfTm1nY0p1VXhERUJwR0lvRHpXQVBJaDE3aE5BT0c0Ql9famhtRG9LODl0ZFBlTWxKSEJud3ZobU9Rdy1MbHJUbGY?oc=5",
+        "published": "Thu, 10 Dec 2026 01:30:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "「物価高でありがたい…」熊本トヨタ自動車が 県こども食堂ネットワークに米160キロを贈りました。 - Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uYkFMa2xLSlYzbUdqWGwzSG1uSGRNdGlpWW90MHBPVEpwd1c2dWJmMnk3elIwU3dyMVhwbmV0Y0RmVmwta2wwWVNSRjRTSFpzYV9falV3dHJuck9ZdmV2NG1WYnA1ckhxZUoxV2NR0gFuQVVfeXFMT25iQUxrbEtKVjNtR2pYbDNIbW5IZE10aWlZb3QwcE9USnB3VzZ1YmYyeTd6UjBTd3IxWHBuZXRjRGZWbC1rbDBZU1JGNFNIWnNhX19qVXd0cm5yT1l2ZXY0bVZicDVySHFlSjFXY1E?oc=5",
+        "published": "Thu, 10 Dec 2026 07:32:00 GMT",
+        "publisher": "Infoseek"
+      },
+      {
+        "title": "中国車が世界シェア25%に迫る、VW最終赤字の一方でトヨタが踏みとどまる理由 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NeVB0UEw1MU9hNHEtMGxKUERULVZLejB3T1RQbEZIN3hWdnUzVTJPVDE4cmZrUHlETTBTWGVid0VlalVkRWo2ZFlWekU2WHRXcmt5R1pTaFFoOUZacFNMWERiOUJzdjZhSEY3TGVzcHhHS3BY?oc=5",
+        "published": "Thu, 10 Dec 2026 06:26:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "トヨタがロボット事業参入、新興国向けA～Cセグ車に共通PF - 日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhVldwXy1ldWQxNjh5bWg1Vk5JNmNSeFZ4R2EwU3lxSW5JQ3BiVC1yV1lhM2NXVTdPTHlDbFJGcW9OVVdiYnM2UURMSkVnVGxjZXZtRHVBMmlHTjY4bVdQcElZQ3ZjNDA?oc=5",
+        "published": "Wed, 09 Dec 2026 20:00:00 GMT",
+        "publisher": "日経クロステック"
+      },
+      {
+        "title": "【第103回箱根駅伝】解説は大志田秀次、柏原竜二、山川拓馬、平林清澄に決定！ 実況陣には田中悠登アナも加わり、5大学の元キャプテンが集結！【文化放送】 - 文化放送",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aVERtNW1RakdlQ3RtRi1QeVNfOHNuMTZLVS0zUmU2SVNCNEZVb2N1dDBScThKSTBnR0RRVmtxdlJCUzJQdUZEbXlkM2FJYWVkVVQweUV3?oc=5",
+        "published": "Thu, 10 Dec 2026 10:04:50 GMT",
+        "publisher": "文化放送"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の公開買付けの結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593182.pdf",
+        "date": "2026-12-08 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
+        "date": "2026-12-03 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      }
+    ]
+  }
+}

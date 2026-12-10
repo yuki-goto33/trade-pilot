@@ -1,0 +1,203 @@
+{
+  "code": "8058",
+  "name": "三菱商事",
+  "generated_at": "2026-12-10T19:43:48+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-11-26）に同一銘柄へ buy シグナルを出しているため、ルールに従い新規の buy は見送り hold とする。",
+        "evidence": "reference.recent_buy.date=2026-11-26, days_ago=14"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家の見解が neutral（strength=50）であり、新規買いの必須条件である strength≥70 を満たしていない。",
+        "evidence": "fundamental_view.stance=neutral, fundamental_view.strength=50"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日に予定されている日銀の金融政策決定会合に向けた金利変動リスク。",
+      "次回の決算発表（2027年2月4日）に向けた業績動向への警戒。",
+      "前夜のNY市場におけるADR下落による短期的な寄り付きの売り圧力。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内（2026-11-26）に同一銘柄へ buy シグナルを出しているため、ルールに従い新規の buy は見送り hold とする。\",\n   \"evidence\": \"reference.recent_buy.date=2026-11-26, days_ago=14\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家の見解が neutral（strength=50）であり、新規買いの必須条件である strength≥70 を満たしていない。\",\n   \"evidence\": \"fundamental_view.stance=neutral, fundamental_view.strength=50\"\n  }\n ],\n \"risks\": [\n  \"2026年12月17日〜18日に予定されている日銀の金融政策決定会合に向けた金利変動リスク。\",\n  \"次回の決算発表（2027年2月4日）に向けた業績動向への警戒。\",\n  \"前夜のNY市場におけるADR下落による短期的な寄り付きの売り圧力。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bullish",
+      "strength": 65,
+      "summary": "短期の移動平均線がゴールデンクロスを維持し、MACDもシグナルを上回るなど強気のシグナルが出ています。",
+      "points": [
+        {
+          "point": "5日線が25日線の上位に位置するゴールデンクロスを形成しています。",
+          "evidence": "price_technical.sma5_vs_sma25=golden(5日線が25日線の上)"
+        },
+        {
+          "point": "MACDがシグナル線を上回っており、ヒストグラムもプラス圏で推移しています。",
+          "evidence": "price_technical.macd=77.89, price_technical.macd_signal=76.57, price_technical.macd_histogram=1.32"
+        },
+        {
+          "point": "RSIは59.7と中立圏からやや強めの水準であり、極端な買われすぎや売られすぎはありません。",
+          "evidence": "price_technical.rsi14=59.7"
+        }
+      ],
+      "cautions": [
+        "前夜のNY市場におけるADR（MSBHF）が下落しており、当日の寄り付きで売り圧力がかかる可能性があります。",
+        "中期60営業日のトレンドにおいては直近の高値圏からの調整局面に留意が必要です。"
+      ],
+      "key_levels": {
+        "support": 5204.56,
+        "resistance": 5465.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "三菱商事は継続的な自己株式取得や堅調な製造業PMIに支えられているものの、直近四半期における利益の変動や次回の金融政策決定会合等のイベントを控え、中立的な見通しとする。",
+      "points": [
+        {
+          "point": "自己株式の取得・消却等の株主還元に関する開示が継続的に行われている。",
+          "evidence": "disclosures.itemsの2026-12-01付「自己株式の取得状況に関するお知らせ」および2026-11-04付「自己株式取得及び自己株式消却に係る事項の決定に関するお知らせ」"
+        },
+        {
+          "point": "日本の製造業PMIは50を上回る水準で推移しており、関連する事業環境を下支えしている。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6"
+        }
+      ],
+      "cautions": [
+        "2026年12月17日〜18日に予定されている日銀の金融政策決定会合に向けた金利変動リスク。",
+        "次回の決算発表（2027年2月4日）に向けた業績動向への警戒。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-11-26",
+    "days_ago": 14,
+    "confidence": 75,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "“天才たち”の起業に伴走京都大学で挑んだスタートアップ支援 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWEFVX213Z0RDNjRYcXJJT2k2QmE2QjhWcWNObGY2R1BfSk5WVEJxc3R2TXo2NFlja3IySTRHeDF2Q2FWdDY2T1BCNk1wdw?oc=5",
+        "published": "Thu, 10 Dec 2026 01:19:50 GMT",
+        "publisher": "朝日新聞"
+      },
+      {
+        "title": "三菱商事の「1兆円自社株買い」は何を意味するのか？日本企業の株主還元ラッシュが2027年も続くと考える3つの理由 - note",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FNTVLS25iVWhHSWJjeDdNdFNXUmhtS1BlX195djF3elRTU28xeDhLNDlnZlI0dHYteC1OSjdnb3U4Zmc3UFJrdDV6NU8yc3pSNXJ3ZUF4bDlNOVU?oc=5",
+        "published": "Thu, 10 Dec 2026 03:00:00 GMT",
+        "publisher": "note"
+      },
+      {
+        "title": "三菱商事株式会社がかどや製油株式会社＜2612＞株式の変更報告書を提出 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnJFRThmVWpldnZQN0ZsWHpBc2VFOVRUcC1lRTUzWDdjdmRFS2Y2YTdRN181cUlkbzlvNVFON19uRWtOdXhWY1ZQUFk2S015TnkyMy1LZ2dtSzNSUlVtbDhYVGVKb3Rxai16SUpJeVpxRDFUbjBpbkYwX3d2QmVxZ2JfZGpYdjhRVWfSAYoBQVVfeXFMUFpyRUU4ZlVqZXZ2UDdGbFh6QXNlRTlUVHAtZUU1M1g3Y3ZkRUtmNmE3UTdfNXFJZG85bzVRTjdfbkVrTnV4VmNWUFBZNktNeU55MjMtS2dnbUszUlJVbWw4WFRlSm90cWoteklKSXlacUQxVG4waW5GMF93dkJlcWdiX2RqWHY4UVVn?oc=5",
+        "published": "Thu, 10 Dec 2026 06:38:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "画像 | バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EMmNhRFIxdnZTdFAyRFJVR0RlUThBMjF5VGJDY3NWb2cwaFhWQnhhRmxmOEdrYXQxMWhra3pGMnJYOUtzTEV0LV8zQ2xXNTUzcjgtZ25Bbw?oc=5",
+        "published": "Thu, 10 Dec 2026 00:30:00 GMT",
+        "publisher": "東洋経済オンライン"
+      },
+      {
+        "title": "【北陸３県イイトコどり～】お歳暮にいかが - KNB WEB",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ta1JreF9ZVDhidlFLd1RfSnRiN0M4Z2R0eURjSVpwU3pmZm9BblNwM1MxSllBajNaMVVmSnYwZmp4Nm9Qc1FZaF9Da182RXNuQnY1WHpKOThlNVppZUZRWndB?oc=5",
+        "published": "Thu, 10 Dec 2026 10:02:40 GMT",
+        "publisher": "KNB WEB"
+      },
+      {
+        "title": "東ガス、カナダからバイオメタン輸入／調達ルート多様化 – - 電気新聞ウェブサイト",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9haGtzZHJWYTNUaVNOVUs3dUhZb0RnXzhJdVBuSXVzUWRqRDhlSkdRUjB5ZGJ2UnBDNXctSnRSUjFMd3FNV1l0V2xDRlhMRkhva2dMS3dhWQ?oc=5",
+        "published": "Wed, 09 Dec 2026 22:43:09 GMT",
+        "publisher": "電気新聞ウェブサイト"
+      },
+      {
+        "title": "東海商工会議所連合会 「広域連携の強化を」 ３年ぶり会頭会議を開催 - 中部経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5emlERnhtTW9VdjdibkxpMTJGQ2cxOGlCTlpoWGZ4UW1mZ3ZidE5pd05KWS1vYmZOdkVhMWpDOXh6VmVFMm16SHVISnRaOER4Tks4NWNwY2hqVWlaeUtwWHpTT3NDVXpBQTFHYkZYel9WOWc?oc=5",
+        "published": "Wed, 09 Dec 2026 20:00:00 GMT",
+        "publisher": "中部経済新聞"
+      },
+      {
+        "title": "【決算後に明暗くっきり】7大商社から専門商社まで、2027年に仕込みたい商社株・注目銘柄ベスト20【双日は何位？】 - note",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TMEpkY0NMSHJCby1Delh3d1YxekZueG5pd21fSVBsd3V0Q2hXX2RnaFJLOWszLU9BSTRHd0FzQ2NYOVEwcDlpM0xwOHJFNlowSFRYbEI3M3YtRWM?oc=5",
+        "published": "Thu, 10 Dec 2026 02:30:00 GMT",
+        "publisher": "note"
+      },
+      {
+        "title": "カンロ、Kanro America Inc.の新CEOに白岩康二郎氏 - Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1ZTV6RFExbXhGdzRQYmZJbFFIbElGbjdkalAzaUlxQm5rYldOVi1KSnhKc2dsVEFEWllZX202Q0FISnBiSE5v?oc=5",
+        "published": "Thu, 10 Dec 2026 05:00:02 GMT",
+        "publisher": "Dellows News"
+      },
+      {
+        "title": "日経平均は反発、ソフトバンクGが1銘柄で約148円分押し上げ - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcm93NTYyYWd6TnNqeVF5dEVmZHlDamVfTFh1ZzR6VEVlUnp6WW1vc2JqNmJuUlM3YVd5NnNBZjhxbnZNNzNxM3NCSTMxWmlDNFJWdmdnUVlXcmoxNzJ1TnE2WkpVblEzTWY5UWc0dGdGNVhaYkxTR3pzdHFEMjhKV2J4ZXZQRFhndGJLRdIBjAFBVV95cUxPcm93NTYyYWd6TnNqeVF5dEVmZHlDamVfTFh1ZzR6VEVlUnp6WW1vc2JqNmJuUlM3YVd5NnNBZjhxbnZNNzNxM3NCSTMxWmlDNFJWdmdnUVlXcmoxNzJ1TnE2WkpVblEzTWY5UWc0dGdGNVhaYkxTR3pzdHFEMjhKV2J4ZXZQRFhndGJLRQ?oc=5",
+        "published": "Thu, 10 Dec 2026 03:40:00 GMT",
+        "publisher": "ｄメニューニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588741.pdf",
+        "date": "2026-12-01 14:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102563183.pdf",
+        "date": "2026-11-04 14:00:00"
+      },
+      {
+        "title": "自己株式取得及び自己株式消却に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102563182.pdf",
+        "date": "2026-11-04 14:00:00"
+      },
+      {
+        "title": "特定子会社の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261027557099.pdf",
+        "date": "2026-11-02 15:30:00"
+      },
+      {
+        "title": "2027年3月期第1四半期決算短信〔IFRS〕(連結）（監査法人による期中レビューの完了）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510489.pdf",
+        "date": "2026-08-06 15:25:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔ＩＦＲＳ〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260731505791.pdf",
+        "date": "2026-08-03 14:00:00"
+      },
+      {
+        "title": "特定子会社の異動（子会社の特定子会社化）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260714593288.pdf",
+        "date": "2026-07-15 10:00:00"
+      },
+      {
+        "title": "子会社間の合併及び特定子会社の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260528552595.pdf",
+        "date": "2026-05-29 09:00:00"
+      },
+      {
+        "title": "執行役員に対するストックオプションの割当てについて（C2プラン）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260518539898.pdf",
+        "date": "2026-05-19 14:00:00"
+      },
+      {
+        "title": "執行役員に対するストックオプションの割当てについて（C3プラン）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260518539905.pdf",
+        "date": "2026-05-19 14:00:00"
+      }
+    ]
+  }
+}

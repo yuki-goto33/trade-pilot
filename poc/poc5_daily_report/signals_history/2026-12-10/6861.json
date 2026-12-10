@@ -1,0 +1,192 @@
+{
+  "code": "6861",
+  "name": "キーエンス",
+  "generated_at": "2026-12-10T19:37:43+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近14日以内の2026-12-01に同一銘柄への buy シグナルが出ているため、新規の買いは見送り継続監視とする。",
+        "evidence": "reference.recent_buy"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家は強気（strength=70）で増収増益や株主還元を評価しているが、直近の買い履歴があるため再エントリーを抑制する。",
+        "evidence": "fundamental_view.strength=70"
+      },
+      {
+        "reason": "テクニカル専門家は neutral（strength=60）であり、RSIや直近の値動きから方向感に欠ける展開となっている。",
+        "evidence": "technical_view.stance=neutral"
+      }
+    ],
+    "risks": [
+      "次回決算発表日（2027年1月28日）を控えており、イベント前後のボラティリティに注意が必要",
+      "日銀の金融政策決定会合（2026年12月17日〜18日）による金利や為替変動が市場全体に与える影響"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内の2026-12-01に同一銘柄への buy シグナルが出ているため、新規の買いは見送り継続監視とする。\",\n   \"evidence\": \"reference.recent_buy\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家は強気（strength=70）で増収増益や株主還元を評価しているが、直近の買い履歴があるため再エントリーを抑制する。\",\n   \"evidence\": \"fundamental_view.strength=70\"\n  },\n  {\n   \"reason\": \"テクニカル専門家は neutral（strength=60）であり、RSIや直近の値動きから方向感に欠ける展開となっている。\",\n   \"evidence\": \"technical_view.stance=neutral\"\n  }\n ],\n \"risks\": [\n  \"次回決算発表日（2027年1月28日）を控えており、イベント前後のボラティリティに注意が必要\",\n  \"日銀の金融政策決定会合（2026年12月17日〜18日）による金利や為替変動が市場全体に与える影響\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "移動平均線のゴールデンクロスやMACDのプラス圏維持など強気シグナルが残る一方、RSIが中立圏にあり直近の値動きも小幅なもみ合いに終始しているため、方向感に欠ける展開となっています。",
+      "points": [
+        {
+          "point": "5日移動平均線が25日移動平均線を上回るゴールデンクロスの状態を維持しています。",
+          "evidence": "price_technical.sma5_vs_sma25=golden(5日線が25日線の上)"
+        },
+        {
+          "point": "MACDがシグナルを上回り、ヒストグラムもプラス圏で推移しています。",
+          "evidence": "price_technical.macd=61.44, price_technical.macd_signal=-19.77, price_technical.macd_histogram=81.22"
+        },
+        {
+          "point": "RSIが41.7と中立水準にあり、直近5日間の株価変動も小幅に留まっており強いモメンタムは見られません。",
+          "evidence": "price_technical.rsi14=41.7, price_technical.recent_5_days"
+        }
+      ],
+      "cautions": [
+        "前夜の米国市場におけるADRが小幅下落しており、寄り付き時の売り圧力に注意が必要です。",
+        "中期的な騰落率が小幅なプラスにとどまっており、相場全体の地合いの変化によって下方向にトレンドが転換するリスクがあります。"
+      ],
+      "key_levels": {
+        "support": 14896.16,
+        "resistance": 16065.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 70,
+      "summary": "売上高・利益ともに過去数期にわたって安定した増収増益トレンドを継続しており、直近の中間期決算や株主還元策（株式分割・配当予想修正）も好調です。製造業PMIが53.6と拡大基調にあることや半導体・AI関連の需要を背景に、堅調な業績が評価されます。",
+      "points": [
+        {
+          "point": "2026年3月期の通期連結業績は売上高11,693億円、営業利益5,958億円と、前期（売上高10,591億円、営業利益5,498億円）から増収増益を達成しており、業績トレンドが非常に良好です。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "直近の2027年3月期第2四半期（中間期）決算短信とあわせて、株式分割及び剰余金の配当予想の修正（中間・期末）に関する適時開示を行っており、株主還元への前向きな姿勢が示されています。",
+          "evidence": "disclosures.items"
+        },
+        {
+          "point": "日本の11月製造業PMIが53.6と前月から上昇して好不調の分かれ目である50を上回っており、主要な顧客層である製造業や半導体・AI関連コンポーネントの需要拡大が追い風となっています。",
+          "evidence": "macro.japan_pmi.manufacturing"
+        }
+      ],
+      "cautions": [
+        "次回決算発表日（2027年1月28日）が控えており、それまでの業績期待やイベント前後のボラティリティに注意が必要です。",
+        "日銀の金融政策決定会合（2026年12月17日〜18日）を控え、金利動向や為替（ドル円）の変動が株式市場全体に与える影響に留意が必要です。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-01",
+    "days_ago": 9,
+    "confidence": 75,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "元キーエンスの起業家が町工場DXで急成長、4年で14カ国に展開できた理由 - Forbes JAPAN",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5TE1Hc2NkeXhBcHZ1dkhSb2lEb1FSeFdBR2M3RDBEWDg5bUVIQTlVNTZHcmJ0YkZ4QlhMdGtablZnRGlEb2tlSDRsLVdQWlUxMVRQZkczaUFMZw?oc=5",
+        "published": "Thu, 10 Dec 2026 05:30:00 GMT",
+        "publisher": "Forbes JAPAN"
+      },
+      {
+        "title": "4大コンサル、ベイカレント…豪華企業に続々 プロ野球選手も、筑波大野球部、卒部生36人の進路 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PdVd0VFo4allxNWtDTzg4SlE4R1lNUlJkOXlNdV96c3EzR1JOSE9rVDVYb0VIRFdVRzVUNHE3eW04ekpRVEk1SldrbE45cWZTQnRKMHJUMnZZWUZBemVsbmNfT3Z4OW5uWTg3bnJ3?oc=5",
+        "published": "Thu, 10 Dec 2026 07:32:17 GMT",
+        "publisher": "au Webポータル"
+      },
+      {
+        "title": "4大コンサル、ベイカレント…豪華企業に続々 プロ野球選手も、筑波大野球部、卒部生36人の進路 - スポーツブル",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wMGxxRTF2X2FEbE04YjFLWnFKaUpHT0JzOHdNdnpQSjU3aUpuVFBqVjlQZ0pqVnRvMnd6UzktZE9ZVXRBeHA0?oc=5",
+        "published": "Thu, 10 Dec 2026 07:22:21 GMT",
+        "publisher": "スポーツブル"
+      },
+      {
+        "title": "歩き方の違いで寿命に最大20年の差…47万5000人の追跡研究で判明した｢長生きする人の共通点｣ - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xSnk3SzhTclRkRzBJQV9SQW9IdGQ0anVhRnJzbG5RN1lZbVU1aFJRUjIwT3o5bGpCVkFVd1pnbGZKZkxUaERlNTJXNzE1SGM?oc=5",
+        "published": "Thu, 10 Dec 2026 02:05:12 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      },
+      {
+        "title": "なぜ優秀な人ほど｢無能な上司｣になるのか…世界の4分の1を支配したモンゴル皇帝が｢絶対にやらなかったこと｣ - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNDN2bG1UTDE2VWhOekFpMFIwWXJGRzZ6RDI4ZGlLbmRrN2h6UThaUGF1cjFTZmQ5Z0JiOHluTjZCV2NiZWZQcHhjT2NVZzg?oc=5",
+        "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      },
+      {
+        "title": "パソコン1台とFAXで働く老舗材木屋が52億円企業に…29歳で商社を辞めて家業を継いだ4代目が最初にやめたこと - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tb044QmI2aC1HcW5SMHlwOVpUZGhPSGFRV2xoZ3FmLU5Ed3pMU1FSMzU5bU44V0JOU21Kb01QOXMtbFpCZ1hCNDdGWDl5QUU?oc=5",
+        "published": "Thu, 10 Dec 2026 01:02:49 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      },
+      {
+        "title": "｢規則正しい睡眠｣が難しい夜勤の人こそ取り入れたい…たった15分で｢眠りの質｣を補う｢費用ほぼゼロの習慣｣ - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IV1Bvak43S1NsM1V4SU1RdTM0MFlHODNaR1VvdU8wNm9HUThZN2pRTm93OXVTZEhoSXloNzZ3Ykc5YWxPcmFEemtWd3BELTA?oc=5",
+        "published": "Thu, 10 Dec 2026 01:05:03 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年3月期 第2四半期(中間期)決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261027557109.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "株式分割及び定款の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557317.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "剰余金の配当(中間配当)及び期末配当予想の修正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557319.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260717595564.pdf",
+        "date": "2026-07-28 16:00:00"
+      },
+      {
+        "title": "投資単位の引下げに関する考え方及び方針等について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260617572283.pdf",
+        "date": "2026-06-18 16:00:00"
+      },
+      {
+        "title": "2026年3月期 決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506301.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "2026年3月期の連結業績と前期の連結業績との差異に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506302.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "定款の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506304.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "取締役の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260423509180.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "2026年3月期 第3四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260123537908.pdf",
+        "date": "2026-01-29 16:00:00"
+      }
+    ]
+  }
+}

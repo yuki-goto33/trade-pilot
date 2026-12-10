@@ -1,0 +1,176 @@
+{
+  "code": "4063",
+  "name": "信越化学工業",
+  "generated_at": "2026-12-10T19:38:33+09:00",
+  "price_as_of": "2026-12-10",
+  "signal": {
+    "signal": "buy",
+    "confidence": 75,
+    "target_price": 6120.0,
+    "stop_loss": 5430.0,
+    "holding_period_days": 45,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家が strength=75 と非常に強気である一方、テクニカル面では中立（neutral）に留まっており、好材料が株価に完全に織り込まれていない絶好のエントリータイミングと判断しました。",
+        "evidence": "fundamental_view.strength=75, technical_view.stance=neutral"
+      },
+      {
+        "reason": "四半期ベースでの顕著な利益成長（営業利益22%増）に加え、12月初旬に完了した大規模な自己株式取得による需給の下支えと経営陣の株主還元姿勢が期待できます。",
+        "evidence": "fundamental_view.points[0]: quarterly_earnings, fundamental_view.points[1]: buyback_completion"
+      },
+      {
+        "reason": "製造業PMIの上昇や半導体・AI関連需要の拡大といった外部環境の好転が、同社の主力事業に対する強力な追い風となる蓋然性が高いです。",
+        "evidence": "fundamental_view.points[2]: macro.japan_pmi"
+      }
+    ],
+    "risks": [
+      "2026-12-17〜18に予定されている日銀金融政策決定会合に伴う、金利上昇や為替変動によるボラティリティ増大のリスク。 (reference.next_boj_meeting)",
+      "米国市場における利上げ継続観測に伴う景気減速懸念が、グローバルな半導体材料需要を冷え込ませる可能性。",
+      "テクニカル上の節目である 6281.0 付近での戻り売り圧力。 (technical_view.key_levels.resistance)"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"buy\",\n \"confidence\": 75,\n \"target_price\": 6120.0,\n \"stop_loss\": 5430.0,\n \"holding_period_days\": 45,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家が strength=75 と非常に強気である一方、テクニカル面では中立（neutral）に留まっており、好材料が株価に完全に織り込まれていない絶好のエントリータイミングと判断しました。\",\n   \"evidence\": \"fundamental_view.strength=75, technical_view.stance=neutral\"\n  },\n  {\n   \"reason\": \"四半期ベースでの顕著な利益成長（営業利益22%増）に加え、12月初旬に完了した大規模な自己株式取得による需給の下支えと経営陣の株主還元姿勢が期待できます。\",\n   \"evidence\": \"fundamental_view.points[0]: quarterly_earnings, fundamental_view.points[1]: buyback_completion\"\n  },\n  {\n   \"reason\": \"製造業PMIの上昇や半導体・AI関連需要の拡大といった外部環境の好転が、同社の主力事業に対する強力な追い風となる蓋然性が高いです。\",\n   \"evidence\": \"fundamental_view.points[2]: macro.japan_pmi\"\n  }\n ],\n \"risks\": [\n  \"2026-12-17〜18に予定されている日銀金融政策決定会合に伴う、金利上昇や為替変動によるボラティリティ増大のリスク。 (reference.next_boj_meeting)\",\n  \"米国市場における利上げ継続観測に伴う景気減速懸念が、グローバルな半導体材料需要を冷え込ませる可能性。\",\n  \"テクニカル上の節目である 6281.0 付近での戻り売り圧力。 (technical_view.key_levels.resistance)\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "SMA5がSMA25を上回りMACDもプラス圏で推移する一方で、直近は小幅な値動きが続き方向感に欠ける展開です。",
+      "points": [
+        {
+          "point": "5日移動平均線が25日移動平均線を上回るゴールデンクロス状態を維持しています。",
+          "evidence": "price_technical.sma5_vs_sma25=golden(5日線が25日線の上)"
+        },
+        {
+          "point": "MACDはプラス圏にありヒストグラムも正の値ですが、直近の株価は小幅下落が続いておりモメンタムは拮抗しています。",
+          "evidence": "price_technical.macd=12.34, price_technical.macd_histogram=11.6, price_technical.recent_5_days"
+        },
+        {
+          "point": "RSI14は50近辺に位置しており、買われすぎ・売られすぎのどちらにも偏っていません。",
+          "evidence": "price_technical.rsi14=48.0"
+        }
+      ],
+      "cautions": [
+        "前夜のNY市場におけるADR上昇や半導体セクターの堅調さは寄付の押し上げ要因となりますが、寄り付き後に売り圧力に押される可能性があります。",
+        "市場レジームがneutralであり、明確なトレンドが形成されるまでは方向感のない値動きに注意が必要です。"
+      ],
+      "key_levels": {
+        "support": 5237.0,
+        "resistance": 6281.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "直近四半期の業績回復が鮮明であることに加え、12月初旬に完了した大規模な自己株式取得による需給改善と株主還元姿勢が評価できる。マクロ面でも製造業PMIの拡大や半導体・AI関連需要の強さが追い風となっており、堅調な推移が期待される。",
+      "points": [
+        {
+          "point": "四半期ベースでの業績回復トレンド。2026年9月期は前四半期比で売上高が約14%、営業利益が約22%増加しており、収益性が向上している。",
+          "evidence": "fundamentals.earnings_trend.quarterly (2026-06 to 2026-09)"
+        },
+        {
+          "point": "積極的な株主還元策の実行。直近2週間以内に自己株式の買付けおよび取得完了の開示があり、経営陣の株価意識と需給の下支えが確認できる。",
+          "evidence": "disclosures (2026-12-01, 2026-12-02)"
+        },
+        {
+          "point": "外部環境の好転。11月の製造業PMIが53.6に上昇し、特に半導体やAI関連部材の需要拡大が示唆されていることは、同社の主力事業にとって強力な支援材料となる。",
+          "evidence": "macro.japan_pmi.manufacturing"
+        }
+      ],
+      "cautions": [
+        "1週間後に日銀金融政策決定会合を控えており、国内金利上昇や為替変動に伴うボラティリティ増幅のリスクがある (macro.boj.monetary_policy_meeting)",
+        "米国市場での利上げ継続観測による景気減速懸念が、グローバルな化学・半導体材料需要に影響を与える可能性がある (news.headlines)",
+        "次回決算発表が2027年1月26日に予定されており、通期予想に対する進捗確認が必要となる (fundamentals.next_earnings_date)"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "ＮＹ株売買交錯、３ドル安 - 下野新聞社",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FZ3JQSWZOX2VEU2pRcjFxLVJNRmxlU1NIZXJ6NUZta200QU9ZYmh3UWIwQmJrSEtTeXA5MXpOeVVfclFvaDlWQ3p5Z0RMMmNZZnVuUTI2SDhoSXJVS1NER05VaFNGZ05DYVlKdThaMA?oc=5",
+        "published": "Wed, 09 Dec 2026 22:29:50 GMT",
+        "publisher": "下野新聞社"
+      },
+      {
+        "title": "ＮＹ株、ほぼ横ばい＝ＦＲＢの金融政策決定受け - 時事通信ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53UkMwV3VQQjZfWVRIc1JURUtQNkJvSVVWVFF2cFJONVlNSF9vVzRUdWRXLUh0NU9uV0VyUDF0Z3BuY1BpNnl1dXdfNlpmcmhTVVMxdw?oc=5",
+        "published": "Wed, 09 Dec 2026 22:06:00 GMT",
+        "publisher": "時事通信ニュース"
+      },
+      {
+        "title": "日本半導体製造材料の主要メーカーと競争環境 - pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1VmJwb09GZnZwT0hYTjZNc010RjNxX21GYWMyR08tcWxkYWNPX0t3YmN3RVZZQ3VtemNETXRycG0wNXR2OV9XRnJn?oc=5",
+        "published": "Wed, 09 Dec 2026 20:32:00 GMT",
+        "publisher": "pando.life"
+      },
+      {
+        "title": "ＮＹ株、ほぼ横ばい＝ＦＲＢの金融政策決定受け - Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb2xRRnEzSFpWLXZiVkZSZENwalNzU1V0bUNldWxvR3RmanNtTGJVRlAwM0kxV1F4WE4xcFBsRVFEcS15M0RnWjZmZmJub3ZlZERkS0laZ3NPOEJTRXc1Q1dlV2dBaldPeTVn0gFrQVVfeXFMTjJvbFFGcTNIWlYtdmJWRlJkQ3BqU3NTVXRtQ2V1bG9HdGZqc21MYlVGUDAzSTFXUXhYTjFwUGxFUURxLXkzRGdaNmZmYm5vdmVkRGRLSVpnc084QlNFdzVDV2VXZ0FqV095NWc?oc=5",
+        "published": "Wed, 09 Dec 2026 22:06:30 GMT",
+        "publisher": "Infoseek"
+      },
+      {
+        "title": "ＮＹダウ小幅反落、終値３ドル安の５万７３５ドル…２回の追加利上げ見込まれ景気減速の懸念強まる｜Infoseekニュース - Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByM1paOE5jbjRCWkNsUnNzWlowMHpmUjlLWlIzd0lWdUJKeEM0dmdkWVJsOVVOZU1zVm9VVk9OQV9oaFNadUhoUGloR3FiWjN6cEh6cU4xcmhhOTBOeHpuUlRkcTJNcFUtQkRUUHRqekhsUQ?oc=5",
+        "published": "Wed, 09 Dec 2026 21:31:00 GMT",
+        "publisher": "Infoseek"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590291.pdf",
+        "date": "2026-12-02 10:30:00"
+      },
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589566.pdf",
+        "date": "2026-12-01 16:30:00"
+      },
+      {
+        "title": "自己株式取得に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112575563.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "コミットメント型自己株式取得（FCSR）における事後調整完了のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261109568958.pdf",
+        "date": "2026-11-09 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261026556436.pdf",
+        "date": "2026-10-27 15:30:00"
+      },
+      {
+        "title": "取締役、執行役員及び従業員に対するストックオプション（新株予約権）の払込金額確定のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260929542174.pdf",
+        "date": "2026-09-30 16:50:00"
+      },
+      {
+        "title": "創立100周年記念配当の実施 及び 配当予想の修正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260914536275.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "コミットメント型自己株式取得（FCSR）における事後調整のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260915536456.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "ストックオプション（新株予約権）の割当てに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260915536486.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による取得結果および自己株式の取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730502910.pdf",
+        "date": "2026-07-30 11:30:00"
+      }
+    ]
+  }
+}
