@@ -1,0 +1,212 @@
+{
+  "code": "285A",
+  "name": "キオクシアホールディングス",
+  "generated_at": "2026-12-11T20:47:16+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-12-01）に同一銘柄への buy シグナルが存在するため、ルールに従い新規の買いは見送り継続監視とする。",
+        "evidence": "reference.recent_buy.date=2026-12-01"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家の strength が 50 であり、buy の必須条件である strength≥70 を満たしていない。",
+        "evidence": "fundamental_view.strength=50"
+      },
+      {
+        "reason": "テクニカル専門家が bearish（strength=85）であり、25日線を下回る下落トレンドが継続しているため、押し目の確認が必要である。",
+        "evidence": "technical_view.stance=bearish, technical_view.strength=85"
+      }
+    ],
+    "risks": [
+      "半導体セクター全体の急落や米SOX指数の下落に伴うさらなる下押し圧力",
+      "次回日銀会合（2026-12-17〜2026-12-18）に向けた金利変動リスク",
+      "次回の四半期決算発表（2027-01-28）に向けた半導体市場の需給変動リスク"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内（2026-12-01）に同一銘柄への buy シグナルが存在するため、ルールに従い新規の買いは見送り継続監視とする。\",\n   \"evidence\": \"reference.recent_buy.date=2026-12-01\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家の strength が 50 であり、buy の必須条件である strength≥70 を満たしていない。\",\n   \"evidence\": \"fundamental_view.strength=50\"\n  },\n  {\n   \"reason\": \"テクニカル専門家が bearish（strength=85）であり、25日線を下回る下落トレンドが継続しているため、押し目の確認が必要である。\",\n   \"evidence\": \"technical_view.stance=bearish, technical_view.strength=85\"\n  }\n ],\n \"risks\": [\n  \"半導体セクター全体の急落や米SOX指数の下落に伴うさらなる下押し圧力\",\n  \"次回日銀会合（2026-12-17〜2026-12-18）に向けた金利変動リスク\",\n  \"次回の四半期決算発表（2027-01-28）に向けた半導体市場の需給変動リスク\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 85,
+      "summary": "中期的な大幅下落トレンドが継続する中、直近の株価急落によって25日線を割り込み、テクニカル・地合いともに弱い動きとなっています。",
+      "points": [
+        {
+          "point": "中期下落トレンドが継続しており、60営業日騰落率が-54.81%と市場平均を大きくアンダーパフォームしている。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-54.81, price_technical.trend_60d.relative_to_topix_60d_pct=-48.71"
+        },
+        {
+          "point": "直近の株価は前日比-8.15%と急落し、終値8750円は25日線(8856.52円)を下回っている。",
+          "evidence": "price_technical.recent_5_days[4].change_pct=-8.15, price_technical.last_close=8750.0, price_technical.sma25=8856.52"
+        },
+        {
+          "point": "市場全体が下落トレンドにあることに加え、前夜の米国市場で半導体セクター(SMH)やSOX指数が大幅下落しており、地合いの向かい風が強い。",
+          "evidence": "macro.market_regime.market_regime=downtrend, us_overnight.sox_index.change_1d_pct=-4.69"
+        }
+      ],
+      "cautions": [
+        "RSI(14)が33.6と売られすぎの水準に近づいており、短期的には自律反発が入る可能性があります。",
+        "MACDヒストグラムはプラス圏を維持しており、モメンタムの縮小による底固めが意識される場合があります。"
+      ],
+      "key_levels": {
+        "support": 6753.0,
+        "resistance": 8856.52
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "大幅な増益基調や自社株買いの発表などの好材料がある一方、半導体関連株全体の急落やマクロ環境の軟調さが重石となっており、方向感が拮抗しています。",
+      "points": [
+        {
+          "point": "直近の四半期決算では売上高および利益が大幅な伸びを示し、業績トレンドは好調です。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0]"
+        },
+        {
+          "point": "自己株式の取得枠設定などの株主還元策が発表されています。",
+          "evidence": "disclosures.items[1]"
+        },
+        {
+          "point": "市場全体での半導体・AI関連株の急落や下落トレンドが影響しています。",
+          "evidence": "news.headlines[7]"
+        }
+      ],
+      "cautions": [
+        "次回の金融政策決定会合に向けた金利変動リスクに注意が必要です。",
+        "次回決算発表に向けた半導体市場の需給変動リスクがあります。",
+        "市場全体のセンチメント悪化による半導体セクターの下押し圧力が継続する可能性があります。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-01",
+    "days_ago": 10,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "木野内栄治が解説､キオクシア信用残の｢本当の見方｣とは？ - 四季報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBQnZ3ajFCMWI4MXN4ckM4MnBNQWpYN3FVbHRwQzVvWlR6Q3JWTk5NZFpkOHZnMW1pbjNjcEtobDlSc29yOFk4TDdjRVM2QXZQclF2eXFnRQ?oc=5",
+        "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+        "publisher": "四季報オンライン"
+      },
+      {
+        "title": "キオクシアHD株大幅高､2.2兆円自社株買い－還元巡る懸念払拭の声 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHk3NjdZaWtWRDNYWGNSQ0RSSXVqSmFMaml2SEVRRV9EdGFmNGgzLXNudlU3SU9oMk1WWUgzWjF4Qmw0S0pHVW5rQXFUNzZJZ2lybFlwU1RqUi12RXlRS0RwT2N6Qlp5Z1hKSVZIYzJTUTFEU0hiTkEtRXF6OUpQcm80NTVmUHc?oc=5",
+        "published": "Fri, 11 Dec 2026 08:58:44 GMT",
+        "publisher": "TBS NEWS DIG"
+      },
+      {
+        "title": "日本最大規模のブランド価値評価調査 「ブランド・ジャパン2027」のノミネートリストを発表 - 日経BPコンサルティング",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50QzRQXzY1Q1VNRlJTbVctcFZmTVFEc2NWMTZZSzBKeWkxSWJ1YmxibmNCcF9WbmIxM3NIalZDT3ZBQUhCcWZRZWcxUXpQRlQ4c09JWjJUV0tsaVVUTGFwbUFWVQ?oc=5",
+        "published": "Fri, 11 Dec 2026 01:27:47 GMT",
+        "publisher": "日経BPコンサルティング"
+      },
+      {
+        "title": "＜特別気配＞ アドテスト、キオクシア、ＳＢＧが売り気配 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0NFdkejJkNjRmRXdlcmtxTmZwekRwekZjaUgwOGd4YUN2S2cwNV9hcmRXRU9IbS1DOFpKbWlrVWk2N3VaWnpSWjRJRU4zaDFGeXlkcEJGVEVnbkM1VF9KZg?oc=5",
+        "published": "Fri, 11 Dec 2026 00:03:42 GMT",
+        "publisher": "株探"
+      },
+      {
+        "title": "キオクシア株8%安、2.2兆円の自社株買い発表前を10%下回る - CRYPTO TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tT1daTkU0UHlCNU9Uakg4bzBIWWQ0Z1djV2NNd2RhWjZZekpKSmxQcW9yVWV6ajZreDc2RWxlYWVlOG92QXNaY1Z2QUk4RXlYMFFwRTU4QlFsdnF5ajNB?oc=5",
+        "published": "Fri, 11 Dec 2026 07:24:51 GMT",
+        "publisher": "CRYPTO TIMES"
+      },
+      {
+        "title": "(NEXT FUNDS) 日経半導体株指数連動型上場投信【200A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VS2pDdHZPSTQtaE56MUxrRUxzVENvU2QwdTlpclBITmt5aGhlWnRKaGNNNk9YT0dsRUtTT0ZHUmxLNEY0elMwTmJIN2NNY0ltOGc?oc=5",
+        "published": "Fri, 11 Dec 2026 09:51:17 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "キオクシアに見る手を引くことの大切さ - 早見雄二郎",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sVDVpSnRDR005Q3BlLTEydlE0RzR6T3dzUmU0amV1MWxldlhJLVhMWUZZVXViMXhqZWpfZTZ4Q3ZjdXpVVHNOTFVxZkdrVEMz?oc=5",
+        "published": "Fri, 11 Dec 2026 06:49:20 GMT",
+        "publisher": "早見雄二郎"
+      },
+      {
+        "title": "アジア株式市場「暗黒の金曜日」…AI資金難・米引き締めで半導体株が軒並み急落 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SRTk1dUhWOWdJOVZaNFhCemZSZHdkWTdqUjc5LXZ6dlhCVXlfWGk4RmVKQTB6dVp3T2xXcmwtZHVMUDlxemlHSnM5WDdidUE3QkJTMHFtcWpXbWxsMzdpVFpLVDhBN3h6d09XS0pOMWZWVVFi?oc=5",
+        "published": "Fri, 11 Dec 2026 09:55:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "JX金属▲9.02％安、キオクシア▲8.15％安など「半導体・AI関連株7選」11日の終値・騰落まとめ（12月11日） - LIMO | くらしとお金の経済メディア",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15eVRfS1Y4SlVwdGRGYVZXQjdPOFYxNjBDS0ZscjlEZjV5UzZLNGFSRl8wWWlIMl9udlZhNmlzOTh4cVJzY29QbFBYNGw?oc=5",
+        "published": "Fri, 11 Dec 2026 07:30:00 GMT",
+        "publisher": "LIMO | くらしとお金の経済メディア"
+      },
+      {
+        "title": "後場の日経平均は1824円安でスタート、F＆LCやキオクシアHDなどが下落 投稿日時： 2026/12/11 13:00[フィスコ] - みんかぶ",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lRjhSWjBWbVFWMDRENDk4dHhvRHlWNi1LRzVObFFwR1hsdUR0WmFMcER5SmVEbHk2MmIycGprQzJzSnl3ZEE?oc=5",
+        "published": "Fri, 11 Dec 2026 04:00:07 GMT",
+        "publisher": "みんかぶ"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "当社普通株式を裏付けとする米国預託株式の米国内での新規公開に向けたForm F-1登録届出書ドラフトのコンフィデンシャル・サブミッションに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592017.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得枠設定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592015.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "連結子会社からの配当金受領に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261125585950.pdf",
+        "date": "2026-11-25 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561535.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "株主還元方針及び剰余金の配当（中間配当・初配）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561562.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "連結子会社間の合併に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561544.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "サンディスクコーポレーションとの投資計画に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260827527338.pdf",
+        "date": "2026-08-27 17:50:00"
+      },
+      {
+        "title": "（訂正）「主要株主である筆頭株主の異動に関するお知らせ」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260817521854.pdf",
+        "date": "2026-08-17 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517251.pdf",
+        "date": "2026-08-10 18:15:00"
+      },
+      {
+        "title": "主要株主である筆頭株主の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517256.pdf",
+        "date": "2026-08-10 18:15:00"
+      }
+    ]
+  }
+}

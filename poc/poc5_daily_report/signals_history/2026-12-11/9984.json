@@ -1,0 +1,215 @@
+{
+  "code": "9984",
+  "name": "ソフトバンクグループ",
+  "generated_at": "2026-12-11T20:43:46+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 55,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家の確信度が55と低く、買付の必須条件であるStrength 70を満たしていない。また、直近四半期の巨額赤字により収益のボラティリティが極めて高い状況にある。",
+        "evidence": "fundamental_view.strength=55, fundamental_view.points[0]: 1兆1,153億円の最終赤字"
+      },
+      {
+        "reason": "テクニカル面では中期トレンドが極めて弱く、かつ前夜のADRが-5.56%と大幅下落しているため、落ちるナイフを掴む局面ではないと判断。",
+        "evidence": "technical_view.stance=bearish (strength=90), us_overnight.adr=-5.56%"
+      },
+      {
+        "reason": "6日後に日銀金融政策決定会合を控えており、金利上昇観測は負債比率の高い同社にとって重大なリスク要因となるため、イベント通過待ちが妥当。",
+        "evidence": "reference.next_boj_meeting=2026-12-17, fundamental_view.cautions[0]: 日銀会合まで6日"
+      }
+    ],
+    "risks": [
+      "前夜のNY市場でのハイテク株安を引き継いだ、寄り付きからの大幅な窓開け下落",
+      "日銀会合での利上げ決定に伴う支払利息増加懸念と、為替の円高進展による評価損リスク",
+      "OpenAI等の主要投資先に関するネガティブなニュースフローによる資産価値毀損への警戒"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 55,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家の確信度が55と低く、買付の必須条件であるStrength 70を満たしていない。また、直近四半期の巨額赤字により収益のボラティリティが極めて高い状況にある。\",\n   \"evidence\": \"fundamental_view.strength=55, fundamental_view.points[0]: 1兆1,153億円の最終赤字\"\n  },\n  {\n   \"reason\": \"テクニカル面では中期トレンドが極めて弱く、かつ前夜のADRが-5.56%と大幅下落しているため、落ちるナイフを掴む局面ではないと判断。\",\n   \"evidence\": \"technical_view.stance=bearish (strength=90), us_overnight.adr=-5.56%\"\n  },\n  {\n   \"reason\": \"6日後に日銀金融政策決定会合を控えており、金利上昇観測は負債比率の高い同社にとって重大なリスク要因となるため、イベント通過待ちが妥当。\",\n   \"evidence\": \"reference.next_boj_meeting=2026-12-17, fundamental_view.cautions[0]: 日銀会合まで6日\"\n  }\n ],\n \"risks\": [\n  \"前夜のNY市場でのハイテク株安を引き継いだ、寄り付きからの大幅な窓開け下落\",\n  \"日銀会合での利上げ決定に伴う支払利息増加懸念と、為替の円高進展による評価損リスク\",\n  \"OpenAI等の主要投資先に関するネガティブなニュースフローによる資産価値毀損への警戒\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 90,
+      "summary": "中期トレンドが極めて弱く、地合いの悪化と前夜のADR大幅下落が重なり、さらなる安値模索の展開が予想されます。",
+      "points": [
+        {
+          "point": "60営業日騰落率が-51.28%、対TOPIX相対騰落率が-45.17%と極めて強い中期下落トレンドの中にあります。",
+          "evidence": "price_technical.trend_60d"
+        },
+        {
+          "point": "SMA5（3313.0）がSMA25（3317.84）を下回るデッドクロス状態にあり、短期的な戻りの弱さが示唆されています。",
+          "evidence": "price_technical.sma5_vs_sma25"
+        },
+        {
+          "point": "市場レジームがdowntrendと判定されており、TOPIXが25日線を下回るなど市場全体の地合いも悪化しています。",
+          "evidence": "macro.market_regime"
+        },
+        {
+          "point": "前夜のNY市場でADRが-5.56%、米テクノロジーセクターETFが-4.15%と大きく下落しており、寄り付きからの強い売り圧力が警戒されます。",
+          "evidence": "us_overnight"
+        }
+      ],
+      "cautions": [
+        "RSI14が37.8と売られすぎ水準に接近しており、突発的な自律反発による乱高下に注意が必要です。",
+        "MACDヒストグラムは改善傾向（80.7）にあり、下落の勢い自体は一時期より減衰している兆候があります。",
+        "VIX指数が25.58と高く、市場全体のボラティリティ増幅によりテクニカル節目を大きく逸脱するリスクがあります。"
+      ],
+      "key_levels": {
+        "support": 2652.0,
+        "resistance": 3317.84
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "直近四半期の巨額最終赤字に加え、OpenAI関連の不透明なニュースや日銀会合直前のリスクオフ姿勢が重なり、短期的には下押し圧力が強い状況にある。投資先の評価益に依存する収益構造上、マクロ環境の悪化と高レバレッジへの懸念が上値を抑えている。",
+      "points": [
+        {
+          "point": "2026年9月中間期の純損失計上による業績の不透明感。2026年3月期は黒字であったが、直近四半期（2026-09）で1兆1,153億円の最終赤字を記録しており、収益のボラティリティが高い。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0].net_income_oku_jpy=-11153"
+        },
+        {
+          "point": "投資先であるOpenAIに関する報道を受けた信用コストや評価懸念の台頭。ニュース見出しにおいて同社株の下落要因として明示されており、投資戦略の不確実性が意識されている。",
+          "evidence": "news.headlines[2].title=\"クレジット市場：オープンAI報道でSBGが下落\""
+        },
+        {
+          "point": "市場全体の下落トレンドと高レバレッジ銘柄への警戒感。市場レジームがdowntrendにあり、バフェットのパートナーの金言を引用したレバレッジリスクへの言及など、負債比率の高い同社には逆風の環境となっている。",
+          "evidence": "macro.market_regime.market_regime=\"downtrend\", news.headlines[1].title=\"ソフトバンクグループ株は「割安」なのか？ バフェットのパートナー金言「酒と女とレバレッジ」が示す怖さの深層\""
+        },
+        {
+          "point": "AI・半導体需要の底堅さは中長期的な支援材料。日本の製造業PMIが53.6と拡大を示しており、その背景に半導体やAI関連コンポーネントの需要増がある点は、同社の投資ポートフォリオにとって長期的にはポジティブである。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6, macro.japan_pmi.manufacturing.summary_en"
+        }
+      ],
+      "cautions": [
+        "日銀金融政策決定会合（12/17-18）が6日後に控えており、円利上げ観測に伴う支払利息増や為替変動のリスクが極めて高い（macro.boj.monetary_policy_meeting.days_until_next=6）。",
+        "次回決算発表（2027-02-11）まで期間があり、それまでの間は外部環境や投資先企業のニュースフローに株価が大きく左右されるリスクがある。",
+        "米株市場（S&P500）の直近の下落（-2.91%）に伴う、保有する米国上場株の評価減リスク（macro.indices[3]）。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "ソフトバンクグループ(株)【SFTBY】：株価・株式情報 - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PS0JwdDRlRjRxb1VMWkhNNTEwcUtyQkN0SVdKbk1ZVEN2VkZYZFhkVktRdVlLNUhBdm45Q1ZxY0xZSUtsTDktcWhXNjFPSU5s?oc=5",
+        "published": "Fri, 11 Dec 2026 08:34:59 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "ソフトバンクグループ株は「割安」なのか？ バフェットのパートナー金言「酒と女とレバレッジ」が示す怖さの深層（Finasee） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85aU1tVW4xSHZIWTktb2VYNy1FaFItcjg5cHNMcmRpTmhZXzJJSkZ6ZHhOajRDUFVrblJUN1lnZXM2d1dWbEltTWJ0ZDVnTmVDRGlGMmppRFVqQXA5TEh1V0pzWURUSkEwMG5CYlIyQWRhLXpudzZBbXdOdVVRQTg?oc=5",
+        "published": "Fri, 11 Dec 2026 08:30:59 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "クレジット市場：オープンAI報道でSBGが下落 - https://c-eye.co.jp/",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GTDNxMmZZcEwxZ2dPZUx6ZkpFVHFnbFVORlBKekl5Ylo3WXRLYUxWOGRDYVA3U0hvcEY4SU1mQXcxcWVvZl93SkFEZ3I?oc=5",
+        "published": "Fri, 11 Dec 2026 08:30:36 GMT",
+        "publisher": "https://c-eye.co.jp/"
+      },
+      {
+        "title": "ソフトバンクグループ株が本日下落している理由とは - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RSi1qZFVHWW9mZEVvdU5kS29xeFFSd1AwQURRbUd0S2hPbUZqb3NqdGJDdlZEZUFySS1kbHM3eVBqOGgtTnpiOE5YYmllVHVrMDlrNHRaSTVQMEkydlpCOXoxdXRPNEN3WURoQmtwTXhEV21qdkM0?oc=5",
+        "published": "Fri, 11 Dec 2026 05:18:00 GMT",
+        "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      },
+      {
+        "title": "【本日の買い売り優勢状況】12/11アドバンテストの買い優勢金額は158.46億円 - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ycFZFdjRKaDFpVmphZVdNdk8wWmtjXy15NS1mWUlESU1Qc2h5dnZBMjBrV3FJalJMSGFxX0RIS1AxeG9KNy1NdkFudVlTOURXYWpYdG13Q2R1dw?oc=5",
+        "published": "Fri, 11 Dec 2026 06:45:00 GMT",
+        "publisher": "Moomoo"
+      },
+      {
+        "title": "三菱重工業、任天堂、フジクラ…11月に売買された日本株TOP30、人気銘柄の順位は？ - マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMmc4b1M4NlNoa1RTcGNlR21qdVdMYUNUdnY3ZE1sU0ZKbk1yWXA5MFo2STg4N2JqV1BMYXhPeXBVWmhDc0dKMDJabG1odEhzdGRRN3l4cjR6dHZXTDU0enQ1M3VfTHM?oc=5",
+        "published": "Fri, 11 Dec 2026 08:30:00 GMT",
+        "publisher": "マイナビニュース"
+      },
+      {
+        "title": "日経平均459円高で5万9814円、6万円目前で上値重く SBGとファストリで押し上げの半数 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5UUo2cmpkV2YwR3QybFR6MkhzT3J3c1A1NVpPYWlsV0U2eWhad0liZU1pWFVSNGtlZGtjbXRTaWMtS3o3VVJYZ1hEQmYtVFdiUjBaY0lzMTlfTnlLNk9vOHFpOVMtSkVWWFd6NGNpNmgtb0wx?oc=5",
+        "published": "Thu, 10 Dec 2026 17:35:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "100株以上保有で「QUOカード5,000円分」贈呈へ…株主優待拡充でプライム値上がり1位となった〈注目銘柄〉の正体 - ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GNXp1NkZwZUhOMHQtUXgtemhqaUxnSi1fTWd5ZHpjNmlhQkpBOFM5elU1NTBsaFlFOFV5Zk1va2dudl9lRTFlQ1ZkR1cyYUo3MWREQjdVamdDZjFtTmxKTUtHT0ZMdXFKTHBoeFhjMGJVUGlkTEE?oc=5",
+        "published": "Fri, 11 Dec 2026 08:15:24 GMT",
+        "publisher": "ニコニコニュース"
+      },
+      {
+        "title": "株に夢中の水谷隼、最新取引スクショにネットざわつく「痺れる死闘」 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDVCZzJ3bFFTOHlsZUFTTXlyV3ZINGw4Zjh5NWlBcnFubjlVbFFpclE5UDFMYUxweXZxU3F2ZHNVNDJBU1JkX3VST3d0LWhaQWF1SGNqMmN2LXhncXBGWkJwQ2dxaUlvdTQ2bHR6SG12cXZHcWRBMG5FLTBpNExVM1VucmhTQdIBhgFBVV95cUxPcDVCZzJ3bFFTOHlsZUFTTXlyV3ZINGw4Zjh5NWlBcnFubjlVbFFpclE5UDFMYUxweXZxU3F2ZHNVNDJBU1JkX3VST3d0LWhaQWF1SGNqMmN2LXhncXBGWkJwQ2dxaUlvdTQ2bHR6SG12cXZHcWRBMG5FLTBpNExVM1VucmhTQQ?oc=5",
+        "published": "Fri, 11 Dec 2026 02:40:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "クレジット市場：SBGドル建て劣後が1ポイント高、CDSは低下 - https://c-eye.co.jp/",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxelV3QmZ3R05VRi0ta25mNHpxMnZXNk90Tk5WRTBBQVU2ZkhtZ3E1RXVNdU81M1VaUGk2VUZVY2RnZENvaXh5YzUwUUk?oc=5",
+        "published": "Fri, 11 Dec 2026 00:24:26 GMT",
+        "publisher": "https://c-eye.co.jp/"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261109569352.pdf",
+        "date": "2026-11-10 15:30:00"
+      },
+      {
+        "title": "ABB Ltd のロボティクス事業の買収に関する経過のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561893.pdf",
+        "date": "2026-11-06 08:00:00"
+      },
+      {
+        "title": "（開示事項の経過）連結子会社（LINE MAN CORPORATION PTE. LTD.）の株式取得の完了時期の変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561126.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "剰余金の配当（中間配当）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261022554888.pdf",
+        "date": "2026-10-23 15:30:00"
+      },
+      {
+        "title": "2021年発行ユーロ建普通社債の期限前償還完了のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261023555022.pdf",
+        "date": "2026-10-23 11:30:00"
+      },
+      {
+        "title": "2021年発行ユーロ建普通社債の期限前償還に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261009548411.pdf",
+        "date": "2026-10-09 15:30:00"
+      },
+      {
+        "title": "OpenAIへの追加出資（サードトランシェ）の実行に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260930543674.pdf",
+        "date": "2026-10-01 16:00:00"
+      },
+      {
+        "title": "外貨建シニア社債の発行に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260924539094.pdf",
+        "date": "2026-09-24 08:00:00"
+      },
+      {
+        "title": "ブリッジローンの期限前返済に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533573.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "第70回無担保普通社債の条件決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260904531576.pdf",
+        "date": "2026-09-04 10:30:00"
+      }
+    ]
+  }
+}

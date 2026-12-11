@@ -1,0 +1,193 @@
+{
+  "code": "6861",
+  "name": "キーエンス",
+  "generated_at": "2026-12-11T20:44:30+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 62,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-12-01）に同一銘柄で buy シグナルを発行しており、ルールに従い現在は継続監視期間とする。",
+        "evidence": "reference.recent_buy.date=2026-12-01"
+      },
+      {
+        "reason": "ファンダメンタルズの強気強度が 60 に留まっており、buy 発火基準である 70 に達していない。収益性は高いがカタリストが不足している。",
+        "evidence": "fundamental_view.strength=60"
+      },
+      {
+        "reason": "テクニカル面で 25日移動平均線を明確に割り込み、地合いも downtrend へ転換したため、落ちるナイフを掴むリスクを避ける必要がある。",
+        "evidence": "technical_view.points[0]: last_close=14700.0 < sma25=14905.04 / reference.market_regime=downtrend"
+      },
+      {
+        "reason": "米国ハイテク株の急落や日銀会合前の警戒感など、外部環境の悪化が同社株の下押し圧力となっている。",
+        "evidence": "technical_view.points[2]: us_overnight.sector_proxy.change_1d_pct=-4.15 / fundamental_view.cautions[0]"
+      }
+    ],
+    "risks": [
+      "6日後に控える日銀金融政策決定会合による金利・為替の変動リスク",
+      "米国ハイテクセクターの継続的な売りによる連れ安の可能性",
+      "公表されたソフトウェアの脆弱性問題による短期的コスト増や信頼性低下",
+      "市場全体のレジームが downtrend であり、個別材料が無視される全体下げのリスク"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 62,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内（2026-12-01）に同一銘柄で buy シグナルを発行しており、ルールに従い現在は継続監視期間とする。\",\n   \"evidence\": \"reference.recent_buy.date=2026-12-01\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズの強気強度が 60 に留まっており、buy 発火基準である 70 に達していない。収益性は高いがカタリストが不足している。\",\n   \"evidence\": \"fundamental_view.strength=60\"\n  },\n  {\n   \"reason\": \"テクニカル面で 25日移動平均線を明確に割り込み、地合いも downtrend へ転換したため、落ちるナイフを掴むリスクを避ける必要がある。\",\n   \"evidence\": \"technical_view.points[0]: last_close=14700.0 < sma25=14905.04 / reference.market_regime=downtrend\"\n  },\n  {\n   \"reason\": \"米国ハイテク株の急落や日銀会合前の警戒感など、外部環境の悪化が同社株の下押し圧力となっている。\",\n   \"evidence\": \"technical_view.points[2]: us_overnight.sector_proxy.change_1d_pct=-4.15 / fundamental_view.cautions[0]\"\n  }\n ],\n \"risks\": [\n  \"6日後に控える日銀金融政策決定会合による金利・為替の変動リスク\",\n  \"米国ハイテクセクターの継続的な売りによる連れ安の可能性\",\n  \"公表されたソフトウェアの脆弱性問題による短期的コスト増や信頼性低下\",\n  \"市場全体のレジームが downtrend であり、個別材料が無視される全体下げのリスク\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 85,
+      "summary": "直近の大幅反落により25日移動平均線を明確に割り込み、テクニカル形状が急速に悪化しました。市場全体の下落トレンド転換に加え、前夜の米国ハイテク指数の急落も強い下押し圧力となります。",
+      "points": [
+        {
+          "point": "12月11日の4.27%の大幅下落により、支持線として期待された25日移動平均線を下放れました。",
+          "evidence": "price_technical.last_close=14700.0, price_technical.sma25=14905.04, price_technical.recent_5_days[4].change_pct=-4.27"
+        },
+        {
+          "point": "TOPIXの25日線割れと5日騰落率のマイナスにより、市場全体がdowntrend（下落レジーム）に転換しています。",
+          "evidence": "macro.market_regime.market_regime=downtrend, macro.indices[1].change_1d_pct=-3.15"
+        },
+        {
+          "point": "前夜の米国市場でテクノロジーセクターETFが4%を超える大幅安となっており、同社株への波及が避けられない情勢です。",
+          "evidence": "us_overnight.sector_proxy.change_1d_pct=-4.15"
+        }
+      ],
+      "cautions": [
+        "RSI14が51.7と中立圏にあり、短期的には売られすぎ水準に達していないため、さらなる調整余地が懸念されます。",
+        "ADRの騰落率（-0.59%）は現物の下落率より限定的ですが、セクター指数の弱さが寄り付き後の重石となる可能性があります。"
+      ],
+      "key_levels": {
+        "support": 13042.0,
+        "resistance": 14905.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 60,
+      "summary": "四半期ベースで増収増益を維持する極めて高い収益性と、半導体・AI需要を背景とした製造業PMIの拡大が支えとなるが、市場全体の地合い悪化と日銀会合前の警戒感が上値を抑える。",
+      "points": [
+        {
+          "point": "四半期業績の力強い成長トレンドと高い収益性。2026年9月期の営業利益は前四半期比で約18%増加し、売上高営業利益率は50%を超える高水準を維持している。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0].operating_income_oku_jpy=2212, fundamentals.earnings_trend.quarterly[1].operating_income_oku_jpy=1871"
+        },
+        {
+          "point": "製造業PMIの拡大による外部環境の追い風。特に半導体やAI関連部品の需要増が寄与しており、同社のFAセンサー等の製品需要に直結する環境にある。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value=53.6, macro.japan_pmi.manufacturing.summary_en"
+        },
+        {
+          "point": "株主還元姿勢の強化と流動性向上策。10月末に株式分割および配当予想の修正（増配）を発表しており、中長期的な投資家層の拡大が期待できる。",
+          "evidence": "disclosures.items[1].title=\"株式分割及び定款の一部変更に関するお知らせ\", disclosures.items[2].title=\"剰余金の配当(中間配当)及び期末配当予想の修正に関するお知らせ\""
+        }
+      ],
+      "cautions": [
+        "12月17日から開催される日銀金融政策決定会合を控え、金利上昇や為替の変動が不透明なイベントリスクとなっている（macro.boj.monetary_policy_meeting.days_until_next=6）。",
+        "市場全体が下降トレンドにあり、VIX指数の上昇や日経平均・S&P500の急落によるリスクオフムードが波及する恐れがある（macro.market_regime.market_regime=\"downtrend\", macro.indices[4].close=25.58）。",
+        "直近ニュースで報じられたソフトウェア（VT STUDIO）の脆弱性問題が、ブランド信頼性や短期的なコスト増につながる可能性がある（news.headlines[0].title）。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-01",
+    "days_ago": 10,
+    "confidence": 75,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "キーエンス製VT STUDIOに複数の脆弱性、細工VS4ファイルで任意コード実行のおそれ - サイバーセキュリティ.com",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUUU3TmFzVnNsNmx1VFc2M0pNT3RaaW1uTU03Ul9ERmhDejMxZGxTNHRuVDF6a3ZMUlVCcmtwMHNhbVlHX0RZcG5iZy1PTlNubkE?oc=5",
+        "published": "Fri, 11 Dec 2026 04:11:06 GMT",
+        "publisher": "サイバーセキュリティ.com"
+      },
+      {
+        "title": "ENEX2027第51回地球環境とエネルギーの調和展 出展について - PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvYVNLbDVyQXR3dmZObm1ueUZCNGx0b3JkSHBTX3ozWmRva0E3TzVLeUtUaFNJbzVaT3c0clU2Z0hLbk16dE0tWnIxemJ3Sm9oZmFQTUFuZFotUVotbVc3b0lDakNQcDF5b3c?oc=5",
+        "published": "Fri, 11 Dec 2026 06:10:02 GMT",
+        "publisher": "PR TIMES"
+      },
+      {
+        "title": "犯罪ゼロの住民まで窃盗と脅迫に走った…｢AIだけが暮らす町｣の実験でわかった多文化共生の｢見えないコスト｣ - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ybGt0eThGeFlYdjhxcVJOYVk4VFpEZG1CbE9LX3R1UUdiQzdtb0hTYTc0WGxNTW5McjhqSUlPY2ZxWFA2N25hWkxtZW5qa28?oc=5",
+        "published": "Fri, 11 Dec 2026 09:03:19 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      },
+      {
+        "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTlppdDMyb2g0SHZmMXYxelBFaDVQb3gtSThwTkNnNmdrX2VHVnI2MTJ3M3F2eS1yVHNqYmtySEZlS0lZOWxJaWJxcnZUVW5QZG1CSFZ2UDBfeV9VTlMyWnpQQmRDRG5LdDQ5TnhB?oc=5",
+        "published": "Fri, 11 Dec 2026 02:42:00 GMT",
+        "publisher": "au Webポータル"
+      },
+      {
+        "title": "＜画像2 / 10＞昨年ブレイク！カルピス“男子新体操部”の新CMがスゴイ - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OZTVGY0ZCN3I2UmVCSUJGU3NmQmlVLVZkWnVfV0ZpYi0xVmp2NFhzTnZsc3BVNFFPMkliMFRrUlpma1I4dTd0S0loU0RNY3FhSUVzeE1ZLXZfQXFKMExBWG45V3Jjdw?oc=5",
+        "published": "Thu, 10 Dec 2026 19:26:08 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "｢君はどう思う?｣に｢わかりません｣より危険な返答…上司に｢何も考えていない｣と見抜かれる7文字の口癖 - PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QaTgtUzNmVVBBaXlVMEJBMnQ3cF9scVBybS0zUy12YWR1SUlWb1c3UFFmQTVYLUpmaDcxQUhWUUpUajNsRXZMZkdUVHc4UTA?oc=5",
+        "published": "Thu, 10 Dec 2026 23:02:42 GMT",
+        "publisher": "PRESIDENT Online（プレジデントオンライン）"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年3月期 第2四半期(中間期)決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261027557109.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "株式分割及び定款の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557317.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "剰余金の配当(中間配当)及び期末配当予想の修正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557319.pdf",
+        "date": "2026-10-29 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260717595564.pdf",
+        "date": "2026-07-28 16:00:00"
+      },
+      {
+        "title": "投資単位の引下げに関する考え方及び方針等について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260617572283.pdf",
+        "date": "2026-06-18 16:00:00"
+      },
+      {
+        "title": "2026年3月期 決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506301.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "2026年3月期の連結業績と前期の連結業績との差異に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506302.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "定款の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260418506304.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "取締役の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260423509180.pdf",
+        "date": "2026-04-24 16:00:00"
+      },
+      {
+        "title": "2026年3月期 第3四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260123537908.pdf",
+        "date": "2026-01-29 16:00:00"
+      }
+    ]
+  }
+}

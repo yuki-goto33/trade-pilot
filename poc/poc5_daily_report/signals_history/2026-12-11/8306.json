@@ -1,0 +1,174 @@
+{
+  "code": "8306",
+  "name": "三菱UFJフィナンシャル・グループ",
+  "generated_at": "2026-12-11T20:42:41+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ面では業績上方修正や自社株買い、利回り高水準を背景に強気評価であるものの、テクニカル面では出来高を伴う急落と下落トレンドが鮮明であり、見解が対立しているため押し目確認待ちとする。",
+        "evidence": "fundamental_view.stance=bullish (strength=70), technical_view.stance=bearish (strength=90)"
+      },
+      {
+        "reason": "短期移動平均線と25日線のデッドクロスや直近の出来高急増を伴う大幅下落（-3.93%）など下落モメンタムが強く、短期的には下値を模索するリスクが高い。",
+        "evidence": "technical_view.points[1]: price_technical.sma5_vs_sma25='dead', technical_view.points[2]: price_technical.recent_5_days[4].change_pct=-3.93%"
+      },
+      {
+        "reason": "市場レジームが下落トレンド（downtrend）にあり、buyシグナルの発火条件を満たさないため様子見を維持する。",
+        "evidence": "reference.market_regime='downtrend'"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日の日銀金融政策決定会合でタカ派的なサプライズが出た場合、銀行株への資金集中により急反発して買い場を逃すリスク",
+      "日銀会合で政策据え置きなどハト派的な姿勢が示された場合、ファンダメンタルズの期待剥落から支持線（3024円）を割り込んで下落が加速するリスク",
+      "全般的な相場下落（downtrend）や高ボラティリティ環境に引きずられ、想定以上の水準まで売り込まれるリスク"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ面では業績上方修正や自社株買い、利回り高水準を背景に強気評価であるものの、テクニカル面では出来高を伴う急落と下落トレンドが鮮明であり、見解が対立しているため押し目確認待ちとする。\",\n   \"evidence\": \"fundamental_view.stance=bullish (strength=70), technical_view.stance=bearish (strength=90)\"\n  },\n  {\n   \"reason\": \"短期移動平均線と25日線のデッドクロスや直近の出来高急増を伴う大幅下落（-3.93%）など下落モメンタムが強く、短期的には下値を模索するリスクが高い。\",\n   \"evidence\": \"technical_view.points[1]: price_technical.sma5_vs_sma25='dead', technical_view.points[2]: price_technical.recent_5_days[4].change_pct=-3.93%\"\n  },\n  {\n   \"reason\": \"市場レジームが下落トレンド（downtrend）にあり、buyシグナルの発火条件を満たさないため様子見を維持する。\",\n   \"evidence\": \"reference.market_regime='downtrend'\"\n  }\n ],\n \"risks\": [\n  \"2026年12月17日〜18日の日銀金融政策決定会合でタカ派的なサプライズが出た場合、銀行株への資金集中により急反発して買い場を逃すリスク\",\n  \"日銀会合で政策据え置きなどハト派的な姿勢が示された場合、ファンダメンタルズの期待剥落から支持線（3024円）を割り込んで下落が加速するリスク\",\n  \"全般的な相場下落（downtrend）や高ボラティリティ環境に引きずられ、想定以上の水準まで売り込まれるリスク\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 90,
+      "summary": "中期・短期ともに明確な下落トレンドが続いており、出来高を伴う急落と地合いの悪化から、下値模索の展開が継続する可能性が高い。テクニカル的な反転の兆候は現時点で見られない。",
+      "points": [
+        {
+          "point": "中期下落トレンドが鮮明であり、対TOPIXでも大幅にアンダーパフォームしている。",
+          "evidence": "price_technical.trend_60d.change_60d_pct = -16.47%, price_technical.trend_60d.relative_to_topix_60d_pct = -10.36%"
+        },
+        {
+          "point": "短期移動平均線が長期を下回り、MACDのマイナス乖離も拡大しており、下落の勢いが強い。",
+          "evidence": "price_technical.sma5_vs_sma25 = 'dead', price_technical.macd_histogram = -6.26"
+        },
+        {
+          "point": "直近営業日において、過去5日間で最大かつ高水準の出来高を伴って大幅に続落している。",
+          "evidence": "price_technical.recent_5_days[4].change_pct = -3.93%, price_technical.recent_5_days[4].volume = 48435100"
+        },
+        {
+          "point": "市場全体が下降レジームにあり、前夜の米国ADRも大幅に下落しているため、寄り付きからの売り圧力が想定される。",
+          "evidence": "macro.market_regime.market_regime = 'downtrend', us_overnight.adr.change_1d_pct = -3.06%"
+        }
+      ],
+      "cautions": [
+        "RSI14が34.7と売られすぎ水準に接近しており、短期的には自律反発が発生しやすい水準である。",
+        "市場全体のボラティリティ（VIX 25.58）が高まっており、外部環境次第で価格が乱高下するリスクがある。"
+      ],
+      "key_levels": {
+        "support": 3024.0,
+        "resistance": 3263.92
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 70,
+      "summary": "業績目標の上方修正と増配、継続的な自社株買いに加え、国内金利の高止まりと目前に迫る日銀会合への政策変更期待が、セクターにとって強力な支援材料となっている。",
+      "points": [
+        {
+          "point": "2026年11月13日の開示にて、通期業績目標の上方修正、期末配当予想の増額、および自己株式取得枠の設定が発表されており、収益成長と株主還元の強化が明確である。",
+          "evidence": "disclosures.items[2][3]"
+        },
+        {
+          "point": "2026年12月1日の開示において自己株式の取得状況が更新されており、直近においても需給面での下支えと経営陣の株主還元姿勢が継続していることが確認できる。",
+          "evidence": "disclosures.items[0]"
+        },
+        {
+          "point": "日本の10年債利回りが2.68%と高水準で推移しており、国内預貸金利ざやの拡大期待が収益構造にポジティブに寄与する環境にある。",
+          "evidence": "macro.rates.jgb_10y_percent"
+        }
+      ],
+      "cautions": [
+        "6日後に迫る日銀金融政策決定会合において、政策金利が据え置かれた場合や、植田総裁がハト派的なスタンスを示した場合の失望売りリスク（macro.boj.monetary_policy_meeting）",
+        "市場全体の地合いが悪化しており（downtrend）、日経平均やS&P500の大幅下落に引きずられるリスク（macro.indices, macro.market_regime）",
+        "製造業PMIに比べサービス業PMIの拡大ペースが鈍化しており、国内非製造業の景況感悪化が将来的な資金需要を抑制する懸念（macro.japan_pmi.services）"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "「格闘技を成長分野に」超党派議連が会合 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Id0pkTFQ0MjJqb3BneE1zeHVtU3M2TGZOdkxFa25DUTBIdkd5R3hWSDY2dmMzUVFUYm1EWFVvUHd3Wmg2SnlVLW1tTVdKNkc1YW54ajlPcFV4aEZvT3BZMXQxVF9qVmU4WmlQWk1R?oc=5",
+        "published": "Fri, 11 Dec 2026 10:15:00 GMT",
+        "publisher": "au Webポータル"
+      },
+      {
+        "title": "三菱重工業、任天堂、フジクラ…11月に売買された日本株TOP30、人気銘柄の順位は？ - ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FRDkxV0RkZjNmbGhDdXhyNjU0ZnAxWTB2cDBPal9zTkZNOXU1cDFFTXJYMXk4TDd0djktWS11bFpvNzIyaXQtaHd1Z3ZvWmFmSGwtYmkyX0xiUVVGWEtsX0NZQzRWeGs5MExLRFc0U3RrbnhKSUVCaFJqbw?oc=5",
+        "published": "Fri, 11 Dec 2026 09:30:08 GMT",
+        "publisher": "ニコニコニュース"
+      },
+      {
+        "title": "＜画像1 / 19＞“ミッキー×トランスフォーマー”驚異のコラボおもちゃって？ - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2RklRYmR5cmtCRnVZWDY0TDUzb1A3aXdpOVZpYkx5U182Zk43dG5IQ3QyYzF1TTRPRkEtWi1fZ0ZZb0JBcmh1dVcxUUppMmNxcnRsZ2JsYnMxSEFEQTlaVkhEaW4zdw?oc=5",
+        "published": "Thu, 10 Dec 2026 17:18:56 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "ＪＩＮＳＨＤが６日続伸、タイに合弁会社を設立◇ - ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1URU1RN08zNnFoSEhZaU96dGRuNEo4YWtrYmFWS1RKTDJIcU1KTG1wcHV6aWJkODgxZEhMT1N6cEFDVTEwV3lOeEFPMGl1WHdPTVNBYVl2Ml9wRDF6Nkgw?oc=5",
+        "published": "Fri, 11 Dec 2026 03:38:27 GMT",
+        "publisher": "ライブドアニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590073.pdf",
+        "date": "2026-12-01 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112577371.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "通期業績目標の修正および期末配当予想の修正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578527.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "自己株式取得に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578582.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期 自己資本比率について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260814520300.pdf",
+        "date": "2026-08-14 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕（連結）（公認会計士又は監査法人による期中レビューの完了）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510381.pdf",
+        "date": "2026-08-06 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260731505851.pdf",
+        "date": "2026-08-03 16:00:00"
+      },
+      {
+        "title": "2026年3月期 決算短信（連結）＜米国会計基準＞",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260707588680.pdf",
+        "date": "2026-07-07 10:00:00"
+      },
+      {
+        "title": "自己株式の取得状況および取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260626582131.pdf",
+        "date": "2026-06-26 16:00:00"
+      },
+      {
+        "title": "（訂正）「2026年3月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260622576205.pdf",
+        "date": "2026-06-24 16:00:00"
+      }
+    ]
+  }
+}

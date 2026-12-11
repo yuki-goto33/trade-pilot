@@ -1,0 +1,207 @@
+{
+  "code": "6501",
+  "name": "日立製作所",
+  "generated_at": "2026-12-11T20:46:38+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-12-10）に同一銘柄への buy シグナルが出ているため、新規の buy は出さず hold として継続監視します。",
+        "evidence": "reference.recent_buy"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家は増益トレンドの継続やAI分野での提携を評価して bullish（strength=70）としています。",
+        "evidence": "fundamental_view.strength=70, fundamental_view.summary"
+      },
+      {
+        "reason": "テクニカル専門家は直近の大幅下落や市場全体のダウントレンドにより、stance=neutral（strength=50）としてモメンタムの拮抗を指摘しています。",
+        "evidence": "technical_view.stance=neutral, technical_view.strength=50"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日に予定されている日銀の金融政策決定会合における金利変動リスク",
+      "市場全体のレジメンがdowntrendにあり、前夜のADR下落等によるさらなる下押し圧力",
+      "次回決算発表（2027年1月28日）に向けた業績動向の不確実性"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内（2026-12-10）に同一銘柄への buy シグナルが出ているため、新規の buy は出さず hold として継続監視します。\",\n   \"evidence\": \"reference.recent_buy\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家は増益トレンドの継続やAI分野での提携を評価して bullish（strength=70）としています。\",\n   \"evidence\": \"fundamental_view.strength=70, fundamental_view.summary\"\n  },\n  {\n   \"reason\": \"テクニカル専門家は直近の大幅下落や市場全体のダウントレンドにより、stance=neutral（strength=50）としてモメンタムの拮抗を指摘しています。\",\n   \"evidence\": \"technical_view.stance=neutral, technical_view.strength=50\"\n  }\n ],\n \"risks\": [\n  \"2026年12月17日〜18日に予定されている日銀の金融政策決定会合における金利変動リスク\",\n  \"市場全体のレジメンがdowntrendにあり、前夜のADR下落等によるさらなる下押し圧力\",\n  \"次回決算発表（2027年1月28日）に向けた業績動向の不確実性\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近の急落により5日線や25日線付近へ急接近する一方、中期のトレンド指標は維持されており、上下双方向のモメンタムが拮抗しています。",
+      "points": [
+        {
+          "point": "直近1日で5.13%の大幅下落となり、終値は5306.0円まで急低下した。",
+          "evidence": "price_technical.recent_5_days"
+        },
+        {
+          "point": "MACDはシグナルを上回る水準にあるものの、ヒストグラムの勢いやRSIが中立圏に位置している。",
+          "evidence": "price_technical.rsi14=52.5, price_technical.macd=153.46, price_technical.macd_signal=137.47"
+        },
+        {
+          "point": "市場全体が下落トレンドのレジメンにあり、前夜のNY市場のADRおよびセクターETFも下落している。",
+          "evidence": "macro.market_regime.market_regime=downtrend, us_overnight.adr.change_1d_pct=-3.18"
+        }
+      ],
+      "cautions": [
+        "前夜のADR下落を受けた寄り付き後のさらなる売り圧力に注意が必要です。",
+        "25日線を明確に下抜けた場合、下値模索の動きが強まる可能性があります。"
+      ],
+      "key_levels": {
+        "support": 5160.32,
+        "resistance": 5813.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 70,
+      "summary": "売上高や営業利益の増益トレンドが継続しているほか、Sakana AIとの戦略提携やフィジカルAI分野での協業といった直近の新規材料が豊富であり、中長期的な成長期待が評価できる。",
+      "points": [
+        {
+          "point": "年間売上高および営業利益が継続的に拡大しており、直近の第2四半期決算でも堅調な業績が示されている。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "直近においてSakana AIとのサイバーセキュリティおよびソブリンAI分野での戦略的アライアンスや、フィジカルAIの社会実装に向けた協業ニュースが発表されている。",
+          "evidence": "news.headlines"
+        }
+      ],
+      "cautions": [
+        "2026年12月17日〜18日に予定されている日銀の金融政策決定会合における金利変動リスクに注意が必要である。",
+        "次回決算発表（2027年1月28日）に向けた業績動向の確認が重要となる。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-10",
+    "days_ago": 1,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "SMR(小型モジュール炉)がひらく原子力の可能性：日立 - Hitachi Global",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1ZHNZX1pNZGtnZVpSNXZfdE41RTNESXQ5ZUVINzJUWEdNcDJCSHpMbE9Id0xfSVZ6cEY2RjJCS0VpTkFGLVdyNlhjX3pxMlBXazd1V3h6UjhuM1lSeGxOaVA1MW1jSjVDbXpWdkZQV1FmRjg1amQyRnJpZDFPdw?oc=5",
+        "published": "Thu, 10 Dec 2026 20:10:04 GMT",
+        "publisher": "Hitachi Global"
+      },
+      {
+        "title": "(株)日立製作所【HTHIY】：株価・株式情報 - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sbW5DNlQwVHN5dlZ4RkdjaXVnbjJ4TGtWVWstLVdjcWtGcjdSdmlXSXRKVmdIdl9Fa0lIZ0YyUm5WU1lLZ1hFSWhmU2Q1eHhy?oc=5",
+        "published": "Fri, 11 Dec 2026 07:48:24 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日立製作所とSakana AI、脆弱性の発見から影響分析・修復までをAIで担う仕組みを共同開発 - IT Leaders",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HV1FqcVBjc3FjMFJraWhRM2d0WEVTS2JpMDMxMG8zM203NVdPb0dZZzV3anR2RzNMMnQ1Q3pScGROdUFBMTJ4R3NkbXJwWTdxV1Jv?oc=5",
+        "published": "Fri, 11 Dec 2026 10:56:44 GMT",
+        "publisher": "IT Leaders"
+      },
+      {
+        "title": "[対談記事] 日本企業初の AWS Partner GameDay を開催：日立製作所 JP1 Cloud Service/Ops I をフィーチャーした制作から実施まで | Amazon Web Services - Amazon Web Services (AWS)",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5aEY2cUNLNTNQRnB6U3cwUzNmR1dGT3Q2TXhJenQ1MUtRd3hFYTdrdjFlQ2JDMEFBQmJDSFRnVmpTMUtDY0FUbHFJZVNzdWdpaG5CODFhQUJZWk10aHRFSkYzcUtrMjdweTUtSUZ1dw?oc=5",
+        "published": "Fri, 11 Dec 2026 00:54:59 GMT",
+        "publisher": "Amazon Web Services (AWS)"
+      },
+      {
+        "title": "日立製作所、Ｓａｋａｎａ ＡＩと戦略提携、フィジカルＡＩの安全な社会実装へ - https://kabu-ir.com/",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTTVjUWM3V1ZfQ2VuaFpnaU5rT3U3TXZKVW80d3ZodDdtVHZvS1otTVUzQ0I4YklTWkxLaGN5UXRMWFI5eFhfZ2lib2pQU0FXZDNSbQ?oc=5",
+        "published": "Fri, 11 Dec 2026 07:13:27 GMT",
+        "publisher": "https://kabu-ir.com/"
+      },
+      {
+        "title": "日立、AIとセキュリティでフィジカルAIの社会実装を加速--Sakana AIと協業も - (page 3) - ZDNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bEFsSzJFc096UkhOZWZDWjZsMVJTSWs3elZVV2p4UEFXbkduLWlfWWZsRWstaU5iMG5XaWtWeTk2U2oxOUNLaXFJZ3ZRZHJDUjRFdkp3?oc=5",
+        "published": "Fri, 11 Dec 2026 08:41:00 GMT",
+        "publisher": "ZDNET Japan"
+      },
+      {
+        "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結 - Sakana AI",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtZGk2bUIzbk5OYVhOeV9Dd0ZKbTFWdVZ1WnRkNkFlcXdYSlJWQ210ZDJCVGRUdkVMYVI2czFoZVJKbGpfZUlLa0lfbw?oc=5",
+        "published": "Thu, 10 Dec 2026 15:00:00 GMT",
+        "publisher": "Sakana AI"
+      },
+      {
+        "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 【中編】金融サービスの信頼を支えるガードレール - Hitachi Global",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbGRXV29EMDR0dmVTa1RnTDZ6MHdnN2lPM05TbmdFcG1YQmVWYUxYOXZ3bHo1OFg2aWdlNmVaVlRWTnlYVU5wUC11UFlCYlBENnp0Si1NU2NBbUJuaC1fdzJYd3dXaEctcHdZMW1IOU1XQ1FrRkNRVWFZa3ctdmVjY0dELWZuT3dMcnc?oc=5",
+        "published": "Fri, 11 Dec 2026 00:51:08 GMT",
+        "publisher": "Hitachi Global"
+      },
+      {
+        "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 【前編】金融AIの鍵を握る「攻め」と「守り」 - Hitachi Global",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenJVSy1ucl9OQVRSd2dibl9RZjZxRDkxdjZHNWhicUpSejd1MlVhNXZtWG1SVFlJYjIwaDVrX0ZfUlI0WS04RnpXQVBQQVFfZjJmN3F2SThIYTIxOGpwTjdoaXF3TWEtc0gtNlJoUnhXTjI1a0ViY25aci1tM0lPWUtQaS1UeHpRTkE?oc=5",
+        "published": "Fri, 11 Dec 2026 00:51:08 GMT",
+        "publisher": "Hitachi Global"
+      },
+      {
+        "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 Hitachi Social Innovation Forum 2026 セッション報告（3/3） - Hitachi Global",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYTY5MElXY2pLTUluVkc3TmpqVl9ITnpFNl9lMDJsRGtuNHVHaTN1VFdkU2ZJam1YaHZHOGpYaFNyN3JvRFdDM2NLOWZyUlB0RUt2SkpIMjlvUjQ4VUhfVkJmLTAwdkpwOXJSVVpKTEpRREVQdGRLTmVFTF9RN0pIWlpIdGFleE9iWEE?oc=5",
+        "published": "Fri, 11 Dec 2026 00:51:07 GMT",
+        "publisher": "Hitachi Global"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590676.pdf",
+        "date": "2026-12-02 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564131.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CEO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562975.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CFO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562979.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期 (中間期) 決算短信〔IFRS〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557937.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期連結決算の概要",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557945.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "剰余金の配当(中間配当)に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557955.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "役員向け株式報酬制度に係る「役員報酬BIP信託」の導入に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557959.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545344.pdf",
+        "date": "2026-10-02 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260902530692.pdf",
+        "date": "2026-09-02 15:30:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "code": "8058",
+  "name": "三菱商事",
+  "generated_at": "2026-12-11T20:46:16+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家の stance が neutral（strength=50）であり、buy の必須条件である strength≥70 を満たしていないため様子見とする。",
+        "evidence": "fundamental_view.stance=neutral, fundamental_view.strength=50"
+      },
+      {
+        "reason": "テクニカル専門家も neutral（strength=50）であり、MACDがシグナルを下回るなど下落モメンタムが優勢で明確な強気材料が乏しい。",
+        "evidence": "technical_view.stance=neutral, technical_view.points[1]"
+      }
+    ],
+    "risks": [
+      "市場全体の地合い（downtrend）が継続し、下値模索の展開が長引くリスク",
+      "次回の日銀金融政策決定会合（2026-12-17〜2026-12-18）における金利変動がバリュエーションに与える影響"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家の stance が neutral（strength=50）であり、buy の必須条件である strength≥70 を満たしていないため様子見とする。\",\n   \"evidence\": \"fundamental_view.stance=neutral, fundamental_view.strength=50\"\n  },\n  {\n   \"reason\": \"テクニカル専門家も neutral（strength=50）であり、MACDがシグナルを下回るなど下落モメンタムが優勢で明確な強気材料が乏しい。\",\n   \"evidence\": \"technical_view.stance=neutral, technical_view.points[1]\"\n  }\n ],\n \"risks\": [\n  \"市場全体の地合い（downtrend）が継続し、下値模索の展開が長引くリスク\",\n  \"次回の日銀金融政策決定会合（2026-12-17〜2026-12-18）における金利変動がバリュエーションに与える影響\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近の株価は25日線を割り込み、MACDもシグナルを下回るなど弱含んでいるものの、中期トレンド（60日騰落率）はプラスを維持しており、強弱の材料が混在しているため中立とする。",
+      "points": [
+        {
+          "point": "直近の株価は下落基調にあり、5日線（5261.4円）が25日線（5199.56円）の上にあるものの終値は25日線を下回る5149.0円まで値を下げている。",
+          "evidence": "price_technical.last_close=5149.0, price_technical.sma25=5199.56, price_technical.recent_5_days"
+        },
+        {
+          "point": "MACDがシグナルを下回り、ヒストグラムもマイナス圏にあり、下落モメンタムが優勢となっている。",
+          "evidence": "price_technical.macd=58.06, price_technical.macd_signal=66.41, price_technical.macd_histogram=-8.35"
+        },
+        {
+          "point": "直近60営業日の騰落率はプラスであり、中期的なトレンドは維持されている。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=3.25"
+        },
+        {
+          "point": "市場全体が下落トレンド（downtrend）かつ日経平均やS&P500が下落しており、地合いの悪化が重しとなっている。",
+          "evidence": "macro.market_regime.market_regime=\"downtrend\", macro.indices"
+        }
+      ],
+      "cautions": [
+        "市場全体の地合い（downtrend）および前夜の米国市場・セクターETF（XLEやADR）の下落影響により、寄り付きで下値を試す展開に注意が必要である。",
+        "25日線や直近安値を完全に下抜けた場合、さらなる下落トレンドへの移行リスクがある。"
+      ],
+      "key_levels": {
+        "support": 4508.0,
+        "resistance": 5465.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近の中期的な業績は前年同期比で減益傾向が続いており、マクロ環境でも市場全体のダウントレンドや次回の日銀金融政策決定会合を控えていることから、様子見が妥当な局面です。",
+      "points": [
+        {
+          "point": "四半期ベースの純利益が前年同期比で減少しており、直近の通期業績（2026年3月期）も前期から減益となっています。",
+          "evidence": "fundamentals.earnings_trend.quarterly 及び annual"
+        },
+        {
+          "point": "マクロの市場スナップショットにおいてTOPIX連動ETFは25日線を下回り、ダウントレンドの判定となっています。",
+          "evidence": "macro.market_regime.market_regime=downtrend"
+        },
+        {
+          "point": "次回の日銀金融政策決定会合が数日後に控えており、金利動向に関するイベントリスクが存在します。",
+          "evidence": "macro.boj.monetary_policy_meeting.next_meeting=2026-12-17〜2026-12-18"
+        }
+      ],
+      "cautions": [
+        "次回決算発表（2027年2月4日）までの間における業績進捗や外部環境の変化に留意する必要があります。",
+        "日銀の金融政策決定会合における政策変更や金利上昇が株価のバリュエーションに影響を与える可能性があります。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "食の安定供給と食文化を未来につなぐ | サーモンが拓く未来 | 特集 | オウンドメディア | 三菱商事 - Mitsubishi Corporation",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nR3FITVpraUhJXzJZVVhUUlEwR09UM1pQdWFPbG84akJfU0o0ZjlDdWVfckVLS0tYemJ3UVZGZWl4enZid1I4OFFnWk1iTGdmLXZSMVB1QU83UEM4Y2loOFFWUXQyX2Q0bUsxdXFIeE9QNzll?oc=5",
+        "published": "Fri, 11 Dec 2026 04:30:15 GMT",
+        "publisher": "Mitsubishi Corporation"
+      },
+      {
+        "title": "「マチノマ小手指」 三菱商事都市開発・長谷工コーポレーション - クラフトバンク総研",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KYTVGempJWTlTUzh4cC1TTGFJeXd1M0M1S2QwUWFodFlieEVYT2VIclAxS2MwSExqOFMzak1Uc2RteEFHdHNUd2VuWlBTMVZRei1ZUGh0S0VaSUNMUVE?oc=5",
+        "published": "Fri, 11 Dec 2026 04:10:16 GMT",
+        "publisher": "クラフトバンク総研"
+      },
+      {
+        "title": "三菱商事エネルギーなど3社／熊本でB5軽油を活用したCO2削減の取り組みを開始 - 物流ニュースのLNEWS",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fQWxySXJ3djI3aGFzZEV0RXpkWmMwLWFNb19zazRzYTVKZ1BGWDFhMzM2VF80XzBBUDkyZlM3cVRHSEx0WFRtR3ZTc244RVAyTG1JZw?oc=5",
+        "published": "Fri, 11 Dec 2026 02:02:46 GMT",
+        "publisher": "物流ニュースのLNEWS"
+      },
+      {
+        "title": "【アナリスト評価】三菱商事、レーティング中立を据置き、目標株価5,230円に引上げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRV90NUlIMXllVmQ1X0ljbHlWM1l2SXBQNnU2ajBiWWNHendkOHByblJCZW5sRG5EYTVSWFZCaEpscl9wZ3FObUV0YlZzSHoxcVRpRnVnXzZOS0VsLUpLNG4xd2hRRlptZW1kOEp4WWdCQ1ZyaHRUVGd2MlNZQ3M0SnJyRVFxblk?oc=5",
+        "published": "Fri, 11 Dec 2026 09:09:31 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "三菱商事エネルギーと上野輸送／バイオディーゼル燃料活用の取り組みを開始 - トラックニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90cFRzWHJfWXFCS0VIZVhCblRWWnMzdjZUWWFBY3hRb3dWdTZNSHp2TXBwbll5YXFrQzdGaldJeVRISlpMUkdLbkdsUmR4VjNtZ1ZnWg?oc=5",
+        "published": "Fri, 11 Dec 2026 07:33:00 GMT",
+        "publisher": "トラックニュース"
+      },
+      {
+        "title": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMHZvMW1NUXVvakwzTlRZTWFDVFdhRUQ3QWtJTmowbF9ZUkc2cmdoblhGYkc5NUJNNFV6M3k1LUt2Mlh4ejl3dFhvV3phcGNYOVJzX1Jxa1JSVDJ4NHNnUS0tQkdXMGllbTVPMw?oc=5",
+        "published": "Thu, 10 Dec 2026 17:00:00 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "上野輸送、小倉の車両に廃食油由来のB5軽油 - LOGISTICS TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nZWtsSHplSG9xeUMteXJZYnp6MFQ4YWszTTRpLWZKOTJZUE14b0k2MnliMDlNbWJWdkIxOV9LUEVkcUg3MWd0cDdR?oc=5",
+        "published": "Fri, 11 Dec 2026 06:15:29 GMT",
+        "publisher": "LOGISTICS TODAY"
+      },
+      {
+        "title": "三菱商事エネルギー・上野輸送・東洸、バイオディーゼル燃料「B5軽油」活用の取組み開始 CO2排出量削減へ - Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxSlNqdWFBU1doYUJMRFBscFRuR3Q3b1ZTWEozd1Q5c2UzdzNmN0pqcWE1RWotaE0ydURFd0dIdHhPU0tIQmppV21ycUI2dTVYLXNNbnh2X1dVdXlZ?oc=5",
+        "published": "Fri, 11 Dec 2026 04:49:00 GMT",
+        "publisher": "Excite エキサイト"
+      },
+      {
+        "title": "食・ウェルネス・ワークが融合する「EPW: Hotel」シリーズ 「(仮称) EPW: Hotel - Ebisu」開発計画発表 三菱商事都市開発がプロジェクトマネジメントを担当 - アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtTzFHRHhISFg3YWNKR0N0ZUhMaTdndFY0TEJucXZYTFc1OWpqaFdXNi0zdl9YQzlsM1RNUGVHQ1pWR2dBWHRiXzFJU1pvQQ?oc=5",
+        "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+        "publisher": "アットプレス"
+      },
+      {
+        "title": "日本の三菱グループがマサン・コンシューマーの株主となった。 - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTRjUVFSbmllUjB3QnVhX0pxZmtNQkhYR2dULUU2VEFUX3dlOXoxdGFEOGp6UTBKckl0aFhyVXdraVlZbTRxVTFtU2JDZVJONHJZcXl2c1BNUC03VXFjak04V3RsRFNhSFlpbkZScVVNZmdMQ0lfSmlDOUY3eG5Md0lrc0NYRXp3UHJObEltYU1iMWYyU2c?oc=5",
+        "published": "Fri, 11 Dec 2026 05:51:34 GMT",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588741.pdf",
+        "date": "2026-12-01 14:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102563183.pdf",
+        "date": "2026-11-04 14:00:00"
+      },
+      {
+        "title": "自己株式取得及び自己株式消却に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102563182.pdf",
+        "date": "2026-11-04 14:00:00"
+      },
+      {
+        "title": "特定子会社の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261027557099.pdf",
+        "date": "2026-11-02 15:30:00"
+      },
+      {
+        "title": "2027年3月期第1四半期決算短信〔IFRS〕(連結）（監査法人による期中レビューの完了）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510489.pdf",
+        "date": "2026-08-06 15:25:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔ＩＦＲＳ〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260731505791.pdf",
+        "date": "2026-08-03 14:00:00"
+      },
+      {
+        "title": "特定子会社の異動（子会社の特定子会社化）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260714593288.pdf",
+        "date": "2026-07-15 10:00:00"
+      },
+      {
+        "title": "子会社間の合併及び特定子会社の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260528552595.pdf",
+        "date": "2026-05-29 09:00:00"
+      },
+      {
+        "title": "執行役員に対するストックオプションの割当てについて（C2プラン）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260518539898.pdf",
+        "date": "2026-05-19 14:00:00"
+      },
+      {
+        "title": "執行役員に対するストックオプションの割当てについて（C3プラン）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260518539905.pdf",
+        "date": "2026-05-19 14:00:00"
+      }
+    ]
+  }
+}

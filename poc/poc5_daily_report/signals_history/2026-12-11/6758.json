@@ -1,0 +1,195 @@
+{
+  "code": "6758",
+  "name": "ソニーグループ",
+  "generated_at": "2026-12-11T20:40:13+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ面で営業利益の拡大や自社株買いという好材料があるものの、テクニカル面で5日線と25日線のデッドクロスが確定しており、短期的には下値を模索する局面である。",
+        "evidence": "fundamental_view.points[0], technical_view.points[0]"
+      },
+      {
+        "reason": "市場全体がdowntrendレジームにあり、米国ハイテク株安やADRの大幅下落を受けて寄り付きからの売り圧力が強く、買い向かうには確信度が不足している。",
+        "evidence": "reference.market_regime='downtrend', technical_view.points[3]"
+      },
+      {
+        "reason": "6日後に日銀金融政策決定会合を控えており、金利や為替のボラティリティ急拡大が想定されるため、イベント通過後の需給安定を確認すべき局面である。",
+        "evidence": "fundamental_view.cautions[0], reference.next_boj_meeting='2026-12-17〜2026-12-18'"
+      }
+    ],
+    "risks": [
+      "日銀会合による円高進行や金利上昇に伴う、グロース株・ハイテク株への売り圧力",
+      "米国市場におけるAI投資懸念の再燃による、半導体・電子部品セグメントの株価下押し",
+      "直近安値（3883円）を割り込んだ場合の下落モメンタムの加速"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ面で営業利益の拡大や自社株買いという好材料があるものの、テクニカル面で5日線と25日線のデッドクロスが確定しており、短期的には下値を模索する局面である。\",\n   \"evidence\": \"fundamental_view.points[0], technical_view.points[0]\"\n  },\n  {\n   \"reason\": \"市場全体がdowntrendレジームにあり、米国ハイテク株安やADRの大幅下落を受けて寄り付きからの売り圧力が強く、買い向かうには確信度が不足している。\",\n   \"evidence\": \"reference.market_regime='downtrend', technical_view.points[3]\"\n  },\n  {\n   \"reason\": \"6日後に日銀金融政策決定会合を控えており、金利や為替のボラティリティ急拡大が想定されるため、イベント通過後の需給安定を確認すべき局面である。\",\n   \"evidence\": \"fundamental_view.cautions[0], reference.next_boj_meeting='2026-12-17〜2026-12-18'\"\n  }\n ],\n \"risks\": [\n  \"日銀会合による円高進行や金利上昇に伴う、グロース株・ハイテク株への売り圧力\",\n  \"米国市場におけるAI投資懸念の再燃による、半導体・電子部品セグメントの株価下押し\",\n  \"直近安値（3883円）を割り込んだ場合の下落モメンタムの加速\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 85,
+      "summary": "主要な移動平均線のデッドクロスに加え、MACDの弱気サインと市場全体の下落レジームが重なり、短期的には下値を模索する局面が続く可能性が高いです。",
+      "points": [
+        {
+          "point": "5日線と25日線のデッドクロスが確定し、株価は両線を下回る弱い形状となっている。",
+          "evidence": "price_technical.sma5_vs_sma25=dead, price_technical.last_close=4091.0"
+        },
+        {
+          "point": "MACDヒストグラムが大幅なマイナス圏で推移しており、下落モメンタムが強まっている。",
+          "evidence": "price_technical.macd_histogram=-43.93, price_technical.macd_signal=48.77"
+        },
+        {
+          "point": "市場レジームがdowntrend判定となっており、日経平均やTOPIXの大幅下落が個別銘柄への強い重石となっている。",
+          "evidence": "macro.market_regime.market_regime=downtrend, macro.indices[0].change_1d_pct=-3.76"
+        },
+        {
+          "point": "前夜の米国市場でADRとセクターETFがともに大幅下落しており、翌営業日の寄り付き段階から売り圧力が予想される。",
+          "evidence": "us_overnight.adr.change_1d_pct=-2.54, us_overnight.sector_proxy.change_1d_pct=-4.15"
+        }
+      ],
+      "cautions": [
+        "RSIが43.1と低下しており、30付近まで接近した場合には売られすぎ意識による一時的な反発が起こる可能性がある。",
+        "VIX指数が25.58まで上昇しており、市場全体のボラティリティ急拡大による乱高下に警戒が必要。",
+        "前夜のADR下落が寄り付き価格に織り込まれた後、寄り底の形になるリスクも排除できない。"
+      ],
+      "key_levels": {
+        "support": 3883.0,
+        "resistance": 4289.3
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "直近四半期の営業利益は拡大傾向にあり、継続的な自社株買いも下値を支える要因だが、米国市場でのAI投資懸念や日銀会合を控えたマクロ環境の急激な悪化が重石となっている。",
+      "points": [
+        {
+          "point": "2027年3月期第2四半期（2026-09期）の営業利益が6,451億円と、前四半期比・前々四半期比で拡大基調にある。",
+          "evidence": "fundamentals.earnings_trend.quarterly"
+        },
+        {
+          "point": "2026年12月3日に自己株式の取得状況を開示しており、継続的な株主還元策による需給の下支えが期待される。",
+          "evidence": "disclosures[0]"
+        },
+        {
+          "point": "製造業PMIが53.6と拡大しており、特に半導体やAI関連部品の需要増がソニーの製造セグメントに追い風となっている。",
+          "evidence": "macro.japan_pmi.manufacturing"
+        },
+        {
+          "point": "米国市場でのAI関連企業の資金調達懸念や金融引き締め長期化によるハイテク株売りの流れが、同社の株価形成にネガティブな影響を及ぼしている。",
+          "evidence": "news.headlines[3]"
+        },
+        {
+          "point": "市場全体が下落トレンド（downtrend）にあり、VIX指数も25.58まで上昇するなど、リスクオフの地合いが強まっている。",
+          "evidence": "macro.market_regime.market_regime, macro.indices[4]"
+        }
+      ],
+      "cautions": [
+        "6日後に控える日銀金融政策決定会合（12/17-18）による金利および為替の大幅な変動リスク。",
+        "2026年3月期の通期純利益が赤字（-3,269億円）となっており、最終利益のボラティリティが高い点。",
+        "米国株式市場（S&P500）の急落（-2.91%）に伴う、グローバルなハイテク銘柄からの資金流出。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "【新NISA】「トヨタ株700株・約200万円分」が値上がり！ 売って「ソニーグループ600株・240万円分」に乗り換えのつもりが「今年の枠は残り40万円」と言われ仰天！ 売ったのに“枠が戻らない”のはナゼ？ 理由を確認（ファイナンシャルフィールド） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTDB3Uzl3SkVOaTdpRDlPQXNtaEpXcUdROU1UNzRHN1B2Y09lSlVHY1VGNHFwUVF6bUp6ZFRHVGxmNE5oNEg3SFJSdjUycmFETnExQTJPYTJKMzRmb0Z3RnFUSlVHR1ZFbGp6QzRud0xiQzdOb2RhV2tPZmx4RUk?oc=5",
+        "published": "Fri, 11 Dec 2026 10:50:23 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "日経平均は反落で寄り付く、ＡＩ投資懸念による米株安を嫌気 - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhJSi1zMWVUbXlIcTVVUFFzX2Uwb1ZodVk3Q3I4d3ZPNlNhaklxSkVtRko3MDhvb3o5T3RFQXpObW00MVppbEVhaWItanpxZ204OUszLXByMEp4bzRQdlEyT3JhTWdROGxRZEVEN2dlSVE4TWMya0MxNWZSYVpLTXgzdDRYQQ?oc=5",
+        "published": "Fri, 11 Dec 2026 00:13:28 GMT",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "和歌山県産南高梅グミが総選挙1位 ＪＡ全農 - AGARA 紀伊民報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3dE9sTmhVUHpodmxxMFJKLWU0Z0gza1lNSWRNVkxWNjVnMTdvdnZsU0tDUDJndlB0OG1EZzlndEFyUTA3dEpxTDVkWUg0WTJCN0tLRlNRYnE5Q1FFWFZn?oc=5",
+        "published": "Fri, 11 Dec 2026 05:30:00 GMT",
+        "publisher": "AGARA 紀伊民報"
+      },
+      {
+        "title": "米国株式市場は大幅安、AI関連企業の資金調達懸念や金融引き締め長期化を警戒 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0NsZzJyN21mbVJWZ3V1QU9QRG9uRDRNLU0yV0pyYTRzeXprWGEtM1JHUVdtenJSUjJKWUVDcTVGMUxlMzA2dVZZbXlyT0JnZzY4WGFfOHpiY0VRbWZadmRhTkgxSzl6RGdWUTFSbXdKbXZoRUZlRXRMSGJ5SFJndnpuZ3JPYjNiZGJ4TNIBjAFBVV95cUxON0NsZzJyN21mbVJWZ3V1QU9QRG9uRDRNLU0yV0pyYTRzeXprWGEtM1JHUVdtenJSUjJKWUVDcTVGMUxlMzA2dVZZbXlyT0JnZzY4WGFfOHpiY0VRbWZadmRhTkgxSzl6RGdWUTFSbXdKbXZoRUZlRXRMSGJ5SFJndnpuZ3JPYjNiZGJ4TA?oc=5",
+        "published": "Thu, 10 Dec 2026 23:04:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "【新NISA】「トヨタ株700株・約200万円分」が値上がり！ 売って「ソニーグループ600株・240万円分」に乗り換えのつもりが「今年の枠は残り40万円」と言われ仰天！ 売ったのに“枠が戻らない”のはナゼ？ 理由を確認 - ファイナンシャルフィールド",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xREViZlNkN0liemhQeUJEYTZPY1EzMWVIR1pDcG5WODdGY211QjhBOUoySnhjWWJkdUJKNk9pdzZYWTl3elRiVmJoS3BTLV8xWWpGZEh0Z2pyQVE?oc=5",
+        "published": "Fri, 11 Dec 2026 10:40:43 GMT",
+        "publisher": "ファイナンシャルフィールド"
+      },
+      {
+        "title": "ゲーム関連株 本命株 出遅れ株 一覧 - かりんの株レポ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vMVBmNGxTdG9SYUJua2tnTGV5NmEtaDI1WW1LZ2VDaVJxaDlQT2RxSTgwYkNBbkFiZVBESWVFZnp2Zldoa0FmYVR5Vmh6Skpf?oc=5",
+        "published": "Thu, 10 Dec 2026 12:12:57 GMT",
+        "publisher": "かりんの株レポ"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591033.pdf",
+        "date": "2026-12-03 11:30:00"
+      },
+      {
+        "title": "譲渡制限付株式ユニット（RSU）の権利確定に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578684.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564860.pdf",
+        "date": "2026-11-05 15:30:00"
+      },
+      {
+        "title": "2026年度第２四半期連結業績概要（決算説明会資料）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564884.pdf",
+        "date": "2026-11-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105564929.pdf",
+        "date": "2026-11-05 11:30:00"
+      },
+      {
+        "title": "業績連動型株式ユニット（PSU）による事後交付型株式報酬制度の導入に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560394.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "業績連動型株式ユニット（PSU）の付与に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560415.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "譲渡制限付株式ユニット（RSU）の付与に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030560428.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545702.pdf",
+        "date": "2026-10-05 11:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式の取得）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903530947.pdf",
+        "date": "2026-09-03 11:30:00"
+      }
+    ]
+  }
+}

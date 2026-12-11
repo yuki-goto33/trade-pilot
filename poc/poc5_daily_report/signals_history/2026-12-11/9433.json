@@ -1,0 +1,212 @@
+{
+  "code": "9433",
+  "name": "KDDI",
+  "generated_at": "2026-12-11T20:45:56+09:00",
+  "price_as_of": "2026-12-11",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家の強気強度が55に留まり、地合いが下落トレンド（downtrend）である場合の買付基準75を大幅に下回るため。",
+        "evidence": "fundamental_view.strength=55, reference.market_regime=\"downtrend\""
+      },
+      {
+        "reason": "テクニカル面で25日線回復やMACD好転が見られるものの、市場全体の強い下落レジームが個別銘柄の反転シグナルを打ち消すリスクが高い。",
+        "evidence": "technical_view.summary, technical_view.cautions[0]"
+      },
+      {
+        "reason": "11月中旬に自己株式取得が終了しており、これまで株価を下支えしてきた強力な需給要因が剥落している。",
+        "evidence": "fundamental_view.cautions[1]"
+      },
+      {
+        "reason": "6日後に日銀会合という重要イベントを控えており、金利感応度の高い通信セクターにおいて不透明感が強い局面である。",
+        "evidence": "reference.next_boj_meeting, fundamental_view.cautions[0]"
+      }
+    ],
+    "risks": [
+      "地合い（market_regime）がdowntrendであり、全面安に巻き込まれるリスク",
+      "2026年12月17〜18日の日銀金融政策決定会合に伴う金利ボラティリティの波及",
+      "ADRの軟調（-1.7%）に伴う、翌営業日の窓開け下落スタートの可能性",
+      "東京証券取引所への改善状況報告書提出に伴うガバナンス面でのネガティブ視"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 50,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"ファンダメンタルズ専門家の強気強度が55に留まり、地合いが下落トレンド（downtrend）である場合の買付基準75を大幅に下回るため。\",\n      \"evidence\": \"fundamental_view.strength=55, reference.market_regime=\\\"downtrend\\\"\"\n    },\n    {\n      \"reason\": \"テクニカル面で25日線回復やMACD好転が見られるものの、市場全体の強い下落レジームが個別銘柄の反転シグナルを打ち消すリスクが高い。\",\n      \"evidence\": \"technical_view.summary, technical_view.cautions[0]\"\n    },\n    {\n      \"reason\": \"11月中旬に自己株式取得が終了しており、これまで株価を下支えしてきた強力な需給要因が剥落している。\",\n      \"evidence\": \"fundamental_view.cautions[1]\"\n    },\n    {\n      \"reason\": \"6日後に日銀会合という重要イベントを控えており、金利感応度の高い通信セクターにおいて不透明感が強い局面である。\",\n      \"evidence\": \"reference.next_boj_meeting, fundamental_view.cautions[0]\"\n    }\n  ],\n  \"risks\": [\n    \"地合い（market_regime）がdowntrendであり、全面安に巻き込まれるリスク\",\n    \"2026年12月17〜18日の日銀金融政策決定会合に伴う金利ボラティリティの波及\",\n    \"ADRの軟調（-1.7%）に伴う、翌営業日の窓開け下落スタートの可能性\",\n    \"東京証券取引所への改善状況報告書提出に伴うガバナンス面でのネガティブ視\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "株価は25日線を回復しMACDも好転するなど個別での反転シグナルが出ているが、市場全体が強い下落レジームにあり、ADRも軟調なことから強気にはなりきれない。",
+      "points": [
+        {
+          "point": "MACDの好転とモメンタムの改善。MACDがシグナルを上回り、ヒストグラムが正の圏内で拡大しており、短期的な反転の勢いを示唆している。",
+          "evidence": "price_technical.macd_histogram=1.95, price_technical.macd=1.56"
+        },
+        {
+          "point": "25日移動平均線の回復。直近の終値が25日線（2839.66円）を僅かながら上回り、底入れの形を作っている。",
+          "evidence": "price_technical.last_close=2861.5, price_technical.sma25=2839.66"
+        },
+        {
+          "point": "対TOPIXでの相対的な底堅さ。60営業日の絶対騰落率はマイナスだが、TOPIX対比ではプラスを維持しており、ディフェンシブな性質が相対的な強さとして表れている。",
+          "evidence": "price_technical.trend_60d.relative_to_topix_60d_pct=1.23"
+        }
+      ],
+      "cautions": [
+        "市場全体の強い下落トレンド。TOPIXが25日線を大きく下回る「downtrend」レジームにあり、個別銘柄の好材料を打ち消す全面安リスクがある（macro.market_regime）。",
+        "前夜NY市場でのADR下落。ADRが1.7%下落しており、翌営業日の寄り付きで窓を開けて売りが先行する可能性がある（us_overnight.adr）。",
+        "5日線と25日線のデッドクロス状態が継続しており、短期的な戻り売り圧力が依然として意識される水準にある（price_technical.sma5_vs_sma25）。"
+      ],
+      "key_levels": {
+        "support": 2821.0,
+        "resistance": 3019.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "業績は年次ベースで増益基調を維持しているものの、直近四半期の利益鈍化や東証への改善状況報告書の提出といったガバナンス面の不透明感が残る。マクロ環境の急激な悪化と日銀会合直前のイベントリスクを考慮し、短期的には静観が妥当と判断する。",
+      "points": [
+        {
+          "point": "2026年3月期の純利益は前期比で成長を見込んでおり、ROE14.5%と高い収益性を維持している。",
+          "evidence": "fundamentals.earnings_trend.annual[0], fundamentals.valuation.return_on_equity=0.145"
+        },
+        {
+          "point": "2026年12月11日に東京証券取引所へ「改善状況報告書」を提出しており、過去の不祥事や課題に対する当局対応が継続している。",
+          "evidence": "disclosures.items[0], news.headlines[0]"
+        },
+        {
+          "point": "マクロ環境はTOPIXが25日線を下回り下落トレンドに転換しており、外部環境からの逆風が強い。",
+          "evidence": "macro.market_regime.market_regime=downtrend, macro.indices[1].change_1d_pct=-3.15"
+        }
+      ],
+      "cautions": [
+        "6日後に日銀金融政策決定会合を控えており、JGB10年金利（2.681%）の動向を含め、金利感応度が高い通信株にはボラティリティ波及のリスクがある。",
+        "11月13日に自己株式の取得が終了しており、需給面での強力な下支え要因が直近で剥落している。",
+        "サービス業PMIが前月の51.7から50.9へ低下しており、国内サービス需要の減速が懸念される。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "ＫＤＤＩ[9433]：東京証券取引所への「改善状況報告書」の提出に関するお知らせ 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aajhWMWdTVFVoVEU5Qlh4ZFlyLV8zcnFwd25Kd1l1aFNCZGJZZUVITG1sU0hfVlA2Y21yOTVodlNfS0M5SlJFMlQweUV1cVNGV3FYX0JiSDMzczB4T2hxdVlYMGdoa3hROGc?oc=5",
+        "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "海の上でも、つながる安心を。au Starlink フェリーWi-Fiで変わる太平洋フェリー40時間の船旅 - Spark Journal by KDDI",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmYkZuTkpfVnlSU3NlUlcyOV9mNklOcHpzbDZXSzFLeWtGVTB6Z1YyVWJaVEhvTTl4VmhZZjk0MVB4bE1KcThhMUZSZmJlWUdrc1BPSTJCUWJYYV83dU0zeFNB?oc=5",
+        "published": "Fri, 11 Dec 2026 03:16:56 GMT",
+        "publisher": "Spark Journal by KDDI"
+      },
+      {
+        "title": "KDDIアジャイル開発センター、ドローンを活用したクマ対策システムの連携・自動通知機能を2週間で開発 - ドローンジャーナル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saDRsazU3TU1Sd1RmcnJpMkxIWEhLdE56NFN0dUg5ZGh2d1Q3SW1JelZPVWs1MDhBdnJnY1ZkeEhaX19NWkFIM2VkWklNNDlWekJ6TW8zbTBhS1NyYm9jMl80Y1ZxbnlvLWc?oc=5",
+        "published": "Fri, 11 Dec 2026 02:05:20 GMT",
+        "publisher": "ドローンジャーナル"
+      },
+      {
+        "title": "KDDI、UQ mobileに端末返却型プログラム 特典利用料は最大2万2000円 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRbkV1UThwbW8zTEVRMHViTXVWZTE2NlNtUUVTMGRobkJCMEF2MjFBRUdYRnBpV044Q1h5SkFkeFFJQXIyQjV6ZDhZLXI4SEFaRFJIU0ZubkhYdTRfeEs3UDdhTDBUdTJyWm0yY284OE1VVnZJ?oc=5",
+        "published": "Fri, 11 Dec 2026 07:01:30 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "日本の通信を守るKDDIのエンジニアを毎年100人育成する「Red Hat Learning Subscription」 - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4YkZPY0UzaHFoTjdnQzZ1TVBfakh4dUZSLWk5N1ZTelVBX3ZHUFBkLVphV1VMeEVjdHNDN3c0YkpreGVPUUpFMWZHUTg3QUN6a0ZwSUxWLVdHY3liN2tuR24xd0pXMS05WURxUmJrbjhXUQ?oc=5",
+        "published": "Fri, 11 Dec 2026 01:00:00 GMT",
+        "publisher": "ITmedia"
+      },
+      {
+        "title": "KDDIテクノロジー、フィジカルAIコントローラーとGemini Robotics-ERの連携構成を12/16・17「PHAISE 2026 冬」で公開 - ロボスタ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWM2c5ODNJXzB6SXNWRlRRb20tVm54M2gzdFlUb3VBX2tOamdvRFpqYTdLOWU4X2lBY0xmUzdXbWxQUmlvUlh5RWhVRUpyZGhCU0JtajFuNm9wOWNTcWRRSk95Szg?oc=5",
+        "published": "Fri, 11 Dec 2026 02:00:03 GMT",
+        "publisher": "ロボスタ"
+      },
+      {
+        "title": "ＫＤＤＩ[9433]：改善状況報告書 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16Y3lrZXNvYlBaOEZ4dGN5aG43Ynd2LTBmdkxfTUU5ZHlDbEp4cjhESG5XVDd2Ynk5bFEtcGVGT0ExUUgtU01fQUFwQ2FZMFRJbDdtT1JkTGJWa3JHckxpM29TaTBDbUZLdXc?oc=5",
+        "published": "Fri, 11 Dec 2026 06:30:00 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "KDDI「ドローンを必要ときに呼べる」サービスに「ニーズは確実にある」 全国に1000拠点のポート設置へ - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWGNrdzIxckZ6QXE5MTBJa1lKdUk4NUlIQ1pfbjhpcXdBWVV2d0drOWl6Y180blQzV0ItWjMtN29HcUZGMXlSSEVnZGVjSVpuWmw4aUpkSjNzanBZQ1R4UGVBenI3b3lNdnY0QjJpcUozdi0tME5SSVNVUVNtVEU?oc=5",
+        "published": "Thu, 10 Dec 2026 20:30:20 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "株式会社デジタルガレージとKDDI株式会社が株式会社カカクコム＜2371＞株式の変更報告書を提出 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXIycmtudEwtenVsNUFXaXNjQUk5UFFDNGpYcUVtSnpnNW1EcDZZOXZrTm80UHZ3NHNkMFR2c052MW5SejVDdEliV1NaVmNwekNlbWpIbURxZWhwbVIybjZhRDh3WlhkNWgzOUFzTF9Ga1JVZUcyOG5aa0FEaXlWblRReXnSAYoBQVVfeXFMTndtelhCZGVtcWFFNGd1UnBoVEVJcnRQU3AwZXBnT1B1UHZ2OHBaMHNmejlYZFRyVnpnZWJKMDhhaGN0ZTBIUnVEYzNKSms0cXREeENpVHRZRVpkRUh1d05BT3psWFZrbDl6SGt5X1dKalhTb0toV1VsN0hNMm9IcERlZmFzdk8zUjhn?oc=5",
+        "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "羽生結弦選手の挑戦や表現をテクノロジーや体験でつなぐ「HANEW EXPERIENCE」を上映 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wdi0wTk9rX09lRDZkQ0NHTTlrYWhYTlNtTWJRcTExSC1XUDFXT3M3dFRaUllsLVRmeS1pMFdCTE5MeXEyczVWRVdkNDBiSmlva25Yb2UzZHNJX1czbUlRMEVQNHMtTEVBU3hvUWxR?oc=5",
+        "published": "Fri, 11 Dec 2026 05:34:25 GMT",
+        "publisher": "au Webポータル"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "東京証券取引所への「改善状況報告書」の提出に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261211595270.pdf",
+        "date": "2026-12-11 16:00:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578145.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期　第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566017.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566585.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算詳細資料（データブック）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566593.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566603.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545526.pdf",
+        "date": "2026-10-06 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533350.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "業績連動型株式報酬制度の継続に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512616.pdf",
+        "date": "2026-08-07 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512648.pdf",
+        "date": "2026-08-07 15:45:00"
+      }
+    ]
+  }
+}
