@@ -1,0 +1,205 @@
+{
+  "code": "4568",
+  "name": "第一三共",
+  "generated_at": "2026-12-16T01:32:05+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 55,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "テクニカル面では短期的な上昇モメンタムが見られるものの、市場全体が下落トレンドにあり、外部環境も不安定なため、明確な買いシグナルとは判断できません。",
+        "evidence": "technical_view.stance=neutral, technical_view.points[0].evidence, reference.market_regime=downtrend"
+      },
+      {
+        "reason": "ファンダメンタルズ面では、直近の業績に減速感が見られ、バリュエーションも割安とは言えず、中長期的な成長に向けた具体的なカタリストも確認できないため、積極的に買いに転じる材料に乏しいと判断しました。",
+        "evidence": "fundamental_view.stance=neutral, fundamental_view.strength=55, fundamental_view.points[0].evidence, fundamental_view.points[1].evidence"
+      },
+      {
+        "reason": "両専門家ともに中立的なスタンスであり、現時点では明確な方向感を示唆する材料が不足しています。",
+        "evidence": "technical_view.stance=neutral, fundamental_view.stance=neutral"
+      }
+    ],
+    "risks": [
+      "市場全体のセンチメント悪化や、医薬品セクター全体への逆風。",
+      "米国市場のさらなる下落や、VIX指数の上昇が継続する場合。",
+      "直近の四半期業績の減速感が、次回決算発表でさらに悪化する可能性。",
+      "次回日銀会合（2026-12-17〜2026-12-18）での金融政策変更が市場に与える影響。",
+      "保有期間内に次回決算発表（2027年1月29日）を控えていることによるイベントリスク。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 55,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"テクニカル面では短期的な上昇モメンタムが見られるものの、市場全体が下落トレンドにあり、外部環境も不安定なため、明確な買いシグナルとは判断できません。\",\n   \"evidence\": \"technical_view.stance=neutral, technical_view.points[0].evidence, reference.market_regime=downtrend\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ面では、直近の業績に減速感が見られ、バリュエーションも割安とは言えず、中長期的な成長に向けた具体的なカタリストも確認できないため、積極的に買いに転じる材料に乏しいと判断しました。\",\n   \"evidence\": \"fundamental_view.stance=neutral, fundamental_view.strength=55, fundamental_view.points[0].evidence, fundamental_view.points[1].evidence\"\n  },\n  {\n   \"reason\": \"両専門家ともに中立的なスタンスであり、現時点では明確な方向感を示唆する材料が不足しています。\",\n   \"evidence\": \"technical_view.stance=neutral, fundamental_view.stance=neutral\"\n  }\n ],\n \"risks\": [\n  \"市場全体のセンチメント悪化や、医薬品セクター全体への逆風。\",\n  \"米国市場のさらなる下落や、VIX指数の上昇が継続する場合。\",\n  \"直近の四半期業績の減速感が、次回決算発表でさらに悪化する可能性。\",\n  \"次回日銀会合（2026-12-17〜2026-12-18）での金融政策変更が市場に与える影響。\",\n  \"保有期間内に次回決算発表（2027年1月29日）を控えていることによるイベントリスク。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近で株価は反発しているものの、中期的な下落トレンドの懸念や、マクロ環境の悪化、前夜の米国市場での軟調ぶりから、方向感は定まっていない中立と判断します。",
+      "points": [
+        {
+          "point": "直近5営業日で株価は反発し、25日移動平均線を回復しています。RSIも70.7と買われすぎを示唆する水準まで上昇しており、短期的なモメンタメンタムは強いです。",
+          "evidence": "price_technical.recent_5_days, price_technical.rsi14=70.7, price_technical.sma25=2871.1, price_technical.last_close=2983.5"
+        },
+        {
+          "point": "MACDはシグナルを上回っており、ゴールデンクロスを示唆しています。5日移動平均線も25日移動平均線の上方に位置しており、短期的な上昇トレンドが確認できます。",
+          "evidence": "price_technical.sma5_vs_sma25=golden(5日線が25日線の上), price_technical.macd_histogram=9.55"
+        },
+        {
+          "point": "しかしながら、TOPIXは25日移動平均線を下回っており、市場全体としては下落トレンド（downtrend）にあります。また、S&P500も下落、VIX指数は上昇しており、外部環境も不安定です。",
+          "evidence": "macro.market_regime=downtrend, macro.indices[2].change_1d_pct=-0.4, macro.indices[3].change_1d_pct=1.42"
+        },
+        {
+          "point": "前夜の米国市場では、第一三共のADRが2.12%下落し、ヘルスケアセクターETFも1.16%下落しました。これは、日本市場での寄り付きにおいて、この下落が一部織り込まれる可能性を示唆しています。",
+          "evidence": "us_overnight.adr.change_1d_pct=-2.12, us_overnight.sector_proxy.change_1d_pct=-1.16"
+        }
+      ],
+      "cautions": [
+        "短期的な上昇モメンタムが継続し、25日移動平均線からの乖離が拡大する場合。",
+        "TOPIXの反発や、米国市場の落ち着きにより、外部環境が改善した場合。",
+        "直近の下げ幅の大きさから、さらなる自律反発が期待される場合。"
+      ],
+      "key_levels": {
+        "support": 2612.0,
+        "resistance": 3104.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "第一三共は、過去の業績は堅調であったものの、直近の四半期業績に減速感が見られ、バリュエーションも割高とは言えない水準にある。中長期的な成長に向けた具体的なカタリストが見当たらないため、中立的なスタンスとする。",
+      "points": [
+        {
+          "point": "直近の四半期業績は、前年同期比で売上高は増加しているものの、営業利益が減少しており、収益性の低下が懸念される。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0] (2026-09 revenue 5925, operating_income 1087), fundamentals.earnings_trend.quarterly[1] (2026-06 revenue 5747, operating_income 851), fundamentals.earnings_trend.quarterly[2] (2026-03 operating_income -47), fundamentals.earnings_trend.quarterly[3] (2025-12 operating_income 895)"
+        },
+        {
+          "point": "PERが20倍を超えており、過去の業績トレンドと比較しても割安感は乏しい。",
+          "evidence": "fundamentals.valuation.trailing_pe=19.085, fundamentals.valuation.forward_pe=20.347"
+        },
+        {
+          "point": "配当利回りは3%台と一定の水準を維持しているが、これが株価上昇の強力なドライバーとなる可能性は低い。",
+          "evidence": "fundamentals.valuation.dividend_yield_percent=3.35"
+        },
+        {
+          "point": "直近のニュースや開示情報からは、株価に大きな影響を与えるような新規のポジティブな材料は見当たらない。",
+          "evidence": "news.headlines, disclosures.items"
+        }
+      ],
+      "cautions": [
+        "新薬開発の進捗や大型薬の販売動向によっては、業績が大きく回復する可能性がある。",
+        "次回決算発表（2027年1月29日）での業績見通しの変更に注意が必要である。",
+        "市場全体のセンチメントや、医薬品セクター全体への資金流入の有無も影響する可能性がある。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "第一三共ヘルスケア、泡タイプの「ミノン薬用ヘアシャンプー」 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GY3NGY1Y1bUZScDdXM2JteENQajgtdmd4eXltRzZTRkI3SkJsREtGM0RJSzgwb0lqZ2hEMTgyOTh3LVd3eC1FLU1sR0VaZzV4TWg0VTkxWjI3WXVHLXlScHBMR2JkN3lielY0Rg?oc=5",
+        "published": "Mon, 14 Dec 2026 20:30:00 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "クオールHD Research Memo（2）：薬局事業から医療関連のBPO事業、製薬事業へと展開 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk95TEdPVHhOcWdBQ3RfNmhON29SNFBNb2V0am9MbGJnUmc0OFVUZWVLSXVBbTlDOWl4UjBoMDkyWEllakdnVmJPN0V0Z1BuY2wtSXlfUnIxYmFQUXFENnpyc0diR0dpTGxrUHBmM3BvSXkxWmcxNmNxTENlbHBZM3FudzlGbVc0RUJ2OdIBjAFBVV95cUxQVk95TEdPVHhOcWdBQ3RfNmhON29SNFBNb2V0am9MbGJnUmc0OFVUZWVLSXVBbTlDOWl4UjBoMDkyWEllakdnVmJPN0V0Z1BuY2wtSXlfUnIxYmFQUXFENnpyc0diR0dpTGxrUHBmM3BvSXkxWmcxNmNxTENlbHBZM3FudzlGbVc0RUJ2OQ?oc=5",
+        "published": "Tue, 15 Dec 2026 03:42:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "「ミノン薬用泡ヘアシャンプー」を新発売＜発売日：2027年2月24日（水）＞ - 美ST ONLINE",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KTGFkdF9pX1BLeGtmTVVYTG1aVUFXb0VVc29YNVU1bjRUYXg5WDhfdXM0c01jemplT2h4MjA5aWZaWFA1Q3U0QjdxUQ?oc=5",
+        "published": "Tue, 15 Dec 2026 04:33:34 GMT",
+        "publisher": "美ST ONLINE"
+      },
+      {
+        "title": "＜画像2 / 4＞石塚英彦とANZEN漫才(みやぞん・あらぽん)がメキシカン風ユニットでデビュー!? - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aOFV4b1drMVhyTTZsSjB1cmVHZG5FWURjX0ZnX0VSR3N2RXhxZDhMX3FGeV9zcFExX0N1bWJkS25VNFJsODhqOWFxQ3lEQ2gwQ3luQ29ocW1mOVBXbG1KUkQzUldEOWhpeEUw?oc=5",
+        "published": "Tue, 15 Dec 2026 00:10:37 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "第一三共ベトナムが、権威あるトップ10製品賞の金賞を受賞しました。 - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFNuamh4d2NpU0hIU3NSdFY2WGZBbWdiRFpSeG5JeS0zQWRUN3VRVmllMDUyS0lmZWtSWHZRa0RlVUJKd21PbDNaVkxQMk5UaDZFbFRlZ0FuRFVJT2NPTWNiOXg0Q0FjZDVYa3NDUVc2cXBsVUpWZk5Vb0NJX1czWFJ5ZmdzQQ?oc=5",
+        "published": "Tue, 15 Dec 2026 03:39:56 GMT",
+        "publisher": "Vietnam.vn"
+      },
+      {
+        "title": "泡で洗ってすすぎやすい！「ミノン」から敏感肌向けの泡ヘアシャンプーが登場 - Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hN0w4OFNyQVdodWVMZ1FxQl9OSFBueG9sTHBnLTQ0clozQW52eFBwM2pLUHgyaEpyV0RwSWhCY0EwWGVhTlpvUHZyU3ByYU1ScVJHRHRSc25xdUNMNWduZERXWQ?oc=5",
+        "published": "Tue, 15 Dec 2026 09:15:00 GMT",
+        "publisher": "Infoseek"
+      },
+      {
+        "title": "「株式」ADR日本株ランキング〜全般売り優勢、シカゴは大阪日中比35円高の61785円 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZF8yeWpvQUVQZXVSQzFBb2dLdGxJcGZKQTgxXzRZZUVUZ0l2d3FaOHVXVmxnSFFVM3BSVXkyckoxcFc1ak01RjV0TmU4Q2JFS2JSaXhXTGl1N3FLTWUwZVByTTJ6UEhtM1pVZnRYX0RHaXNxWTdvaXRfR25Hb2lwM0hsOUhtdmhaVTU5bDlBLTLSAYwBQVVfeXFMTnpLMU5OVmZHaW1aLTlOelBhQlMtb1VrYkFOanpCcjR1YlFhcVEtV2djOTZvM3hGY3BTbFByX1lDX2pHYUJJbUQwTjFHMV9xUm9xb3hnSThkN2tpVXZoWFZKN1Y1ejl4NHctN2NVaU5GN3dqbHp4dHl2R0lGYTR4b0ZXZnZVWFN0S003Mzg?oc=5",
+        "published": "Tue, 15 Dec 2026 04:50:03 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "クオールHD Research Memo（5）：2027年3月期中間期は製薬事業の収益性向上により大幅増益に - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWElOaFl2VjdMYnJNd2VHa2kyLVNCVnZDLTdnYWJ5anhzdDNsYnozLUJKam1VUTBiZ0t2YnBLVnJMRUNIVVVsQk41amhZaklteS1mdG1lTWJlWEhxaHFaQjV6YlktTzVqNGI0RzNFYldEcklMZEVpckNoVDF5b0RfclNVMkduYk3SAYwBQVVfeXFMUGdlRFdYM2VSOWRKOEFhakEycFV0OVVCcmZaMi1NcnZSSks2eC1RN3NJZENvUHR3UHZNVkdBdFkwa3FqV2xqS2x1M09fZkNKZEVlTHYta3BXMFFoVF9GTktiblN0MHZCMzRwcHAwdzNFUV9VR2owbFNBRHczcFh3dFdyY0c1TEI0N2M3RzQ?oc=5",
+        "published": "Tue, 15 Dec 2026 03:45:00 GMT",
+        "publisher": "ｄメニューニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028556619.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "決算補足資料（2026年度 第2四半期決算）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028558606.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "2026年度 第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028558612.pdf",
+        "date": "2026-10-30 13:00:00"
+      },
+      {
+        "title": "当社に対するNTKからの損害賠償等請求訴訟における控訴提起のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260925540546.pdf",
+        "date": "2026-09-28 08:45:00"
+      },
+      {
+        "title": "当社に対するNTKからの損害賠償等請求訴訟に関する判決（勝訴）のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260910534407.pdf",
+        "date": "2026-09-10 17:00:00"
+      },
+      {
+        "title": "（開示事項の変更）第一三共ビジネスアソシエの吸収合併（簡易合併・略式合併）の効力発生日変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260824525305.pdf",
+        "date": "2026-08-28 15:30:00"
+      },
+      {
+        "title": "（再訂正）「2025年度 決算補足資料」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514622.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正）「2025年度決算および第6期中期経営計画説明会」資料の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514744.pdf",
+        "date": "2026-08-07 15:30:00"
+      },
+      {
+        "title": "（訂正・数値データ訂正）「2026年３月期 決算短信〔IFRS基準〕(連結)」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730504176.pdf",
+        "date": "2026-07-31 13:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730504099.pdf",
+        "date": "2026-07-31 13:00:00"
+      }
+    ]
+  }
+}

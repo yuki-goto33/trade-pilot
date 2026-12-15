@@ -1,0 +1,214 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-16T01:13:34+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家の strength が 60 に留まっており、市場レジームが downtrend である場合の buy 基準（strength 75 以上）を満たさないため様子見とする。",
+        "evidence": "fundamental_view.strength=60, reference.market_regime='downtrend'"
+      },
+      {
+        "reason": "収益面で増収減益トレンドにあり、コスト増や構成変化による利益率の低下が懸念材料として挙げられている。",
+        "evidence": "fundamental_view.points[0]: fundamentals.earnings_trend.annual"
+      },
+      {
+        "reason": "テクニカル面では25日移動平均線を奪還したものの、MACDのデッドクロスやヒストグラムのマイナス圏推移など調整圧力が依然として残っている。",
+        "evidence": "technical_view.points[1]: price_technical.macd=40.15, price_technical.sma5_vs_sma25='dead'"
+      },
+      {
+        "reason": "自社株買いの結果公表による需給の支えはあるが、米市場の軟調やVIX上昇など全体地合いが悪く、上値を追うモメンタムに欠ける。",
+        "evidence": "fundamental_view.points[1], technical_view.points[2]: macro.indices (VIX close=24.96)"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日の日銀金融政策決定会合に伴う政策修正や急激な円高の進行リスク。",
+      "米国市場（S&P500）の軟調継続によるグローバルなリスクオフ局面の到来。",
+      "直近安値の3365.0円を割り込んだ場合、期間安値の2981.5円を目指す下落トレンド入りの可能性。"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 60,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"ファンダメンタルズ専門家の strength が 60 に留まっており、市場レジームが downtrend である場合の buy 基準（strength 75 以上）を満たさないため様子見とする。\",\n      \"evidence\": \"fundamental_view.strength=60, reference.market_regime='downtrend'\"\n    },\n    {\n      \"reason\": \"収益面で増収減益トレンドにあり、コスト増や構成変化による利益率の低下が懸念材料として挙げられている。\",\n      \"evidence\": \"fundamental_view.points[0]: fundamentals.earnings_trend.annual\"\n    },\n    {\n      \"reason\": \"テクニカル面では25日移動平均線を奪還したものの、MACDのデッドクロスやヒストグラムのマイナス圏推移など調整圧力が依然として残っている。\",\n      \"evidence\": \"technical_view.points[1]: price_technical.macd=40.15, price_technical.sma5_vs_sma25='dead'\"\n    },\n    {\n      \"reason\": \"自社株買いの結果公表による需給の支えはあるが、米市場の軟調やVIX上昇など全体地合いが悪く、上値を追うモメンタムに欠ける。\",\n      \"evidence\": \"fundamental_view.points[1], technical_view.points[2]: macro.indices (VIX close=24.96)\"\n    }\n  ],\n  \"risks\": [\n    \"2026年12月17日〜18日の日銀金融政策決定会合に伴う政策修正や急激な円高の進行リスク。\",\n    \"米国市場（S&P500）の軟調継続によるグローバルなリスクオフ局面の到来。\",\n    \"直近安値の3365.0円を割り込んだ場合、期間安値の2981.5円を目指す下落トレンド入りの可能性。\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "直近の反発により株価は25日移動平均線を上回り中期トレンドも堅調ですが、MACDや移動平均線のクロスが弱気シグナルを示しており、地合いの悪化も重なって方向感が拮抗しています。",
+      "points": [
+        {
+          "point": "株価は直近で前日比+2.53%と急反発し、25日移動平均線（3408.32円）を奪還。60営業日騰落率も+13.82%（対TOPIX比+18.18%）と中期的な強さを維持しています。",
+          "evidence": "price_technical.recent_5_days (2026-12-14 close=3450.0, change_pct=2.53), price_technical.sma25=3408.32, price_technical.trend_60d.change_60d_pct=13.82"
+        },
+        {
+          "point": "一方でMACDは40.15とシグナル（52.15）を下回りヒストグラムはマイナス圏にあるほか、5日線が25日線を下回るデッドクロス状態が継続しており、調整圧力も残っています。",
+          "evidence": "price_technical.macd=40.15, price_technical.macd_signal=52.15, price_technical.macd_histogram=-12.0, price_technical.sma5_vs_sma25='dead(5日線が25日線の下)'"
+        },
+        {
+          "point": "TOPIXの市場レジームがdowntrendと判定されていることに加え、前夜米国市場でVIXが24.96へ上昇するなど全体地合いの不透明感が上値を抑える要因になり得ます。",
+          "evidence": "macro.market_regime.market_regime='downtrend', macro.indices (VIX close=24.96)"
+        }
+      ],
+      "cautions": [
+        "前夜のADR上昇（+0.19%）は寄り付き価格に織り込まれやすく、市場レジームが下落トレンドにあるため寄り付き後の買いが続かない可能性があります。",
+        "直近安値の3365.0円を割り込んだ場合、期間安値（2981.5円）に向けた調整トレンドへの移行に注意が必要です。"
+      ],
+      "key_levels": {
+        "support": 3365.0,
+        "resistance": 3540.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "売上高の成長に対して利益が減少傾向にある「増収減益」局面であり、日銀金融政策決定会合を目前に控えたマクロ環境の不透明感も強い。一方で、12月に入り自己株式の公開買付けが完了するなど株主還元には積極的で、バリュエーションの割安感が下値の支えとなっている。",
+      "points": [
+        {
+          "point": "収益性の低下傾向が懸念材料。2024年3月期から2026年3月期の予想にかけて、売上高は増加しているものの、営業利益および当期純利益は減少トレンドにあり、コスト増や構成変化の影響がうかがえる。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "積極的な自己株買いの実施。直近2週間以内に自己株式の公開買付け結果（2026年12月8日）が開示されており、需給面でのサポートが期待できる。",
+          "evidence": "disclosures.items[0]"
+        },
+        {
+          "point": "外部環境は製造業にとって良好。11月の製造業PMIが53.6と拡大を示しており、米・アジア圏の需要を背景とした新規輸出受注の増加が報告されている点は輸出企業の同社にポジティブ。",
+          "evidence": "macro.japan_pmi.manufacturing"
+        },
+        {
+          "point": "割安なバリュエーション。実績PERは9.9倍、PBRは1.08倍と解散価値に近く、配当利回りも2.9%と一定の水準にあるため、ファンダメンタルズ面での過度な割高感はない。",
+          "evidence": "fundamentals.valuation"
+        }
+      ],
+      "cautions": [
+        "日銀金融政策決定会合（2026年12月17日〜18日）を直前に控えており、政策修正に伴う大幅な円高進行や金利上昇が株価の押し下げ要因となるリスクがある（macro.boj）。",
+        "米国市場（S&P500）が直近5日間で-4.16%と軟調であり、グローバルなリスクオフの流れが波及する可能性がある（macro.indices）。",
+        "中小企業の仕入価格DIと販売価格DIの乖離が続いており、サプライチェーン全体でのコスト負担増が利益率を圧迫し続けるリスクがある（macro.jfc_sme_survey）。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "【令和8年熊本地震災害義援金のご寄託】トヨタ自動車東日本株式会社 三層会 様 - 日本赤十字社",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XM3EyOUJmaGlVQU5OeG12Qm15cHM0YV9TOXJGaFo2VF9GU0tIbUJhendhN3NGTFFFNXAxN1d3dlBrTHdnbHNxeTUweDRVM3djRUVZUXJBN1p1dkFtM2hqdFN3UVVDOEM1RTZxcFpXdTI?oc=5",
+        "published": "Tue, 15 Dec 2026 08:38:09 GMT",
+        "publisher": "日本赤十字社"
+      },
+      {
+        "title": "（惜別）奥田碩さん 元トヨタ自動車社長・会長、元経団連会長 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZUxDYlAtSFNRS0trOHhudDMtSlk4Z3loYmlnRUVEMzVmdFJtVjJ5a05uTmhfNFlNTmotZFhYMGFtR2hDWHJPZ2I0THYyTkQ0cUZWTUNLQjhReThK?oc=5",
+        "published": "Tue, 15 Dec 2026 07:30:00 GMT",
+        "publisher": "朝日新聞"
+      },
+      {
+        "title": "相談員の活動支援 熊本トヨタ自動車が熊本いのちの電話に寄付金贈る - FNNプライムオンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IWDF0ajc4VXc5NnkwU2l0b0ZyVlBIVGF0LVUxc3V1UC0tM2hrcE9RNlB5b2ZRLTgyaU5ZbUFzcWF3NDF6RTdOR0hUR0d4QQ?oc=5",
+        "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+        "publisher": "FNNプライムオンライン"
+      },
+      {
+        "title": "タウ、札幌トヨタ自動車、三井住友海上と包括連携協定を締結 ～水害時の被災車両対応を強化し、被災者支援と地域の早期復旧に貢献～ | 株式会社タウ - Digital PR Platform",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xbmdOcnhuX1FDOXQ3anpqRGZYQU1XcmJmdDdJdmZiUk9CaTRlMXlZWlBVWF8yX2dPTU1INi1pSWFEMnM?oc=5",
+        "published": "Tue, 15 Dec 2026 04:01:22 GMT",
+        "publisher": "Digital PR Platform"
+      },
+      {
+        "title": "ニューイヤー駅伝エントリー発表！ GMO・太田蒼生、ロジスティード・平林清澄、トヨタ自動車・鈴木芽吹らが登録メンバー入り - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZTNGMm01dVpGdVVjS0w3MTB5b2tkUm9IV0tMR0IxLWJRWEZLWC15X215NlJvWFRDNEJZUDhsQ1JNamdtcUl1ZDlhRG12d0x0RGtqTFRqdXNKandJSnpPTmFia3ZicHBfQlNKQ0ZmbTJmNUtRRnp2anFhbTRCMThBU2dlWmllbDNQMzh4NktB?oc=5",
+        "published": "Tue, 15 Dec 2026 08:51:09 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "＜画像7 / 8＞トヨタ自動車が東京モーターショーで次期モデルを出展 - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KWTVGNHd6eFg2N0ZEOU9Zdm4zeTBtcVpVTi0zWFY5RFlHUk43bF9aUWRxTzZTNk9uM0sta3FZcmFQcE4wQThuZ0ItczFYUXlURXNPVGZud1Q0THYxQURfLXg4U1dBMXJa?oc=5",
+        "published": "Tue, 15 Dec 2026 09:24:24 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "「人材育成が企業成長の鍵」 トヨタ元副社長・河合氏が講演 - 山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01ekk0bEJQQnJCUDkwSUVUS1FkUmw1cjlQVEpkemVMRk5UMWd6QTRXTEZNVmJjQVRjZkhEeGkxcGhmblNQWS1nR0lKeHdfMXRYWFozX0NRM2tNN3lHY1U4NHQ2YkJyR0k?oc=5",
+        "published": "Tue, 15 Dec 2026 11:59:49 GMT",
+        "publisher": "山陽新聞"
+      },
+      {
+        "title": "ニューイヤー駅伝エントリー発表！ GMO・太田蒼生、ロジスティード・平林清澄、トヨタ自動車・鈴木芽吹らが登録メンバー入り - 月刊陸上競技",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9feTNFblB2NXBaLXJfTWxrNFFVMDRadmNYSzJ3dXVvLVdUaXA4N2xrY1JLY01xckxkelZIc3p6WHAxVUFDTTFjYzUyMDlCRkRVblg5bDh1ZXUxZw?oc=5",
+        "published": "Tue, 15 Dec 2026 08:44:21 GMT",
+        "publisher": "月刊陸上競技"
+      },
+      {
+        "title": "【ニューイヤー駅伝】前回覇者GMOはルーキー黒田朝日！ 鈴木芽吹、三浦龍司、山下一貴も登録 - 日刊スポーツ",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTU2NXFQcWdveV9sTDlTdGk0M01zX1lWYldFOFBiUWVJTzVyQXBwWEZHQW5LcUZEV0hDel9QNDlwcVRxOGoxM185dGt6N0R3Mm9NX2dfbVhfcmdyUVNMMlc4a3YxYnN6ZG5oQzZpczFsQjFUTF9SYlNGTTd1bzh6VGdkckhUc1NmeC1hUmZRMXBQS0JQMW1MM3B3?oc=5",
+        "published": "Tue, 15 Dec 2026 12:21:13 GMT",
+        "publisher": "日刊スポーツ"
+      },
+      {
+        "title": "トヨタ自動車北米、新たなサプライチェーン責任者を任命 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jTlVkX3ItMWlxdklpUWJ0TUpTWUJZTUh1LV84dDh6TmoyaHlnVUlJY2FKRko5ZFo2NnlWOURBTHdFVWh5cXBDUHNqX2xFMmVTRTJsTXB3eGVnc1pJdExHaEx5Z2hpVV9XYndzQ0JLSFM?oc=5",
+        "published": "Tue, 15 Dec 2026 03:36:00 GMT",
+        "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の公開買付けの結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593182.pdf",
+        "date": "2026-12-08 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
+        "date": "2026-12-03 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      }
+    ]
+  }
+}

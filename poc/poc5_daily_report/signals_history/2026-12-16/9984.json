@@ -1,0 +1,206 @@
+{
+  "code": "9984",
+  "name": "ソフトバンクグループ",
+  "generated_at": "2026-12-16T01:23:02+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 55,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "AI分野への積極投資は評価されるものの、直近四半期で1兆円を超える巨額の純損失を計上しており、損益のボラティリティが極めて高い状態にある。",
+        "evidence": "fundamental_view.points[2]: fundamentals.earnings_trend.quarterly[0].net_income_oku_jpy=-11153"
+      },
+      {
+        "reason": "テクニカル面では5日・25日線のゴールデンクロスが見られるものの、60日騰落率が-46.3%と極めて低く、依然として強い下落トレンドの中にある。",
+        "evidence": "technical_view.points[0]: price_technical.trend_60d.change_60d_pct = -46.3"
+      },
+      {
+        "reason": "市場全体がdowntrendレジームにあり、数日後に日銀金融政策決定会合を控えているため、マクロ環境の不透明感が強い。",
+        "evidence": "reference.market_regime=downtrend, reference.next_boj_meeting=2026-12-17"
+      }
+    ],
+    "risks": [
+      "12月17-18日の日銀金融政策決定会合による国内金利上昇と有利子負債への影響",
+      "CDSスプレッドの17年ぶり高水準への急騰に伴う信用リスク懸念",
+      "VIX指数上昇（24.96）に伴うグローバルなリスクオフ環境の継続"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 55,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"AI分野への積極投資は評価されるものの、直近四半期で1兆円を超える巨額の純損失を計上しており、損益のボラティリティが極めて高い状態にある。\",\n      \"evidence\": \"fundamental_view.points[2]: fundamentals.earnings_trend.quarterly[0].net_income_oku_jpy=-11153\"\n    },\n    {\n      \"reason\": \"テクニカル面では5日・25日線のゴールデンクロスが見られるものの、60日騰落率が-46.3%と極めて低く、依然として強い下落トレンドの中にある。\",\n      \"evidence\": \"technical_view.points[0]: price_technical.trend_60d.change_60d_pct = -46.3\"\n    },\n    {\n      \"reason\": \"市場全体がdowntrendレジームにあり、数日後に日銀金融政策決定会合を控えているため、マクロ環境の不透明感が強い。\",\n      \"evidence\": \"reference.market_regime=downtrend, reference.next_boj_meeting=2026-12-17\"\n    }\n  ],\n  \"risks\": [\n    \"12月17-18日の日銀金融政策決定会合による国内金利上昇と有利子負債への影響\",\n    \"CDSスプレッドの17年ぶり高水準への急騰に伴う信用リスク懸念\",\n    \"VIX指数上昇（24.96）に伴うグローバルなリスクオフ環境の継続\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 70,
+      "summary": "直近数日は5日・25日移動平均線のゴールデンクロスや大幅な反発が見られるものの、中期トレンド（60日騰落率）が極めて脆弱であり、依然として強い下落トレンドの範疇にあると判断します。",
+      "points": [
+        {
+          "point": "中期的なトレンドを示す60日騰落率が-46.3%と極めて低く、対TOPIXでも大幅にアンダーパフォームしており、構造的な下落局面が継続しています。",
+          "evidence": "price_technical.trend_60d.change_60d_pct = -46.3, price_technical.trend_60d.relative_to_topix_60d_pct = -41.94"
+        },
+        {
+          "point": "MACDが-122.9と大幅なマイナス圏に沈んでおり、ヒストグラムの改善は見られるものの、長期的な下落圧力が依然として支配的です。",
+          "evidence": "price_technical.macd = -122.9"
+        },
+        {
+          "point": "市場全体の地合いがdowntrendレジームにあり、VIX指数も24.96と高い水準にあるため、個別銘柄への買いが持続しにくい環境です。",
+          "evidence": "macro.market_regime.market_regime = downtrend, macro.indices.vix = 24.96"
+        }
+      ],
+      "cautions": [
+        "前夜のADRが4.05%上昇しており、寄り付きでの大幅なギャップアップとそれによる短期的な買い戻しが強まる可能性があります。",
+        "SMA5がSMA25を上抜けるゴールデンクロスが発生しており、短期的には下げ止まりの兆候が見られます。"
+      ],
+      "key_levels": {
+        "support": 3316.36,
+        "resistance": 4597.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "AI分野への積極投資とブランド刷新は評価されるものの、直近四半期の巨額赤字やCDS急騰による信用リスク懸念、さらに日銀会合を直前に控えたマクロ環境の不透明感から、短期的には強気になりにくい局面です。",
+      "points": [
+        {
+          "point": "「AI INNOVENDOR」という新たなブランドコンセプトを発表し、AI分野への特化を鮮明化。オラクル決算を受けたAI投資期待も追い風となっている。",
+          "evidence": "news.headlines[0]「AI INNOVENDOR」を発表(2026-12-15), news.headlines[4]「オラクル決算でAI投資期待再燃」(2026-12-15)"
+        },
+        {
+          "point": "OpenAIへの追加出資実行やABBのロボティクス事業買収など、将来の成長に資する具体的な投資が継続している。",
+          "evidence": "disclosures[6]「OpenAIへの追加出資（サードトランシェ）の実行」(2026-10-01), disclosures[1]「ABB Ltd のロボティクス事業の買収」(2026-11-06)"
+        },
+        {
+          "point": "2026年3月期は大幅な最終黒字を達成した一方、直近の2026年9月中間期（Q2）では1兆円を超える四半期純損失を計上しており、損益のボラティリティが極めて高い。",
+          "evidence": "fundamentals.earnings_trend.annual[0]「net_income_oku_jpy=50023」, fundamentals.earnings_trend.quarterly[0]「net_income_oku_jpy=-11153」"
+        }
+      ],
+      "cautions": [
+        "日銀金融政策決定会合（12/17-18）を翌日に控えており、国内金利上昇による有利子負債への影響や為替変動リスクが極めて高い（macro.boj.monetary_policy_meeting）",
+        "CDS（クレジット・デフォルト・スワップ）スプレッドが17年ぶりの高水準に急騰しており、市場が信用リスクを警戒し始めている（news.headlines[6]）",
+        "VIX指数の上昇（24.96）やS&P500の直近5日間の下落（-4.16%）など、グローバルなリスクオフ環境が株価の重石となる可能性がある（macro.indices）"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表 | 企業・IR | ソフトバンク - ソフトバンク",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EMW5wVFlpNDhwLVVjRHBvV0xfRmJxTDdRM2l6Ri13U1F4SzVyU2ZYV081dDR0NndmVlNtNU5sS2daV1pfWkJZRnctRXNOclJQR0Nva2Eyb0hoMXhPNk9oTjNZZ2t1MnZwMENOS2lxQQ?oc=5",
+        "published": "Tue, 15 Dec 2026 04:00:00 GMT",
+        "publisher": "ソフトバンク"
+      },
+      {
+        "title": "国内初、イベント会場などでの5G SA接続時にイベント独自のネットワークロゴを表示する取り組みを開始 - ソフトバンク",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fcl8zQTlEdmtUMzhBc2VsVDJuelBSdnNXM0tpRlVPVEV1cmoxeWRIRlpFZll2YktCVmJXdDZ1Q1BhR1BYTXRaZ0hDQTB4ZXFSM1lBRFhEbTVJZzVYS0dnQUtYRGV5Tk80U2lIZFVrNA?oc=5",
+        "published": "Tue, 15 Dec 2026 02:00:00 GMT",
+        "publisher": "ソフトバンク"
+      },
+      {
+        "title": "キオクシアは利益確定、ソフトバンクGは20万円の損切り…資産1億円の個人投資家が振り返る2026年の売買 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNi1PTG9jbDNTc3ZmbWQtUk9CeVBCam5zTVJod0tGNEJBLUZXdm9meHJLS3ZCRFlxRUFFS3R2Umthcmx6dGFiQWNraWM3RHlTSUlOVTJSeDBhZWJqYmQ3REpsYnBvLVJZWmNCazNMLWFhT1Zjc19CZUNUYzBSeG0zWTZsYnlkd1hJMHNTYWlB?oc=5",
+        "published": "Tue, 15 Dec 2026 10:10:00 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "ソフトバンクグループ\"日本企業初の最高益5兆円\"に漂う期待と危うさ…｢AI全賭け｣で懸念される逆回転リスク - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01cVNxUVo2QUIyUDQxdVMxVE5xcGtSamw0dUtNcHFmSjloOEx0NkRWZ3dqRF8xYXFnYl9NbnpDS1VDb0ZCLWFkM2xwQ0owXzFWV2NFWXhHLXA4S1U?oc=5",
+        "published": "Mon, 14 Dec 2026 21:05:00 GMT",
+        "publisher": "東洋経済オンライン"
+      },
+      {
+        "title": "ソフトバンクグループ株価が続伸、オラクル決算でAI投資期待再燃 - EBC Financial Group",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTcVBVS191NjNXbjFVZW0xaUdobjhqSU9tcEhiaEFsd2ZleURZalRoX29TalFOTngxR2VWQnpERy15cFd4dGZzNmpzTVBIcE1MQXc?oc=5",
+        "published": "Tue, 15 Dec 2026 06:31:00 GMT",
+        "publisher": "EBC Financial Group"
+      },
+      {
+        "title": "孫会長「１０～１５年頑張る」 ＳＢＧ株主総会 - 山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yTUxQLVZSRXVYX3E0YTlYMHlETnN6bVZCSTdhYXlia3E0anhGazhzY3Q0aEF3Ml94cDdrX0tWVzVvWmFaS0NSdllQdW9rZ3Nma1ZNbHhrUV9FY3FUdVRNSDg2d2lJSHJsRlNRbVhDRQ?oc=5",
+        "published": "Tue, 15 Dec 2026 00:39:44 GMT",
+        "publisher": "山陽新聞"
+      },
+      {
+        "title": "ソフトバンクの5年物CDSスプレッドが585ベーシスポイントに急騰、17年ぶり高水準 市場はリーマン・ショックの再来を懸念 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91bTNvdTdxQXR1NWVoYzBvWXI3X2VUX284VEtUYlhuSDVVQlpTZFFqcEY3NEpnZi1pMGJXbEx4T2NKakFWNHFUVk5aQ2VUTlJTeUFZaWR0X0p5Z1djUHdQc0l6MkpqU0x1dUxRQkZFS0VWTWJD?oc=5",
+        "published": "Tue, 15 Dec 2026 00:35:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "豊田章男と孫正義がそろって嫌う「名刺にも書いてある」3文字の言葉〈2026年6位〉 - ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LVHo1SEplTkxtTFFHcF9hX3RDUXYxZ2t4bG1uZGVsRDYxRUkxbnJQZ25kRmg5QjdCRUhzQjNVRy0zRkJWYkpTbUQ4UEw?oc=5",
+        "published": "Mon, 14 Dec 2026 21:00:00 GMT",
+        "publisher": "ダイヤモンド・オンライン"
+      },
+      {
+        "title": "クレジット市場：SBGドル建て劣後が1ポイント高、CDSは低下 - https://c-eye.co.jp/",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxelV3QmZ3R05VRi0ta25mNHpxMnZXNk90Tk5WRTBBQVU2ZkhtZ3E1RXVNdU81M1VaUGk2VUZVY2RnZENvaXh5YzUwUUk?oc=5",
+        "published": "Mon, 14 Dec 2026 20:28:09 GMT",
+        "publisher": "https://c-eye.co.jp/"
+      },
+      {
+        "title": "ソフトバンクアカデミア生の紹介：園田 亜斗夢さん（株式会社Lightblue 代表取締役） - ソフトバンク",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdElkcTk4Yi0xaHdvU3RKMWl4dllYdk1mbjZrc05VZzgycnZsR0JxY0EzVHB2RHh4by1WU1hfUU5TN3RwMm5oTENjNTVSVTlfTTBlUnp2S3hUVTM3?oc=5",
+        "published": "Tue, 15 Dec 2026 00:31:15 GMT",
+        "publisher": "ソフトバンク"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261109569352.pdf",
+        "date": "2026-11-10 15:30:00"
+      },
+      {
+        "title": "ABB Ltd のロボティクス事業の買収に関する経過のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561893.pdf",
+        "date": "2026-11-06 08:00:00"
+      },
+      {
+        "title": "（開示事項の経過）連結子会社（LINE MAN CORPORATION PTE. LTD.）の株式取得の完了時期の変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561126.pdf",
+        "date": "2026-10-30 15:30:00"
+      },
+      {
+        "title": "剰余金の配当（中間配当）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261022554888.pdf",
+        "date": "2026-10-23 15:30:00"
+      },
+      {
+        "title": "2021年発行ユーロ建普通社債の期限前償還完了のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261023555022.pdf",
+        "date": "2026-10-23 11:30:00"
+      },
+      {
+        "title": "2021年発行ユーロ建普通社債の期限前償還に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261009548411.pdf",
+        "date": "2026-10-09 15:30:00"
+      },
+      {
+        "title": "OpenAIへの追加出資（サードトランシェ）の実行に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260930543674.pdf",
+        "date": "2026-10-01 16:00:00"
+      },
+      {
+        "title": "外貨建シニア社債の発行に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260924539094.pdf",
+        "date": "2026-09-24 08:00:00"
+      },
+      {
+        "title": "ブリッジローンの期限前返済に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533573.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "第70回無担保普通社債の条件決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260904531576.pdf",
+        "date": "2026-09-04 10:30:00"
+      }
+    ]
+  }
+}

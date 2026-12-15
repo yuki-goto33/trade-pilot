@@ -1,0 +1,210 @@
+{
+  "code": "4063",
+  "name": "信越化学工業",
+  "generated_at": "2026-12-16T01:25:37+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "2026-12-10（6日前）に buy シグナルを発出しており、現在はその継続監視中である。同一銘柄への短期連続 buy は避けるべきとのルールに基づき、新規判断を抑制する。",
+        "evidence": "reference.recent_buy.date=2026-12-10"
+      },
+      {
+        "reason": "テクニカル面では5日線と25日線のデッドクロスに加え、MACDの下放れが拡大しており、短期的な下落圧力が非常に強い局面である。",
+        "evidence": "technical_view.points[1]: sma5_vs_sma25=dead, macd=-32.8"
+      },
+      {
+        "reason": "ファンダメンタルズ評価が 60 に留まり、日銀会合等の重要イベントを前に『織り込み前』のエントリー基準（strength 70以上）に達していない。",
+        "evidence": "fundamental_view.strength=60, reference.next_boj_meeting"
+      }
+    ],
+    "risks": [
+      "12/17-18の日銀金融政策決定会合に伴う円高進行や金利上昇が、輸出セクターである同社の株価を圧迫するリスク。",
+      "米国市場のハイテク株安が継続し、国内の半導体関連銘柄全般に売り圧力が波及するリスク。",
+      "テクニカル的な下値支持線である期間安値 5237円を明確に割り込んだ場合、下落トレンドが加速する懸念。"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 60,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"2026-12-10（6日前）に buy シグナルを発出しており、現在はその継続監視中である。同一銘柄への短期連続 buy は避けるべきとのルールに基づき、新規判断を抑制する。\",\n      \"evidence\": \"reference.recent_buy.date=2026-12-10\"\n    },\n    {\n      \"reason\": \"テクニカル面では5日線と25日線のデッドクロスに加え、MACDの下放れが拡大しており、短期的な下落圧力が非常に強い局面である。\",\n      \"evidence\": \"technical_view.points[1]: sma5_vs_sma25=dead, macd=-32.8\"\n    },\n    {\n      \"reason\": \"ファンダメンタルズ評価が 60 に留まり、日銀会合等の重要イベントを前に『織り込み前』のエントリー基準（strength 70以上）に達していない。\",\n      \"evidence\": \"fundamental_view.strength=60, reference.next_boj_meeting\"\n    }\n  ],\n  \"risks\": [\n    \"12/17-18の日銀金融政策決定会合に伴う円高進行や金利上昇が、輸出セクターである同社の株価を圧迫するリスク。\",\n    \"米国市場のハイテク株安が継続し、国内の半導体関連銘柄全般に売り圧力が波及するリスク。\",\n    \"テクニカル的な下値支持線である期間安値 5237円を明確に割り込んだ場合、下落トレンドが加速する懸念。\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 85,
+      "summary": "中期トレンド・短期テクニカル・市場地合いのすべてが弱気を示唆しており、調整局面が継続する可能性が高い状況です。",
+      "points": [
+        {
+          "point": "60営業日騰落率および対TOPIX相対騰落率がともにマイナスであり、中期的な下落トレンドが明確です。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-4.91, price_technical.trend_60d.relative_to_topix_60d_pct=-0.55"
+        },
+        {
+          "point": "5日線が25日線を下回るデッドクロスを形成し、MACDもシグナルを大きく下放れてヒストグラムが拡大しており、下落の勢いが強い状態です。",
+          "evidence": "price_technical.sma5_vs_sma25=dead, price_technical.macd=-32.8, price_technical.macd_histogram=-28.44"
+        },
+        {
+          "point": "TOPIXが25日線を下回り、市場レジームがdowntrendと判定されるなど、市場全体の地合いが悪化しています。",
+          "evidence": "macro.market_regime.market_regime=downtrend, macro.market_regime.topix_close_vs_sma25=below"
+        },
+        {
+          "point": "前夜のADRが-0.84%と続落しており、外部環境からの反発の足掛かりも限定的です。",
+          "evidence": "us_overnight.adr.change_1d_pct=-0.84"
+        }
+      ],
+      "cautions": [
+        "RSIが37.9まで低下しており、期間安値の5237円に接近する場面では、売られすぎを意識した自律反発が起こる可能性があります。",
+        "前夜のSOX指数が+1.08%と反発しており、寄り付き後の半導体関連セクターへの買い戻しが下値を支えるリスクがあります。"
+      ],
+      "key_levels": {
+        "support": 5237.0,
+        "resistance": 5681.96
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "四半期ベースの営業利益は着実な回復基調にあり、製造業PMIからも半導体関連需要の強さが裏付けられている。しかし、日銀金融政策決定会合を直前に控えた不透明感や、米ハイテク株安に伴うセクター全体の売り圧力が強く、短期的には強気になりにくい局面である。",
+      "points": [
+        {
+          "point": "四半期営業利益の回復トレンド。2026年3月期第1四半期（1,372億円）から第2四半期（2,121億円）にかけて利益水準が段階的に切り上がっている。",
+          "evidence": "fundamentals.earnings_trend.quarterly"
+        },
+        {
+          "point": "製造業PMIの拡大と需要増。11月の製造業PMIが53.6へ上昇しており、特に半導体やAI関連部品の需要増が寄与している点は同社にとって強い追い風である。",
+          "evidence": "macro.japan_pmi.manufacturing"
+        },
+        {
+          "point": "積極的な株主還元姿勢の継続。12月2日に自己株式取得の結果を公表したほか、9月には創立100周年記念配当および配当予想の修正を発表しており、資本効率への意識が高い。",
+          "evidence": "disclosures[0], disclosures[6]"
+        }
+      ],
+      "cautions": [
+        "日銀金融政策決定会合（12/17-18）を目前に控えており、円高進行や金利上昇観測が輸出企業やグロース株の重石となるリスク（macro.boj.monetary_policy_meeting）",
+        "米ハイテク株安の波及。直近のニュース見出しで、米国市場のハイテク株安が国内半導体関連株への売りを誘発していることが示されている（news.headlines）",
+        "2026年3月期通期の営業利益計画は前期比で減益を見込んでおり、四半期の回復が通期計画を上回るペースか慎重な見極めが必要（fundamentals.earnings_trend.annual）"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-10",
+    "days_ago": 6,
+    "confidence": 75,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "信越化学工業、浸水防止用シートを開発 - リフォーム産業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxc0VtYXZTU1lBRHNldUY0bGpLWlF1dTg4cmpoUC1wRTB3a2VVdnNFbzZMNDV5ekk1d2dwY2UzdTFyeDBYTGQ2SkRWa0hrR3dRTkNLZkJBV3QyaWNGUVg5alJIYjQtSzA?oc=5",
+        "published": "Tue, 15 Dec 2026 03:04:18 GMT",
+        "publisher": "リフォーム産業新聞"
+      },
+      {
+        "title": "半導体に続く注目株、キーワードは「耐量子暗号」か…日米の移行要請で急伸した〈関連銘柄〉の正体【12月15日の国内株式市 - ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSeW81ZF9nZXR4VElla0VWTTB5M2N5R2J2WlJZb0xELXIzT1otemM3RTFrY3JWc0l1NmJORTlRWTd2bWZ2cVVrd2U3aEhncnZGRzl3MmVOcDJnYUFDbl9hMmdIRXFkYVByc204bUo2UGUxWEg4WEE?oc=5",
+        "published": "Tue, 15 Dec 2026 08:21:27 GMT",
+        "publisher": "ニコニコニュース"
+      },
+      {
+        "title": "日経平均は反落、アドバンテストが1銘柄で約176円分押し下げ - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOV9Ic2hhbFBEcmVOWjlVejMweTNFclctdVhyOFVDM2FlNms2bkZfMVc2ZXp0emNWQURYc2otVEtxMGNtT1BiLVVhU3ptV2RQVG5tUW1hdjhWbWRTZzc0NVdENHJXOGFBc29sbnJ4dWkwY3BCMkJIbUMyOE9sU19VTkloUnFQV3ZLOUdncdIBjAFBVV95cUxNOV9Ic2hhbFBEcmVOWjlVejMweTNFclctdVhyOFVDM2FlNms2bkZfMVc2ZXp0emNWQURYc2otVEtxMGNtT1BiLVVhU3ptV2RQVG5tUW1hdjhWbWRTZzc0NVdENHJXOGFBc29sbnJ4dWkwY3BCMkJIbUMyOE9sU19VTkloUnFQV3ZLOUdncQ?oc=5",
+        "published": "Tue, 15 Dec 2026 03:33:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "14日のNY市場は下落 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGhtaWhWTDJNZDdtWFctN0RlcXBZVjNiZ3l4LUk4Mkd0b3FBWVpLQU53R2Jxalh2cEEzSEFSb1JPXzdaMzEtdlFBZGFzV0NNWFFqMUxQWEM1TU44cVNOOU9Zb1ZuQ1B3TXl6UHAyWU40RW9Wbmo0MEpHRVM4cEliWHhQTEJlX0xHaXMyQ9IBjAFBVV95cUxOcGhtaWhWTDJNZDdtWFctN0RlcXBZVjNiZ3l4LUk4Mkd0b3FBWVpLQU53R2Jxalh2cEEzSEFSb1JPXzdaMzEtdlFBZGFzV0NNWFFqMUxQWEM1TU44cVNOOU9Zb1ZuQ1B3TXl6UHAyWU40RW9Wbmo0MEpHRVM4cEliWHhQTEJlX0xHaXMyQw?oc=5",
+        "published": "Mon, 14 Dec 2026 23:14:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "米国株式市場は下落、ハイテクが重し - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDV1dlp5ZGg5OVRrYzhqVVBlektCMWI4QXhGTUlfOHBNcDVuTExJdnN4b21qV2t5S0NOZ1VNSFNBRERCdmRJQksyaGowTFAwUnE2cjlPTS1oUGo4X0xHYUlySzlvSzZaWU5FOGdCOUdENU9jQmlwQmZNUHBuZ0RISFVfZWhvbG_SAYwBQVVfeXFMTlRMWW9HcWVlQy1raXN5cDRGcGxkeWM5dVJodThBd2YxVFJtM0RQdUkyck00WmRpay1GWnFBWkFPUDRzUDVrYTEwYUU0Y1BaYTN3cTRlSjF6a0dYcjFqTDhkalZYOGw0WXFwU1RLZGRLdlBPYy1NWlZLWkRBcC1qVWZuSTBwVjFhTVV2bnc?oc=5",
+        "published": "Mon, 14 Dec 2026 23:17:06 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "日経平均、一時5万8000円割れ 半導体・主力株安で小反落 商いは薄く方向感欠く - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82UWpsaWN1b1k0OVlmNjdQR0huQTlvWms5LXpiR3dSemMtMjdXa1VjaVBHcUYwZWk4VGNCVzZKMjNvWS1iSzZpX0xmV01XTUJ6Y3RxXzFGWENNdFpnRVlBUHhlUWkzUUpyRFBJLWJwOVBQd0lx?oc=5",
+        "published": "Tue, 15 Dec 2026 07:35:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "東証反落、終値は485円安　米ハイテク株の下落波及　キオクシアやアドバンテストが下落 - イザ！",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnSlZ6SjI1S2U5U3lZdW5YbFB0MnpfN080azhPVThmZTR2dDdyQzBLTDZaQ1VFckRWZm9hTW5iTndPUzg3ajcxV0UwUjRfcC1FZ0pDSXRWbFRjV05LVDI2X00yZGkxNC1TOFc2WXNLNnlXMXdf0gGIAUFVX3lxTE94VnhiUUtUc2dYRk5OUnJha05oT250cC0yLWJvTU1VTDR6ZmN0cFdhYnZqbGRaem85T3dPV0U4WjAtOThGbVA4aFZWMGZScHBwckp5V3R5UDZ0ZlgxRFdWaGhiWlVnaDRMb29icU1kbVNRbUFHclU4TmtZT1lGNEdySzBkWEtCN2U?oc=5",
+        "published": "Tue, 15 Dec 2026 06:44:14 GMT",
+        "publisher": "イザ！"
+      },
+      {
+        "title": "「株式」ADR日本株ランキング〜全般売り優勢、シカゴは大阪日中比715円安の58225円 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0loT0plcnNJS0NTd0NsdGdqNkhSR21VWW8tRm5OSEg5SFNlRVlHamhjVHVxWXVmVXg5Q0pab0ZITzJzbTN1QUROYlRVc0RKYnNnNHh2Wk0wdjZRVjNsUURveVdIYzBYNU9NTjhoVEZNVi0zajgyMUFpQlc4SkRZa2ZUaXlsWVnSAYwBQVVfeXFMTzZrb2FhdktOOG1jTmdGdklOeUlsbWhvc3lEbjkyVUZ6dF92S0dFa2lCQlFwa2dRZnR6WTM4b25uREs4NWZVNHUwaExjTmZ3T3NjY3F1MjJxRFZ1cXB2UENzb29mVUM3dlNKeGRhV1h6ZjFRMXdNcHZISlRLUDMwUXpWR3hENUNGS2pmZzY?oc=5",
+        "published": "Tue, 15 Dec 2026 00:51:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "日経平均は反落、米ハイテク株安を受け半導体関連株に売り - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWE1TGt3aHh2OUI4ODA0Q1ZURGE5SWZEQmdGR3hfME0wZTRiSXNIdzZMSE4zMlR2a1lzNjZGV0hXWl92TlhPd3NOYXZIV2pWQ08xVzcweDZjbHZNRTEwdDRJWWN4WFFlVmp4bXdIRUdUT2phdmNocjJuV0hLeGcwZmZxYmViYkZzcjhITtIBjAFBVV95cUxNcWE1TGt3aHh2OUI4ODA0Q1ZURGE5SWZEQmdGR3hfME0wZTRiSXNIdzZMSE4zMlR2a1lzNjZGV0hXWl92TlhPd3NOYXZIV2pWQ08xVzcweDZjbHZNRTEwdDRJWWN4WFFlVmp4bXdIRUdUT2phdmNocjJuV0hLeGcwZmZxYmViYkZzcjhITg?oc=5",
+        "published": "Tue, 15 Dec 2026 02:59:00 GMT",
+        "publisher": "ｄメニューニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590291.pdf",
+        "date": "2026-12-02 10:30:00"
+      },
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589566.pdf",
+        "date": "2026-12-01 16:30:00"
+      },
+      {
+        "title": "自己株式取得に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112575563.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "コミットメント型自己株式取得（FCSR）における事後調整完了のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261109568958.pdf",
+        "date": "2026-11-09 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261026556436.pdf",
+        "date": "2026-10-27 15:30:00"
+      },
+      {
+        "title": "取締役、執行役員及び従業員に対するストックオプション（新株予約権）の払込金額確定のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260929542174.pdf",
+        "date": "2026-09-30 16:50:00"
+      },
+      {
+        "title": "創立100周年記念配当の実施 及び 配当予想の修正に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260914536275.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "コミットメント型自己株式取得（FCSR）における事後調整のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260915536456.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "ストックオプション（新株予約権）の割当てに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260915536486.pdf",
+        "date": "2026-09-15 15:30:00"
+      },
+      {
+        "title": "自己株式立会外買付取引（ToSTNeT-3）による取得結果および自己株式の取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730502910.pdf",
+        "date": "2026-07-30 11:30:00"
+      }
+    ]
+  }
+}

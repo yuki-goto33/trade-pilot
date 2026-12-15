@@ -1,0 +1,226 @@
+{
+  "code": "9433",
+  "name": "KDDI",
+  "generated_at": "2026-12-16T01:30:54+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "テクニカル専門家は弱気スタンスだが、ファンダメンタルズ専門家は中立スタンスであり、両者の見解が一致していないため、明確な売買シグナルは出せない。",
+        "evidence": "technical_view.stance=bearish, fundamental_view.stance=neutral"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家の強みが60であり、現時点では「注目に値するがカタリスト不足」と判断されるため、積極的な買いは見送る。",
+        "evidence": "fundamental_view.strength=60"
+      },
+      {
+        "reason": "市場全体が下落トレンドにあり、テクニカル面でも中期的な下落トレンドが示唆されているため、押し目買いのタイミングとしては時期尚早と判断する。",
+        "evidence": "technical_view.summary, reference.market_regime=downtrend"
+      },
+      {
+        "reason": "AI関連の取り組みや業績トレンドはポジティブだが、マクロ環境の不確実性（次回日銀会合、米国市場の弱さ）がリスク要因として残っている。",
+        "evidence": "fundamental_view.points[2], fundamental_view.points[4], fundamental_view.cautions[1]"
+      }
+    ],
+    "risks": [
+      "テクニカル面での下落トレンドが継続し、株価がキーレベル（サポート2719.5円）を下回るリスク。",
+      "日銀の金融政策決定会合で市場のセンチメントが悪化し、株価が下落するリスク。",
+      "次回の決算発表で業績見通しが下方修正されるリスク。",
+      "AI関連の取り組みが期待通りに収益に結びつかず、株価の押し上げ要因とならないリスク。",
+      "市場全体のセンチメント悪化により、KDDIも株価下落の影響を受けるリスク。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"テクニカル専門家は弱気スタンスだが、ファンダメンタルズ専門家は中立スタンスであり、両者の見解が一致していないため、明確な売買シグナルは出せない。\",\n   \"evidence\": \"technical_view.stance=bearish, fundamental_view.stance=neutral\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家の強みが60であり、現時点では「注目に値するがカタリスト不足」と判断されるため、積極的な買いは見送る。\",\n   \"evidence\": \"fundamental_view.strength=60\"\n  },\n  {\n   \"reason\": \"市場全体が下落トレンドにあり、テクニカル面でも中期的な下落トレンドが示唆されているため、押し目買いのタイミングとしては時期尚早と判断する。\",\n   \"evidence\": \"technical_view.summary, reference.market_regime=downtrend\"\n  },\n  {\n   \"reason\": \"AI関連の取り組みや業績トレンドはポジティブだが、マクロ環境の不確実性（次回日銀会合、米国市場の弱さ）がリスク要因として残っている。\",\n   \"evidence\": \"fundamental_view.points[2], fundamental_view.points[4], fundamental_view.cautions[1]\"\n  }\n ],\n \"risks\": [\n  \"テクニカル面での下落トレンドが継続し、株価がキーレベル（サポート2719.5円）を下回るリスク。\",\n  \"日銀の金融政策決定会合で市場のセンチメントが悪化し、株価が下落するリスク。\",\n  \"次回の決算発表で業績見通しが下方修正されるリスク。\",\n  \"AI関連の取り組みが期待通りに収益に結びつかず、株価の押し上げ要因とならないリスク。\",\n  \"市場全体のセンチメント悪化により、KDDIも株価下落の影響を受けるリスク。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 75,
+      "summary": "中期騰落率および対TOPIX相対騰落率がともにマイナスの水準にあり、中期的な下落トレンドが継続していると判断される。前夜のADR下落や市場全体の地合いの悪化も重なり、戻りの鈍い展開が続く可能性が高い。",
+      "points": [
+        {
+          "point": "60日騰落率が-5.97%、対TOPIX相対騰落率が-1.61%と、いずれもマイナス圏で推移しており、中期的な下落トレンド内にある。",
+          "evidence": "price_technical.trend_60d"
+        },
+        {
+          "point": "市場レジームがdowntrendと判定されており、TOPIXが25日線を下回るなど市場全体の地合いが弱気である。",
+          "evidence": "macro.market_regime"
+        },
+        {
+          "point": "前夜のADR（KDDIY）が-1.66%と下落しており、当日の国内市場における寄り付きからの売り圧力が警戒される。",
+          "evidence": "us_overnight.adr"
+        },
+        {
+          "point": "SMA5とSMA25がデッドクロスしており、株価は25日線付近（2840.32円）に位置しているものの、明確な反転の証拠に欠ける。",
+          "evidence": "price_technical.sma5_vs_sma25"
+        }
+      ],
+      "cautions": [
+        "前夜ADRの下落は寄り付き価格に織り込まれる可能性が高いが、VIX指数が24.96と高水準であるため、ボラティリティの拡大には警戒が必要である。",
+        "MACDヒストグラムが4.67と改善傾向にあり、25日線上を安定的に維持した場合は、目先の底打ちを示唆する可能性がある。",
+        "直近5営業日の動きは一進一退であり、明確なトレンド形成を待つ必要がある。"
+      ],
+      "key_levels": {
+        "support": 2719.5,
+        "resistance": 3019.0
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "KDDIは、堅調な業績トレンドと通信事業の安定性を背景に、株価はレンジ内での推移が続くと予想される。AI関連のニュースや提携はポジティブだが、マクロ環境の不確実性と次期決算発表への警戒感から、現状では中立的なスタンスとする。",
+      "points": [
+        {
+          "point": "KDDIは、2024年3月期から2026年3月期にかけて、売上高、営業利益、純利益ともに着実な成長を続けており、業績トレンドは良好である。",
+          "evidence": "fundamentals.earnings_trend.annual[0].revenue_oku_jpy=60719, fundamentals.earnings_trend.annual[0].operating_income_oku_jpy=10592, fundamentals.earnings_trend.annual[0].net_income_oku_jpy=7071; fundamentals.earnings_trend.annual[1].revenue_oku_jpy=58355, fundamentals.earnings_trend.annual[1].operating_income_oku_jpy=10600, fundamentals.earnings_trend.annual[1].net_income_oku_jpy=6554; fundamentals.earnings_trend.annual[2].revenue_oku_jpy=56997, fundamentals.earnings_trend.annual[2].operating_income_oku_jpy=9021, fundamentals.earnings_trend.annual[2].net_income_oku_jpy=6003"
+        },
+        {
+          "point": "配当利回りは2.95%と、インカムゲインを期待できる水準にある。",
+          "evidence": "fundamentals.valuation.dividend_yield_percent=2.95"
+        },
+        {
+          "point": "AI関連技術への積極的な取り組みや、パートナーシップのニュースが複数報じられており、将来的な成長ドライバーとなる可能性が示唆されている。",
+          "evidence": "news.headlines[0].title=月7.3億通のメッセージ基盤で開発時間86％減 KDDIが挑んだAI駆動開発と内製化のリアル（画像）（7/7枚目） - ITmedia; news.headlines[2].title=KDDIアイレット、「Claude Partner Network」リセラープログラムにローンチパートナーとして参画 - PR TIMES; news.headlines[6].title=月7.3億通のメッセージ基盤で開発時間86％減 KDDIが挑んだAI駆動開発と内製化のリアル - ITmedia"
+        },
+        {
+          "point": "日銀は次回金融政策決定会合を12月17日〜18日に控え、金融政策の動向が不透明な状況にある。",
+          "evidence": "macro.boj.monetary_policy_meeting.next_meeting=2026-12-17〜2026-12-18"
+        },
+        {
+          "point": "米S&P500指数は下落トレンドにあり、VIX指数も上昇していることから、海外市場のリスクオフムードが日本市場にも影響を与える可能性がある。",
+          "evidence": "macro.indices[3].name=S&P500, macro.indices[3].change_1d_pct=-0.4, macro.indices[3].change_5d_pct=-4.16; macro.indices[4].name=VIX, macro.indices[4].change_1d_pct=1.42, macro.indices[4].change_5d_pct=20.41; macro.market_regime.market_regime=downtrend"
+        }
+      ],
+      "cautions": [
+        "次回の決算発表（2027年2月12日）の内容によっては、業績見通しが下方修正されるリスクがある。",
+        "日銀の金融政策決定会合の結果次第では、金利上昇による通信費負担増懸念や、市場全体のセンチメント悪化につながる可能性がある。",
+        "AI関連の取り組みが期待通りに収益に結びつかない場合、株価の押し上げ要因とならない可能性がある。",
+        "市場全体のセンチメントが悪化した場合、KDDIも他の銘柄と同様に株価下落の影響を受ける可能性がある。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "月7.3億通のメッセージ基盤で開発時間86％減 KDDIが挑んだAI駆動開発と内製化のリアル（画像）（7/7枚目） - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CWE1SQW50Wnh0OVc0LW1vT3Rka2kwUkdTbkwwa0pzOEhEclZseVRQdllnel84TXZlaHNMTmIzWl9pa1Z1LUtVTGVQcXZFXzViQ3FrQWx6T2dfcGlfQTRsQUgtQkNKRk1mNnhjMU1uQlE2Y0RqQUo3aDRwZ3hydw?oc=5",
+        "published": "Tue, 15 Dec 2026 11:33:40 GMT",
+        "publisher": "ITmedia"
+      },
+      {
+        "title": "回線トラブルかサイバー攻撃かで窓口を迷わない？KDDIの監視サービスに見る窓口一本化と通知15分以内・最短1分！ - DXマガジン",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MbDd5TDZtZjZTSGhiS2k5TGhQcllpSzdUeW5PX1laWEFWS1NYaWZtUWgxYTNmZHNwWHhFYmdyWVNoanVqMVVjblg0bnZHYzJk?oc=5",
+        "published": "Tue, 15 Dec 2026 05:32:17 GMT",
+        "publisher": "DXマガジン"
+      },
+      {
+        "title": "KDDIアイレット、「Claude Partner Network」リセラープログラムにローンチパートナーとして参画 - PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCa29TaVZuVzhnc1pUU0xmT2ttRUxsd3NjYVlFX2JteFEyWlZ3RFhTeU5EQ2RHZ3VSeEVxb0thajdlYjgtT2xib3gxVFZuQk1uLXFGUDlXcnpDRGRHSkpYMGVFcndWNThaWEE?oc=5",
+        "published": "Tue, 15 Dec 2026 02:00:02 GMT",
+        "publisher": "PR TIMES"
+      },
+      {
+        "title": "羽生結弦のスケートをVRを通して“ゼロ距離”で味わう！ 『氷奏のゼロ』先行体験会 - worldfigureskating-web.jp",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PNWhvN1UtcG5xSnNLZXZ2TXVzUnpxeEYyNkNuQlFsb2piUkpJNkxTYjJQY0ZXTUpubDhBV29lUlJEcUFreHJBVEluYjc4Y1JfOHJkbVg3dXE?oc=5",
+        "published": "Tue, 15 Dec 2026 12:31:05 GMT",
+        "publisher": "worldfigureskating-web.jp"
+      },
+      {
+        "title": "KDDI、ローソン常設のドローンで送配電設備の遠隔点検に成功 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdTlWS3Jzc24yZDJUdXRJc2RJcS0zd1pOclZBRUJydkVaRm94dUVmczJiYVJwMXYwbmJjbTByQThDT3pua1RYeE5uYlBLYUhvZkcwLVhoZTAtbzZ5SGJGbllwdXhLMlBGMG9weE5nYnYwbjNOdmZRRnE5Q2d3X3k4StIBfEFVX3lxTFBZQ1h2VmU2OTlkS2tycUFwVkdDdzRIWWtZTjU0WWlPNXlZRkUxLXk3bjVQMkZONkFULVRhQlJuTU9LSFNzVUkwT1ZZOUtHZUJJUFVJQWJkek9nM2l3VGV1ZXBnSmFQQVJPWE1jcTFuWlNSTjc0cEUweEU3U3Y?oc=5",
+        "published": "Tue, 15 Dec 2026 02:49:31 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "スーパーも薬局も行政相談も。外出が難しいときの「在宅支援」もあり。ローソン×KDDIが団地で進める「未来のインフラ」事例が熱い - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lVE1QaTFtZTgwUmxQdGNUNElTX3RIQWNnU25HSVRYNkhsaEVpazA2ZW56QnE3UjFod25pSzhYM3Roc1lNWFRMVG9KRmJ4RU1VV0thQlp30gFbQVVfeXFMT1JvYXNEaUJndkFFdkRJODdJZ0tmRjBETWtWbWUtMi1rbFlFaFhlWXdQTE5WVjFXRGhJTVI0UmFsTEJYTklZTmJTS3cwMDZGLTFyX1YtN3FfMElNdw?oc=5",
+        "published": "Tue, 15 Dec 2026 01:33:57 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "月7.3億通のメッセージ基盤で開発時間86％減 KDDIが挑んだAI駆動開発と内製化のリアル - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3M25pMFhuZ3B3VW4walhjSkVoUGpoT0g0R3djNmJJUGprcUgzQU81Rm1lN2d2ZTgtNzg3QUUxZlhjWU1ZR2tJRmRYVUF3dUdMcVJ3NFlScGRqRlBoc3FOSzZIaUVmNHBCWGc?oc=5",
+        "published": "Tue, 15 Dec 2026 00:30:00 GMT",
+        "publisher": "ITmedia"
+      },
+      {
+        "title": "アンソロピック、Claudeのリセラー制度を日韓で開始 円建て導入に対応 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WdllSZmpCNzZHdmxvRDBhUTF2SFBQS3AzLWc3UjJFZ0ZIQ2hjOWYxc25aTXFjWHFfSXg1b2xYakJ1a3V1MEljcU1qb0tBUmxfSGExaEtNRUdCd05SVjNGMElIc1htblNMREVPUVl2c0dkS3Ji?oc=5",
+        "published": "Mon, 14 Dec 2026 21:25:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "Pontaパス会員限定、「じゃらんnet」の宿泊予約・利用で全額相当が抽選で還元されるキャンペーンを開催 - ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xTEhQNFlRbVR3ODNINXhyZHdNT1JWQUVxdWxtZDdYNjRXN242b1dzbm9rNE1tTGtRWUtpaFlwUy1nTG8zUC1DeXo2bXpjNUFLNVNfdlFYdkxRQTF4bTdmNmRzLWZ0Z0V0Q2FQWjczY3dsT3BULUE?oc=5",
+        "published": "Tue, 15 Dec 2026 05:15:29 GMT",
+        "publisher": "ニコニコニュース"
+      },
+      {
+        "title": "企業の禁煙施策を考える（前編）やみくもなルール強化が逆効果になることも - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFJxYW1URzBmUkw3V2pMY2sxX3B3ay1YOElCMmtKTm5PQmZ5eTBvNW5qWDRuWWxiSmtrOW14Zl9LTGJvbDd0a1U0bS1lSDJnNmFNbldZQWVsQzBJVmJLam9rM0pURWl6d3paLV8yYkZPYkhVLS03bG01aDQ3M1loZ21jU2jSAYoBQVVfeXFMTlg4YndwNzUwN0cwUURfTURpRS1VX2lfTUNldHc3SWJkelpjeFZRbEZhS0xfdE5oWkFSanZXQWxCOXVBeTQ3WlJDT2lzNWIxTWNDMzJ4Vnc0RWpLTEZnS3NIYlBHNHZ4THNIbjhEMWFTQThNUHJlOTJBTUhWTWV4MGV1aHlLS2xwcE1R?oc=5",
+        "published": "Tue, 15 Dec 2026 00:26:00 GMT",
+        "publisher": "ｄメニューニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "東京証券取引所への「改善状況報告書」の提出に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261211595270.pdf",
+        "date": "2026-12-11 16:00:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578145.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期　第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566017.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566585.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算詳細資料（データブック）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566593.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566603.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545526.pdf",
+        "date": "2026-10-06 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533350.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "業績連動型株式報酬制度の継続に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512616.pdf",
+        "date": "2026-08-07 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512648.pdf",
+        "date": "2026-08-07 15:45:00"
+      }
+    ]
+  }
+}

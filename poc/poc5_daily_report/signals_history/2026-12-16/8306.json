@@ -1,0 +1,211 @@
+{
+  "code": "8306",
+  "name": "三菱UFJフィナンシャル・グループ",
+  "generated_at": "2026-12-16T01:19:40+09:00",
+  "price_as_of": "2026-12-14",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 14,
+    "reasons": [
+      {
+        "reason": "テクニカル面で強い下落トレンド（strength 85）が継続しており、短期・中期の移動平均線やMACDも弱気を示しているため、安易なエントリーを避けるべき局面である。",
+        "evidence": "technical_view.stance=bearish (strength=85) / price_technical.trend_60d"
+      },
+      {
+        "reason": "ファンダメンタルズは堅調だが、金利のピークアウト懸念による手仕舞い売りが出ており、buy 基準となる確信度（strength 70）に達していない。",
+        "evidence": "fundamental_view.strength=60 / fundamental_view.points[2]: 金利の先安感から銀行株に手じまい売り"
+      },
+      {
+        "reason": "数日後に日銀金融政策決定会合という極めて重要なイベントを控えており、政策変更の有無によるボラティリティリスクが非常に高い。",
+        "evidence": "reference.next_boj_meeting: 2026-12-17〜2026-12-18"
+      },
+      {
+        "reason": "市場全体がダウントレンドにあり、VIX指数の上昇など外部環境の悪化が銀行株への重石となる懸念がある。",
+        "evidence": "reference.market_regime='downtrend' / fundamental_view.cautions: VIX指数 24.96"
+      }
+    ],
+    "risks": [
+      "日銀金融政策決定会合における政策金利の据え置きや緩和的な姿勢が示された場合の下落リスク",
+      "米国ADRの大幅下落（-2.04%）に引きずられた寄り付き後の安値更新",
+      "予想PER 19.5倍という、実績PERに比べ割高な水準に対する利益確定売りの加速"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 14,\n \"reasons\": [\n  {\n   \"reason\": \"テクニカル面で強い下落トレンド（strength 85）が継続しており、短期・中期の移動平均線やMACDも弱気を示しているため、安易なエントリーを避けるべき局面である。\",\n   \"evidence\": \"technical_view.stance=bearish (strength=85) / price_technical.trend_60d\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズは堅調だが、金利のピークアウト懸念による手仕舞い売りが出ており、buy 基準となる確信度（strength 70）に達していない。\",\n   \"evidence\": \"fundamental_view.strength=60 / fundamental_view.points[2]: 金利の先安感から銀行株に手じまい売り\"\n  },\n  {\n   \"reason\": \"数日後に日銀金融政策決定会合という極めて重要なイベントを控えており、政策変更の有無によるボラティリティリスクが非常に高い。\",\n   \"evidence\": \"reference.next_boj_meeting: 2026-12-17〜2026-12-18\"\n  },\n  {\n   \"reason\": \"市場全体がダウントレンドにあり、VIX指数の上昇など外部環境の悪化が銀行株への重石となる懸念がある。\",\n   \"evidence\": \"reference.market_regime='downtrend' / fundamental_view.cautions: VIX指数 24.96\"\n  }\n ],\n \"risks\": [\n  \"日銀金融政策決定会合における政策金利の据え置きや緩和的な姿勢が示された場合の下落リスク\",\n  \"米国ADRの大幅下落（-2.04%）に引きずられた寄り付き後の安値更新\",\n  \"予想PER 19.5倍という、実績PERに比べ割高な水準に対する利益確定売りの加速\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 85,
+      "summary": "中期および短期のテクニカル指標が揃って強い下落トレンドを示しており、前夜の米国市場でのADR下落を考慮すると、安値を更新するリスクが高い局面です。",
+      "points": [
+        {
+          "point": "60日騰落率が-17.21%、対TOPIX相対騰落率が-12.85%といずれも大幅なマイナスであり、明確な中期下落トレンドが継続しています。",
+          "evidence": "price_technical.trend_60d"
+        },
+        {
+          "point": "短期でもSMA5がSMA25を下回るデッドクロス状態にあり、MACDヒストグラムもマイナス圏で拡大しているため、下落のモメンタムが強まっています。",
+          "evidence": "price_technical.sma5_vs_sma25, price_technical.macd_histogram"
+        },
+        {
+          "point": "前夜の米国市場でADRが-2.04%、金融セクターETF(XLF)が-1.3%と下落しており、国内市場の寄り付きから売り優勢となる公算が大きいです。",
+          "evidence": "us_overnight.adr, us_overnight.sector_proxy"
+        }
+      ],
+      "cautions": [
+        "RSI14が30.6と売られすぎ水準の目安である30に接近しており、目先の達成感から自律反発が起こる可能性があります。",
+        "前日の日経平均が+1.94%と反発しており、市場全体の地合い改善が波及して下げ渋るリスクがあります。",
+        "ADRの下落は寄り付き価格に織り込まれるため、寄り付き後の材料出尽くしによる買い戻しには注意が必要です。"
+      ],
+      "key_levels": {
+        "support": 3021.0,
+        "resistance": 3139.6
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 60,
+      "summary": "業績の上方修正や継続的な自己株買いなどファンダメンタルズは堅実ですが、翌日に控えた日銀金融政策決定会合を前にした不透明感と、足元の金利ピークアウト懸念による売り圧力が強く、短期的には様子見が妥当と判断します。",
+      "points": [
+        {
+          "point": "2026年3月期に向けた業績の拡大トレンドと積極的な株主還元姿勢が継続しています。11月には通期業績目標の上方修正に加え、増配および自己株式取得枠の設定を発表しており、収益基盤の強化が確認されています。",
+          "evidence": "fundamentals.earnings_trend.annual, disclosures (2026-11-13 通期業績目標の修正および期末配当予想の修正について / 自己株式取得に係る事項の決定に関するお知らせ)"
+        },
+        {
+          "point": "直近12月1日にも自己株式の取得状況を開示しており、継続的な需給の下支え要因として機能しています。また、ROEは9.6%と銀行業としては比較的高い水準を維持しています。",
+          "evidence": "disclosures (2026-12-01 自己株式の取得状況に関するお知らせ), fundamentals.valuation.return_on_equity=0.096"
+        },
+        {
+          "point": "マクロ環境では日本の10年債金利が2.59%台で推移し、日銀短観の業況判断DIも大企業全産業で+32と良好ですが、ニュースでは金利の先安感から銀行株に手じまい売りが出ていると報じられています。",
+          "evidence": "macro.rates.jgb_10y_percent=2.591, macro.boj.tankan.di.large_all_industries.current_di=32.0, news (2026-12-15 三菱UFJなど銀行株が安い､金利ピークアウト感で手じまい売り)"
+        }
+      ],
+      "cautions": [
+        "次回の日銀金融政策決定会合が1日後（12月17日〜18日）に迫っており、政策変更の有無が銀行業の収益環境に直結するため、極めて高いボラティリティとイベントリスクが存在します（macro.boj.monetary_policy_meeting.days_until_next=1）。",
+        "市場全体の地合いがダウントレンドにあり、VIX指数も24.96まで上昇しているため、リスクオフの流れが銀行株にも波及する恐れがあります（macro.market_regime.market_regime=downtrend, macro.indices[4].close=24.96）。",
+        "予想PERが19.5倍と実績PER（12.3倍）に比べて高い水準にあり、先行きの業績に対する市場の要求水準が高まっている点に注意が必要です（fundamentals.valuation.forward_pe=19.518）。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "三菱UFJなど銀行株が安い､金利ピークアウト感で手じまい売り - 四季報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QcEt6T0ZuY0pFelVYQzcxcnpKX1ZIXzltTmJGaF9DOHlrNUFvdm9lWm9kcjBEVHpjbjFlNkx5MFRURGxIN3EwZVZDSFJ5OWZkbXo3S2xyZw?oc=5",
+        "published": "Tue, 15 Dec 2026 01:07:06 GMT",
+        "publisher": "四季報オンライン"
+      },
+      {
+        "title": "三菱UFJ7カ月ぶり安値、共立メンテ反発、スマニュー初値比大幅安（15日） - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pNnk3TUdTVEVLSnFaNkt4QXI4QUlvNno3bnpkUlF0el8xcDNxS3ZEZ2RCeERZNEVCenpQMk5IM2l1SWNnQ3RMNHBpUmNvaFB6WkplME1NZHhpdC1JcHhjcTBWMVN6eEpraTdzQlgzSDNobTVBYlJmVTFEZVpzUQ?oc=5",
+        "published": "Tue, 15 Dec 2026 07:02:49 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "日経平均、一時5万8000円割れ 半導体・主力株安で小反落 商いは薄く方向感欠く - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82UWpsaWN1b1k0OVlmNjdQR0huQTlvWms5LXpiR3dSemMtMjdXa1VjaVBHcUYwZWk4VGNCVzZKMjNvWS1iSzZpX0xmV01XTUJ6Y3RxXzFGWENNdFpnRVlBUHhlUWkzUUpyRFBJLWJwOVBQd0lx?oc=5",
+        "published": "Tue, 15 Dec 2026 07:35:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "（まとめ）日経平均は485円安の58,198円で反落　米AI関連銘柄の下落が波及 - マネクリ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VY2RxNWY4X2dvbTZIejVJWVlxZ3RTMUdfc3d5RGFHc2habERwNld2LWRURE95U05mSHdBRHFfZDlQZE1pMDBaNWdIQm5KOU1reU5iQtIBV0FVX3lxTFBfb3VWX0JBd3NRQmU0ZHl4Q211d3pqa3BQRkxtV0lwTTBZMFhsU1JzU0NYTW51eXdOTEdNQlZxMFBnYzd2a251VVJuOFZuQ29tUXFycFRRYw?oc=5",
+        "published": "Tue, 15 Dec 2026 07:35:00 GMT",
+        "publisher": "マネクリ"
+      },
+      {
+        "title": "waterweed、コロナ禍中に会場費を先払いしたライブハウス支援プロジェクトの返礼となる全国ツアー開催へ - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVktKSm9IbmR6RUlwQzFGUWhiUHpEM0lSbzdxaV9scV9IRTltQ1RlN0k5YjdOcVZkV2Z4aGhKUGExOHVxWkwxejhuLWUwREdWc3VXc19OSFdUNS1uVF85UmM5QmlUdG9FVW83Ym13?oc=5",
+        "published": "Tue, 15 Dec 2026 11:07:21 GMT",
+        "publisher": "au Webポータル"
+      },
+      {
+        "title": "分散・質重視・サイバー防衛 ETFが示す次のテーマ ヴェリタスEYE（12月15日） - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjWUZGOVJyZnNaQmduNEYyclNCZ2pBOFl2aDFCcjBPMjN6MjRJeW5oa282VmtJckVqM3I0WDFickVuTWprby1ieERmREJaLXE0dEZXWllSeENPRk1Cc3BtcHgxYnctdGdhbkozclhTbzl2TlhZNy1TN3p1azRwdw?oc=5",
+        "published": "Tue, 15 Dec 2026 07:05:25 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "日経平均、320円安の5万8363円で反落発進 米株安受け売り先行も下げ渋り - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uSDVGSWd4ODhlTUdOTzVZUG5WODBJeEhLWHZFcFpzWkZfU0VsWjZLeWRXVXhLdkZoLXFLZlJxbmRoVHU4SWgta1ZiUWxVYmZrTzdMRjQwTXNobmZNdXh1N0lxeDdGbTljY1l6SC1nQldtbF9S?oc=5",
+        "published": "Tue, 15 Dec 2026 00:56:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "鮎太郎🐟ニートに不時着 (@ayu2048) on X - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoNU9ETHVsaVduaHhJd2pWYk1tZlZ0Y3hyRDc1M1ZaRFYzazh6bmVnOFI5bjBrRlRNajBZ?oc=5",
+        "published": "Tue, 15 Dec 2026 10:56:45 GMT",
+        "publisher": "Howl.Link"
+      },
+      {
+        "title": "メガネの「JINS」がタイ進出、2027年夏に1号店オープンへ - タイランドハイパーリンクス",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42T2hneVJocy1mZDVxYWFpVnlOWFc2SmMzTFZtMnBsRmdxVGJJNkFVeUstZklEVWJDcGs0WEtuV3diU0prN0lIR0RxZERFUFZ5M3Z4dQ?oc=5",
+        "published": "Mon, 14 Dec 2026 16:39:52 GMT",
+        "publisher": "タイランドハイパーリンクス"
+      },
+      {
+        "title": "NC Studio｜白龍（ハクリュ）🐉 (@chanchan464984) on X - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mcDNzZmViMEN5LTZTVUlPSk5pWTk5YlQzcjBqTWZYYzJQZUhndmFjNGx0WDdRQ2JiLVFv?oc=5",
+        "published": "Tue, 15 Dec 2026 07:23:00 GMT",
+        "publisher": "Howl.Link"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590073.pdf",
+        "date": "2026-12-01 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112577371.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "通期業績目標の修正および期末配当予想の修正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578527.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "自己株式取得に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578582.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期 自己資本比率について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260814520300.pdf",
+        "date": "2026-08-14 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕（連結）（公認会計士又は監査法人による期中レビューの完了）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510381.pdf",
+        "date": "2026-08-06 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260731505851.pdf",
+        "date": "2026-08-03 16:00:00"
+      },
+      {
+        "title": "2026年3月期 決算短信（連結）＜米国会計基準＞",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260707588680.pdf",
+        "date": "2026-07-07 10:00:00"
+      },
+      {
+        "title": "自己株式の取得状況および取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260626582131.pdf",
+        "date": "2026-06-26 16:00:00"
+      },
+      {
+        "title": "（訂正）「2026年3月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260622576205.pdf",
+        "date": "2026-06-24 16:00:00"
+      }
+    ]
+  }
+}
