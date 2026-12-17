@@ -1,0 +1,206 @@
+{
+  "code": "285A",
+  "name": "キオクシアホールディングス",
+  "generated_at": "2026-12-17T11:21:15+09:00",
+  "price_as_of": "2026-12-17",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家は強気（strength=75）で業績の改善や新製品開発を評価しているが、テクニカル専門家が弱気（stance=bearish, strength=75）であり、統合判断ルール「テクニカルが bearish の場合は hold」に従い見送りとする。",
+        "evidence": "fundamental_view.strength=75, technical_view.stance=bearish"
+      },
+      {
+        "reason": "市場レジームが downtrend であり、中期60営業日騰落率も -43.73% と明確な下落トレンドにあるため、押し目の慎重な確認が必要である。",
+        "evidence": "macro.market_regime.market_regime=downtrend, price_technical.trend_60d.change_60d_pct=-43.73"
+      }
+    ],
+    "risks": [
+      "次回決算発表日（2027年1月28日）を控えており、イベント前後のボラティリティリスクが存在する。",
+      "日銀の金融政策決定会合（2026年12月17〜18日）の結果による金利動向や市場全体への影響に留意が必要である。",
+      "MACDがシグナルを下回っており、直近の反発が一巡したあとの戻り売り圧力により下落が再開するリスクがある。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家は強気（strength=75）で業績の改善や新製品開発を評価しているが、テクニカル専門家が弱気（stance=bearish, strength=75）であり、統合判断ルール「テクニカルが bearish の場合は hold」に従い見送りとする。\",\n   \"evidence\": \"fundamental_view.strength=75, technical_view.stance=bearish\"\n  },\n  {\n   \"reason\": \"市場レジームが downtrend であり、中期60営業日騰落率も -43.73% と明確な下落トレンドにあるため、押し目の慎重な確認が必要である。\",\n   \"evidence\": \"macro.market_regime.market_regime=downtrend, price_technical.trend_60d.change_60d_pct=-43.73\"\n  }\n ],\n \"risks\": [\n  \"次回決算発表日（2027年1月28日）を控えており、イベント前後のボラティリティリスクが存在する。\",\n  \"日銀の金融政策決定会合（2026年12月17〜18日）の結果による金利動向や市場全体への影響に留意が必要である。\",\n  \"MACDがシグナルを下回っており、直近の反発が一巡したあとの戻り売り圧力により下落が再開するリスクがある。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 75,
+      "summary": "直近17日に8.83%の大幅反発を見せたものの、中期60営業日騰落率が-43.73%と依然として強い下落トレンドにあり、中立以上の評価には至らない。",
+      "points": [
+        {
+          "point": "直近60営業日の騰落率が-43.73%、対TOPIX相対騰落率が-37.95%と、ともに大幅なマイナスであり明確な中期下落トレンドにある。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-43.73, price_technical.trend_60d.relative_to_topix_60d_pct=-37.95"
+        },
+        {
+          "point": "12月17日に8.83%の大幅上昇を記録し直近価格は9525.0円とSMA5・SMA25を上回っているが、MACDは依然としてシグナルを下回っており、ヒストグラムもマイナス圏にある。",
+          "evidence": "price_technical.recent_5_days (2026-12-17 change_pct=8.83), price_technical.macd=67.74, price_technical.macd_signal=86.64, price_technical.macd_histogram=-18.9"
+        },
+        {
+          "point": "市場全体（TOPIX連動ETF）のレジームが25日線を下回りかつ5日騰落率がマイナスとなるdowntrend判定となっており、地合いが追い風となっていない。",
+          "evidence": "macro.market_regime.market_regime=downtrend"
+        }
+      ],
+      "cautions": [
+        "前夜のSOX指数が+5.99%と急上昇しており、半導体セクターの買い戻しが強まることで直近の反発がさらに継続するリスクがある。",
+        "12月17日の単日での+8.83%の大幅高と出来高の減少（7367万株）が示すように、売り方の買い戻しが一巡したあとの戻り売り圧力に注意が必要である。"
+      ],
+      "key_levels": {
+        "support": 8870.4,
+        "resistance": 11510.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "米半導体株高や新製品・契約の追い風を受け、直近の四半期業績も大幅な増益トレンドを示しており、株価は堅調な展開となっている。",
+      "points": [
+        {
+          "point": "米半導体株高やマイクロンとの契約が追い風となり、株価が上昇するなどの好意的なニュースが報じられている。",
+          "evidence": "news.headlines[0]"
+        },
+        {
+          "point": "第8世代BiCS FLASH QLCフラッシュメモリを採用した新製品「EG8」シリーズの開発など、AI向けメモリ等での製品展開が確認できる。",
+          "evidence": "news.headlines[4]"
+        },
+        {
+          "point": "直近の四半期および年次業績において、売上高・営業利益・純利益が前年同期比等から大幅に改善・拡大している。",
+          "evidence": "fundamentals.earnings_trend.quarterly[0]"
+        },
+        {
+          "point": "日本の製造業PMIが54.8と景気拡大水準にあり、半導体関連コンポーネントへの需要拡大が支援材料となっている。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value"
+        }
+      ],
+      "cautions": [
+        "次回決算発表日（2027年1月28日）を控えており、イベント前後のボラティリティに注意が必要。",
+        "日銀の金融政策決定会合が開催中であり、金利動向や金融政策の変更が市場全体およびセクターに与える影響に留意する。",
+        "米国預託株式の新規公開に向けたForm F-1登録届出書ドラフト提出など、今後の資本政策や需給動向に関する開示に注意が必要。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "キオクシアHD株が一時5.9%高 米半導体株高やマイクロン契約追い風 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54dXRiVUo3MWpaWDA1b21hUFdrVkxpTExER040SEtPN00xeUhOd0ZuTFFrcEdudE43U043bTFVZVVUb0NKWEc3OEpNXzBvSnpXV3lYUDBWTDZMcDFodmZKR3dzV3duVFJyck12bA?oc=5",
+        "published": "Thu, 17 Dec 2026 01:21:42 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "キオクシアHDなど半導体関連株が続伸､米国株高が波及 - 四季報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYaE9QWUxXZGpoRVVkT1B1Wm5GZEVpT044MVVkSUotWG45SjlyVE9HSGczS1hFTGhfaWV0b0NOMncxeHAtcDBvVGUxWS1CQ2pvLU5yUWNzRQ?oc=5",
+        "published": "Thu, 17 Dec 2026 00:50:42 GMT",
+        "publisher": "四季報オンライン"
+      },
+      {
+        "title": "＜特別気配＞ インテリＷ、キオクシア、ＳＢＧが買い気配 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xc0lLZmdVWU5wVXlqdXdaNXVwbjJuMXZ4by1zRjlPbmN1aTVpdWc5UXliLTljMVJhLTJORVBicEhsSDlvVU9BS2dlLUxYU1g0VXUwbzMtaVlFQmRUVkIyQg?oc=5",
+        "published": "Thu, 17 Dec 2026 00:03:42 GMT",
+        "publisher": "株探"
+      },
+      {
+        "title": "日経平均は492円高でスタート、キオクシアHDやニデックなどが上昇／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnFPeGFYWjVLZEVNZzRsX3FGOG85M3VjOVdFN0VZUUhHU0tscjNhNko1RTFtUmJLUllHUUZFX2ZkV3FmdlJWUGZzTzRQSi1xUDhzTXJITlNJVEZjcmdtYjdPY09fRDU5cUNieXZocFBGRk0zT0VRRDItM2VSUGxfbmRraXd5Y1k?oc=5",
+        "published": "Thu, 17 Dec 2026 00:34:26 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe - KIOXIA Corporation",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RenZuazRmd29FY3dnV0VkZDc1U19VSEZkUWROWHEwcUp0MzdpbVREeWFITkJkTUxKb255R0c2eGlWclZPUkFyZnd0QWdHU3hSRE1aR2lpZzBBSENDai1uTFVnR0Zkd0JuVjZHTHZFQV8?oc=5",
+        "published": "Wed, 16 Dec 2026 02:11:25 GMT",
+        "publisher": "KIOXIA Corporation"
+      },
+      {
+        "title": "キオクシア超え！今期営業利益が\"大膨張する\"50銘柄リスト - 四季報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UOFFldUM5eGY4WnhtSHZpWWV6Xzk1NmQ3QzNob2lUUTI2VDNXelBNeWpvNDA5ektGcFJCNXJtZkVJUDJMeGJZTHhIVXlvMmYtZ1NldEZybw?oc=5",
+        "published": "Wed, 16 Dec 2026 21:00:00 GMT",
+        "publisher": "四季報オンライン"
+      },
+      {
+        "title": "キオクシア、読込10,300MB/sのQLC採用PCIe 5.0 SSD「EG8」シリーズを開発 - エルミタージュ秋葉原",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBaW95dGsxNC02U0dxSkZiVkFBOUI5bTZ0TmlOTHdsaEtzSDFZWmxSdTB1VFkwNk54a01uV3lMSGx1ZjJFQkFTVUVKX2o5Umxod1pQa0FnMzFiTmdVZHVMLQ?oc=5",
+        "published": "Wed, 16 Dec 2026 04:40:00 GMT",
+        "publisher": "エルミタージュ秋葉原"
+      },
+      {
+        "title": "特別気配＞ インテリＷ、キオクシア、ＳＢＧが買い気配(株探ニュース) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlpyZjFONHNoaGVtVXZRTVJGQTkwU01henBma0xBVWVOSkV5T05VaFQzZzBiRWh4NFJERklPZXhsVkx0WTd6blFVamc5V0g3Z1gxbVJIYXlXXzRUVlR2d2NVOEN3VFlrWlRMc1NnNmp6d2pETnRkaFBzb3FKQWdtdm5WeWlyUk0?oc=5",
+        "published": "Thu, 17 Dec 2026 00:04:08 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "キオクシアのAI向けメモリや村田のMLCCも 2026年新製品記事トップ10：「メタボ腹の奥に届く」超音波LSIが1位（4/4 ページ） - EDN Japan",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTXpuLWF5ckZMeHZyVlpSWS16NTg0NlRSS2tGS3Uzb2RySF9yZXRhYXhaZjY2c05CTlRCc2hFRnN5LUU3N095UlJKU05KYURGVC0tRGp6bmU2anFlMWlhbHoycXpuT2ZOZzNPOXNR?oc=5",
+        "published": "Wed, 16 Dec 2026 03:30:00 GMT",
+        "publisher": "EDN Japan"
+      },
+      {
+        "title": "寄前【成行注文】買い越しランキング インテリＷ、ナレルＧ、キオクシア [08:36] - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxM2F1WHB6bFA2aF81cG5QY2xodkktd1p1cVB1cTVoZEpnQnVueUJNc3ZWc2pEWmpSb0IzMmk1MVdlb01haS0zdkthcWRnRjBvR3AxZ1N2QjBHbHR0TXA4TjNB?oc=5",
+        "published": "Wed, 16 Dec 2026 23:36:35 GMT",
+        "publisher": "株探"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "当社普通株式を裏付けとする米国預託株式の米国内での新規公開に向けたForm F-1登録届出書ドラフトのコンフィデンシャル・サブミッションに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592017.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得枠設定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592015.pdf",
+        "date": "2026-12-04 15:30:00"
+      },
+      {
+        "title": "連結子会社からの配当金受領に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261125585950.pdf",
+        "date": "2026-11-25 15:30:00"
+      },
+      {
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561535.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "株主還元方針及び剰余金の配当（中間配当・初配）に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561562.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "連結子会社間の合併に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561544.pdf",
+        "date": "2026-10-30 18:45:00"
+      },
+      {
+        "title": "サンディスクコーポレーションとの投資計画に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260827527338.pdf",
+        "date": "2026-08-27 17:50:00"
+      },
+      {
+        "title": "（訂正）「主要株主である筆頭株主の異動に関するお知らせ」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260817521854.pdf",
+        "date": "2026-08-17 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517251.pdf",
+        "date": "2026-08-10 18:15:00"
+      },
+      {
+        "title": "主要株主である筆頭株主の異動に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260810517256.pdf",
+        "date": "2026-08-10 18:15:00"
+      }
+    ]
+  }
+}

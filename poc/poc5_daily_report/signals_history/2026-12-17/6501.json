@@ -1,0 +1,150 @@
+{
+  "code": "6501",
+  "name": "日立製作所",
+  "generated_at": "2026-12-17T11:20:35+09:00",
+  "price_as_of": "2026-12-17",
+  "signal": {
+    "signal": "hold",
+    "confidence": 60,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "直近14日以内（2026-12-10）に同一銘柄への buy シグナルが存在するため、再エントリー抑制のルールに基づき hold（継続監視）とする。",
+        "evidence": "reference.recent_buy"
+      },
+      {
+        "reason": "ファンダメンタルズ専門家は bullish（strength=70）と評価しているが、テクニカル専門家が neutral（strength=50）であり、MACDのマイナス圏推移など方向感が拮抗している。",
+        "evidence": "fundamental_view.strength=70, technical_view.stance=neutral"
+      }
+    ],
+    "risks": [
+      "次回決算発表（2027年1月28日）および次回日銀会合（2026-12-17〜2026-12-18）を控えており、イベント前後のボラティリティ上昇リスクがある。",
+      "市場レジームが downtrend にあり、地合いの悪化による下押し圧力が懸念される。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 60,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 30,\n \"reasons\": [\n  {\n   \"reason\": \"直近14日以内（2026-12-10）に同一銘柄への buy シグナルが存在するため、再エントリー抑制のルールに基づき hold（継続監視）とする。\",\n   \"evidence\": \"reference.recent_buy\"\n  },\n  {\n   \"reason\": \"ファンダメンタルズ専門家は bullish（strength=70）と評価しているが、テクニカル専門家が neutral（strength=50）であり、MACDのマイナス圏推移など方向感が拮抗している。\",\n   \"evidence\": \"fundamental_view.strength=70, technical_view.stance=neutral\"\n  }\n ],\n \"risks\": [\n  \"次回決算発表（2027年1月28日）および次回日銀会合（2026-12-17〜2026-12-18）を控えており、イベント前後のボラティリティ上昇リスクがある。\",\n  \"市場レジームが downtrend にあり、地合いの悪化による下押し圧力が懸念される。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "5日線が25日線の上位に位置し直近の株価も上昇している一方で、MACDヒストグラムがマイナス圏にあり、市場レジームもdowntrendとなっているため方向感が拮抗しています。",
+      "points": [
+        {
+          "point": "短期的な移動平均線はゴールデンクロスを維持し、直近2026-12-17の終値も前日比プラスで引けています。",
+          "evidence": "price_technical.sma5_vs_sma25='golden(5日線が25日線の上)', price_technical.recent_5_days"
+        },
+        {
+          "point": "MACDがシグナルを下回っており、ヒストグラムもマイナス圏にあるため上昇の勢いは限定的です。",
+          "evidence": "price_technical.macd=145.46, price_technical.macd_signal=165.31, price_technical.macd_histogram=-19.85"
+        },
+        {
+          "point": "TOPIX連動ETFの動向から判定される市場レジームはdowntrendとなっており、地合いの重さが意識されます。",
+          "evidence": "macro.market_regime.market_regime='downtrend'"
+        }
+      ],
+      "cautions": [
+        "市場全体がdowntrendにあるため、地合いの悪化に連れて下値模索の動きが強まるリスクがあります。",
+        "MACDのゴールデンクロスへの転換を確認するまでは、上値が重くなる可能性があります。"
+      ],
+      "key_levels": {
+        "support": 5269.28,
+        "resistance": 5813.0
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 70,
+      "summary": "日立製作所は直近の四半期および年間ベースで堅調な増収増益トレンドを維持しており、11月2日開催のHitachi Energy Investor Dayなどの積極的な情報発信や、継続的な自己株式取得の実施が好材料となっている。",
+      "points": [
+        {
+          "point": "2026年3月期の通期業績（売上高105,868億円、営業利益11,993億円）が前期から順調に拡大しており、四半期ベースでも堅調な利益成長を続けている。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "2026年11月2日にHitachi Energy Investor Dayの資料が公開されており、成長分野への戦略的アピールがなされている。",
+          "evidence": "disclosures.items"
+        },
+        {
+          "point": "2026年10月および12月に自己株式の取得状況に関する開示を行っており、株主還元への取り組みが継続している。",
+          "evidence": "disclosures.items"
+        },
+        {
+          "point": "日本の製造業PMIが54.8と拡大局面を維持しており、同社の事業環境にとって追い風となっている。",
+          "evidence": "macro.japan_pmi.manufacturing.latest_value"
+        }
+      ],
+      "cautions": [
+        "次回決算発表（2027年1月28日）に向けた業績動向への警戒感",
+        "日銀の金融政策決定会合における金利動向や市場全体のトレンド（downtrend判定）による影響",
+        "為替変動（ドル円等）がグローバル展開する業績に与えるリスク"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "recent_buy": {
+    "date": "2026-12-10",
+    "days_ago": 7,
+    "confidence": 70,
+    "note": "直近14日以内に buy シグナル済み。新規 buy は出さず hold（継続監視）とすること"
+  },
+  "context_refs": {
+    "news": [],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590676.pdf",
+        "date": "2026-12-02 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104564131.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CEO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562975.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "Hitachi Energy Investor Day 資料公開に関するお知らせ(CFO プレゼン)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261102562979.pdf",
+        "date": "2026-11-02 17:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期 (中間期) 決算短信〔IFRS〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557937.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期連結決算の概要",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557945.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "剰余金の配当(中間配当)に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557955.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "役員向け株式報酬制度に係る「役員報酬BIP信託」の導入に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261028557959.pdf",
+        "date": "2026-10-28 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545344.pdf",
+        "date": "2026-10-02 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260902530692.pdf",
+        "date": "2026-09-02 15:30:00"
+      }
+    ]
+  }
+}

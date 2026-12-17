@@ -1,0 +1,208 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-17T11:14:27+09:00",
+  "price_as_of": "2026-12-17",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 20,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家は中立姿勢（strength=50）としており、PER約9.9倍の割安感や自社株買いがあるものの、2期連続の減益傾向が続いており買い上がるための明確なカタリストが不足しています。",
+        "evidence": "fundamental_view.stance=neutral (strength=50), fundamental_view.points[0], fundamental_view.points[1]"
+      },
+      {
+        "reason": "テクニカル専門家も中立判断（strength=55）であり、RSI14が23.3と売られすぎ水準で自律反発の余地がある一方、移動平均線のデッドクロスやMACD悪化など短期的な下落圧力が強く方向感が定まっていません。",
+        "evidence": "technical_view.stance=neutral (strength=55), technical_view.points[0], technical_view.points[1]"
+      },
+      {
+        "reason": "市場レジームがdowntrendと判定されており、地合いの悪化が個別銘柄の上値を抑える要因となっています。",
+        "evidence": "macro.market_regime.market_regime='downtrend'"
+      }
+    ],
+    "risks": [
+      "2026年12月17日〜18日に開催中の日銀金融政策決定会合において、政策修正や利上げが示唆された場合の急激な円高進行および自動車セクター全般の採算悪化リスク。",
+      "地合いの悪化と短期的な下落モメンタムが継続し、直近サポート水準である期間安値（3164.0円）を割り込んで一段安となるリスク。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 20,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家は中立姿勢（strength=50）としており、PER約9.9倍の割安感や自社株買いがあるものの、2期連続の減益傾向が続いており買い上がるための明確なカタリストが不足しています。\",\n   \"evidence\": \"fundamental_view.stance=neutral (strength=50), fundamental_view.points[0], fundamental_view.points[1]\"\n  },\n  {\n   \"reason\": \"テクニカル専門家も中立判断（strength=55）であり、RSI14が23.3と売られすぎ水準で自律反発の余地がある一方、移動平均線のデッドクロスやMACD悪化など短期的な下落圧力が強く方向感が定まっていません。\",\n   \"evidence\": \"technical_view.stance=neutral (strength=55), technical_view.points[0], technical_view.points[1]\"\n  },\n  {\n   \"reason\": \"市場レジームがdowntrendと判定されており、地合いの悪化が個別銘柄の上値を抑える要因となっています。\",\n   \"evidence\": \"macro.market_regime.market_regime='downtrend'\"\n  }\n ],\n \"risks\": [\n  \"2026年12月17日〜18日に開催中の日銀金融政策決定会合において、政策修正や利上げが示唆された場合の急激な円高進行および自動車セクター全般の採算悪化リスク。\",\n  \"地合いの悪化と短期的な下落モメンタムが継続し、直近サポート水準である期間安値（3164.0円）を割り込んで一段安となるリスク。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "短期テクニカルは移動平均線のデッドクロスやMACDの悪化により下落圧力が強い一方、60日騰落率はプラスを維持しており、RSI14が23.3と売られすぎ水準にあるため方向感の定まりにくい局面です。",
+      "points": [
+        {
+          "point": "短期トレンドは悪化しており、5日移動平均線が25日移動平均線を下回り、MACDおよびシグナルともにマイナス圏で乖離が拡大しています。",
+          "evidence": "price_technical.sma5_vs_sma25='dead(5日線が25日線の下)', price_technical.macd=-24.36, price_technical.macd_histogram=-6.38"
+        },
+        {
+          "point": "RSI14が23.3と30を大きく下回る売られすぎ水準に達しており、短期的には突っ込み警戒感から自律反発が入りやすい領域にあります。",
+          "evidence": "price_technical.rsi14=23.3"
+        },
+        {
+          "point": "直近60営業日の騰落率は+9.38%（対TOPIX比+15.16%）と中期的な底堅さは保たれているものの、直近数営業日の出来高を伴う下落で調整局面に入っています。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=9.38, price_technical.trend_60d.relative_to_topix_60d_pct=15.16, price_technical.recent_5_days[3].change_pct=-3.21"
+        },
+        {
+          "point": "市場全体の地合いはTOPIXが25日線を割り込みdowntrendと判定されており、相場全体の逆風が上値を重くしています。",
+          "evidence": "macro.market_regime.market_regime='downtrend', macro.market_regime.topix_close_vs_sma25='below'"
+        }
+      ],
+      "cautions": [
+        "RSIが売られすぎ水準にあるものの、MACDの好転や明確な反発シグナルが確認できない状態での安易な逆張り買いは一段の下落を招くリスクがあります。",
+        "TOPIX市場レジームがdowntrendにあるため、地合いの悪化が継続した場合は期間安値（3164.0円）方向への下押しに注意が必要です。"
+      ],
+      "key_levels": {
+        "support": 3164.0,
+        "resistance": 3396.6
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "通期営業利益の減益傾向が続くなか、PER約10倍と割安感や自社株買いによる下支えはあるものの、本日開催中の日銀会合に伴う為替・金利リスクもあり中立姿勢とします。",
+      "points": [
+        {
+          "point": "通期の営業利益は2024年3月期をピークに2期連続で減益傾向となっており、直近四半期業績も利益の力強い回復には至っていません。",
+          "evidence": "fundamentals.earnings_trend.annual[0].operating_income_oku_jpy=37662, fundamentals.earnings_trend.annual[2].operating_income_oku_jpy=53529"
+        },
+        {
+          "point": "PER約9.9倍、PBR約1.04倍と評価面での過熱感はなく自己株TOB完了など資本政策の進展は見られるものの、買い上がるための明確な新規材料に欠けます。",
+          "evidence": "fundamentals.valuation.trailing_pe=9.875, fundamentals.valuation.price_to_book=1.038, disclosures.items[0].title='自己株式の公開買付けの結果に関するお知らせ'"
+        },
+        {
+          "point": "ドル円162円台や製造業PMI拡大など輸出・製造業の事業環境は良好な一方、市場全体の地合いは下降トレンドにあります。",
+          "evidence": "macro.indices[2].close=162.05, macro.japan_pmi.manufacturing.latest_value=54.8, macro.market_regime.market_regime='downtrend'"
+        }
+      ],
+      "cautions": [
+        "2026年12月17日〜18日に日銀金融政策決定会合が開催中であり、政策変更による為替の急激な円高反転や金利上昇リスクがあります。",
+        "海外メーカーとの競争激化が指摘される中、通期の収益性低下が長期化する懸念があります。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "最近のSEC提出書類によると、トヨタ自動車の社内関係者が価値212万米ドル相当の株式を売却しました。 - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkhMTlVsUHhrZGltanpZeGpWVXJHaW5QTzNWeXo5ajZTODFBemRBa2RfMFhXcjdIOXpYZzVuWXhqaHBvS2hrZ1JGUERYT1RRVV9kV2RoX0dLdmlqcjM0MUs2VmNxSTFhWjdrWE12SDYtRV9wV0lsVWNpTDlUeHIyVlJIb1lzamxHU0FWNGJ3QmtqSzZJWjYwODM5amxTX1pqc3hPUkdCT3VtenR3?oc=5",
+        "published": "Wed, 16 Dec 2026 20:15:59 GMT",
+        "publisher": "Moomoo"
+      },
+      {
+        "title": "日経平均、前場に一時1100円高 AI・半導体株に海外マネー殺到 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQndCekI1ZkVBMHBXemtqdmxFNk5WcXhNTl8wZ0t0NV9OZXd2c1hWd2RXQVRhYVJYQzh6NmFRaTFsVXUzbDhOTTltSnlKc3I5eGxqeVpUZENob3VJM191U2tia3hfWFNKb2x6OThhMFNsajRX?oc=5",
+        "published": "Thu, 17 Dec 2026 01:45:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "桜花学園の竹内みやが富士通、勝部璃子はトヨタ自動車へ、Wリーグがアーリーエントリーの34名を発表 (BASKET COUNT) - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnk1ZTFiUGYwVllHTXNoZFJKT1liVUc2ci1LMEZGeW41T3d0TzBwelZkeWVzY0tiRjBCUVo1RElqRjNZUTJ6OWZuNmhpRXNqV1Fvbjhtb2sxUmJDWGluUXhpUmotYzJFSFFySmZyNzItWlFDN3hqVUJxWkJSZGQxQjA5ajlFODFVSHBocVJR?oc=5",
+        "published": "Wed, 16 Dec 2026 06:33:24 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "「人材育成が企業成長の鍵」 トヨタ元副社長・河合氏が講演 - 山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01ekk0bEJQQnJCUDkwSUVUS1FkUmw1cjlQVEpkemVMRk5UMWd6QTRXTEZNVmJjQVRjZkhEeGkxcGhmblNQWS1nR0lKeHdfMXRYWFozX0NRM2tNN3lHY1U4NHQ2YkJyR0k?oc=5",
+        "published": "Wed, 16 Dec 2026 08:14:05 GMT",
+        "publisher": "山陽新聞"
+      },
+      {
+        "title": "トヨタ自動車 2027年春闘を約2か月前倒し 12月上旬開始へ 海外メーカーとの競争激化など受け全従業員が経営状況の理解深める狙い - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SlJvNGp4S1Q2TWVSNFFyVllOcnExRnpmTGx2MGhKU2VwVVUtWml0T0VwUGhZckpVZmxBRWc3ZGxaYVlCaTBONjAxcktaa0R2bHI3NlhVTGhtM0Zn?oc=5",
+        "published": "Wed, 16 Dec 2026 06:14:19 GMT",
+        "publisher": "TBS NEWS DIG"
+      },
+      {
+        "title": "Wリーグアーリーエントリー34名発表…桜花学園から竹内みやが富士通、勝部璃子がトヨタ自動車へ - バスケットボールキング",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXOEZtYVdNVDVjU1ZaSm9UMDd2NUlLRG16UDRFYWcxSFVqQ0Z0NjAxZXAwV1N1Q0hTbmFFNWxCYXNPeFlOdnRaMHg0anl6enBHbVdIdUdad2U3OHRuUkRjS19EOVVfMG05?oc=5",
+        "published": "Wed, 16 Dec 2026 03:56:46 GMT",
+        "publisher": "バスケットボールキング"
+      },
+      {
+        "title": "トヨタ『ハイエース』、23年ぶりの全面改良？ 4ナンバーと荷室長3mの維持なるか 8枚目の写真・画像 - レスポンス（Response.jp）",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85bE8tbTlMYURoTVQwLXRMQ2NSSTd3SDdLRWtLOVRrMjJtaGpISzNRdGZPT29BX0JkMjRseUs3QjRBTnR0NV9QVGpfN3JITFBjUW11Mms2WHlFRzZYeFZCY01xR0gwemtxNlFwZHltd1NxQQ?oc=5",
+        "published": "Wed, 16 Dec 2026 03:00:03 GMT",
+        "publisher": "レスポンス（Response.jp）"
+      },
+      {
+        "title": "Wリーグアーリーエントリー34名発表…桜花学園から竹内みやが富士通、勝部璃子がトヨタ自動車へ - スポーツブル",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Kck5VdTVjRl9SOGxkVmo2ODl1bnhuWEdXeGUtNkVQMjFwUEpWVzh4WV9WcC1ZeHpXd2hYZXNkMmRxV2JHek4w?oc=5",
+        "published": "Wed, 16 Dec 2026 03:56:46 GMT",
+        "publisher": "スポーツブル"
+      },
+      {
+        "title": "画像 | 海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdTZPTXExRTZXaE5TblBOQ2VFVmF2aE1RYjhYQl9ZTXllSUlPOFRfUEhUYVV5T0tYT1h6ZjRIck9Jck9lVy1BWVRQWkpSbzRoLTlDMW9WcldNR3RHOVE?oc=5",
+        "published": "Wed, 16 Dec 2026 06:40:00 GMT",
+        "publisher": "東洋経済オンライン"
+      },
+      {
+        "title": "桜花学園の竹内みやが富士通、勝部璃子はトヨタ自動車へ、Wリーグがアーリーエントリーの34名を発表（BASKET COUNT） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10SENJYUlwVzJVSThvcUR1SmQ2Y3h1NjJwQnZ3QjQ0ZDhXU3lwZkc0OF94cTF1Vm5KWHpQZ3BmSE9hREhVeldVNkx2dTJZb3hwMm5uRFFLaU45Vmt2MDVocVVKbDhvSlRNZWJVVVRybEJ2aXViSk5FTnRKaGlsNDg?oc=5",
+        "published": "Wed, 16 Dec 2026 06:33:24 GMT",
+        "publisher": "Yahoo!ニュース"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の公開買付けの結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593182.pdf",
+        "date": "2026-12-08 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
+        "date": "2026-12-03 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      }
+    ]
+  }
+}

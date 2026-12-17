@@ -1,0 +1,207 @@
+{
+  "code": "9433",
+  "name": "KDDI",
+  "generated_at": "2026-12-17T11:19:40+09:00",
+  "price_as_of": "2026-12-17",
+  "signal": {
+    "signal": "hold",
+    "confidence": 65,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 30,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズはAI基地局導入による効率化や増益基調で非常に強力（Strength 75）だが、テクニカルが明確な下落トレンド（bearish）であり、ルールに基づき押し目確認を優先する。",
+        "evidence": "fundamental_view.strength=75, technical_view.stance=\"bearish\" (strength 75)"
+      },
+      {
+        "reason": "5日線が25日線を下回るデッドクロス状態にあり、株価も移動平均線の下位で推移しているため、戻り売り圧力が強い局面にある。",
+        "evidence": "technical_view.points[1]: price_technical.sma5_vs_sma25=\"dead\""
+      },
+      {
+        "reason": "市場全体が下落レジームにあり、かつ本日が日銀金融政策決定会合の当日であるため、マクロ的な不確実性が極めて高い。",
+        "evidence": "reference.market_regime=\"downtrend\", reference.next_boj_meeting=\"2026-12-17〜2026-12-18\""
+      }
+    ],
+    "risks": [
+      "日銀の金融政策変更に伴う、高配当・資本集約型セクター（通信）のバリュエーション調整",
+      "中期下落トレンドの継続による直近安値（2719.5円）の割り込み",
+      "過去の不適切事案に関連した当局による規制リスクや監視の継続"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 65,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 30,\n  \"reasons\": [\n    {\n      \"reason\": \"ファンダメンタルズはAI基地局導入による効率化や増益基調で非常に強力（Strength 75）だが、テクニカルが明確な下落トレンド（bearish）であり、ルールに基づき押し目確認を優先する。\",\n      \"evidence\": \"fundamental_view.strength=75, technical_view.stance=\\\"bearish\\\" (strength 75)\"\n    },\n    {\n      \"reason\": \"5日線が25日線を下回るデッドクロス状態にあり、株価も移動平均線の下位で推移しているため、戻り売り圧力が強い局面にある。\",\n      \"evidence\": \"technical_view.points[1]: price_technical.sma5_vs_sma25=\\\"dead\\\"\"\n    },\n    {\n      \"reason\": \"市場全体が下落レジームにあり、かつ本日が日銀金融政策決定会合の当日であるため、マクロ的な不確実性が極めて高い。\",\n      \"evidence\": \"reference.market_regime=\\\"downtrend\\\", reference.next_boj_meeting=\\\"2026-12-17〜2026-12-18\\\"\"\n    }\n  ],\n  \"risks\": [\n    \"日銀の金融政策変更に伴う、高配当・資本集約型セクター（通信）のバリュエーション調整\",\n    \"中期下落トレンドの継続による直近安値（2719.5円）の割り込み\",\n    \"過去の不適切事案に関連した当局による規制リスクや監視の継続\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 75,
+      "summary": "中期騰落率および対TOPIX相対騰落がともにマイナスであり、明確な中期下落トレンドの中にあります。主要移動平均線の下位で推移しており、地合いの悪さも相まって軟調な展開が続く見通しです。",
+      "points": [
+        {
+          "point": "60日騰落率と対TOPIX相対騰落率がともにマイナスであり、中期的な下落トレンドが継続していると判断されます。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-8.79, price_technical.trend_60d.relative_to_topix_60d_pct=-3.01"
+        },
+        {
+          "point": "5日線が25日線を下回るデッドクロス状態にあり、株価も両移動平均線の下方で推移しているため、戻り売り圧力が強い状態です。",
+          "evidence": "price_technical.sma5_vs_sma25=\"dead\", price_technical.last_close=2808.5 < price_technical.sma5=2837.8"
+        },
+        {
+          "point": "市場全体（TOPIX）が25日線を下回る下落レジームにあり、個別銘柄への資金流入が期待しにくい地合いとなっています。",
+          "evidence": "macro.market_regime.market_regime=\"downtrend\", macro.market_regime.topix_close_vs_sma25=\"below\""
+        }
+      ],
+      "cautions": [
+        "RSI14が29.4と30を下回っており、短期的には売られすぎによる自律反発が発生しやすい水準です。",
+        "MACDヒストグラムが4.14と改善傾向にあり、下落の勢いがわずかに鈍化している兆候があります。",
+        "前夜のADR（KDDIY）が+0.46%とわずかに上昇しており、寄り付き直後は買い先行となる可能性があります。"
+      ],
+      "key_levels": {
+        "support": 2719.5,
+        "resistance": 2841.1
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "純利益の拡大基調と14.5%という高いROEを維持しており、直近ではAIを活用した5G通信網の高度化や基地局設計の自動化など、収益性向上に直結する具体的カタリストが豊富である。",
+      "points": [
+        {
+          "point": "年次ベースでの純利益が2024年3月期の6003億円から2026年3月期の7071億円へと右肩上がりで推移しており、資本効率（ROE 14.5%）も通信セクター内で高水準を維持している。",
+          "evidence": "fundamentals.earnings_trend.annual, fundamentals.valuation.return_on_equity=0.145"
+        },
+        {
+          "point": "2026年12月16日に発表された「AI搭載基地局の2027年商用導入」や「通信エリア最適化AIによる設計期間80%短縮」といったニュースは、将来的な設備投資効率の劇的な改善を示唆する強力なポジティブ材料である。",
+          "evidence": "news.headlines (published: 2026-12-16)"
+        },
+        {
+          "point": "5G SAの人口カバー率9割到達やミリ波中継器の量産化など、ネットワーク品質の差別化要因が具体化しており、非製造業PMIの拡大（52.7）を背景としたサービス需要の恩恵を享受しやすい環境にある。",
+          "evidence": "news.headlines, macro.japan_pmi.services.latest_value=52.7"
+        }
+      ],
+      "cautions": [
+        "本日（12月17日〜18日）が日銀金融政策決定会合の当日であり、金融政策の変更があった場合、高配当株や資本集約型産業である通信セクターにはバリュエーション調整の大きな不確実性が伴う。",
+        "2026年12月11日に東京証券取引所へ「改善状況報告書」を提出しており、過去の不適切事案に対する当局の監視や規制リスクが潜在している。",
+        "市場全体が25日移動平均線を下回るダウントレンド（downtrend）にあり、個別銘柄の好材料が相場全体の地合いに打ち消される可能性がある。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "AIの安全性を評価・制御し、企業の生成AI活用を支える ― Elith - MUGENLABO Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FSlZiT0V1VFZNa0VmVHh6WGt0TExtb082QUlLdVhIUHRXVUFncWd1Q2pxV1h0WFkzV05TYVdiT2RvOEhoUjRZZkExd0xFSjA4U2J6NUFpRnJCNWVqdkZPTtIBYEFVX3lxTE1FSlZiT0V1VFZNa0VmVHh6WGt0TExtb082QUlLdVhIUHRXVUFncWd1Q2pxV1h0WFkzV05TYVdiT2RvOEhoUjRZZkExd0xFSjA4U2J6NUFpRnJCNWVqdkZPTg?oc=5",
+        "published": "Wed, 16 Dec 2026 23:00:52 GMT",
+        "publisher": "MUGENLABO Magazine"
+      },
+      {
+        "title": "KDDI主催のSmartDBユーザー向け合宿型勉強会 「SmartDB Advanced CAMP 2026 Autumn」開催レポートを公開 ヤマハ発動機、朝日新聞社など16社・総勢77人が参加 - 北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbVRLeFY2TExqek9IYUh2ck93dlVQRlV1NXc1WUstMGE4THhrV3VaaFVLR3NVT0ZaX09xOHFXQzhPV3g1YUpEQ1FZQjNxaTV2c0pDa3ppYzdDUQ?oc=5",
+        "published": "Thu, 17 Dec 2026 01:47:28 GMT",
+        "publisher": "北海道新聞デジタル"
+      },
+      {
+        "title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI - Impress Watch",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVFdTN3Y4ZExUMWlOTkttdDJNb2xsY1lHQzRXYVJ4Z3RZR0NPcDJIMTd1SjVGTzBDTWxrbF9KeWFZSHhhQmVKc2ZsSnp4UkktU0JQeTkwQnBzbmpFRWZteXZSTHU?oc=5",
+        "published": "Wed, 16 Dec 2026 09:36:08 GMT",
+        "publisher": "Impress Watch"
+      },
+      {
+        "title": "KDDIが「ミリ波中継器」を量産化 サムスン製のAI搭載基地局を2027年に商用導入へ - ビジネスネットワーク",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lTFAta0ZITzRDbWNsbm9UN0ZiUmJnNGhoU21MSmZWUC1jbkMwYWlsV3BfU2VFNV9KSldXNXpKTlRDZGxfR21pVHM2OURiRFVsRVgw?oc=5",
+        "published": "Wed, 16 Dec 2026 11:11:55 GMT",
+        "publisher": "ビジネスネットワーク"
+      },
+      {
+        "title": "KDDI、通信エリア最適化AIの設計を自動化 設計期間を80％短縮（ケータイ Watch） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVXU0VDFSRDRfVEhnWjRzVzRwREdrd05tWmdfQXBrV3ZETG1ZRkNUWmpVSHZCbXQxMUxPYXhpQmNZRHBmb3ZoX09ERFp2dDZDZWttREV3dXV2eVZBMS1aZDl5TGRIV0diYUhsdmIzS0NrbEY5al9ZZ3BKLWhnMDg?oc=5",
+        "published": "Wed, 16 Dec 2026 07:48:00 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "KDDI、高速大容量「5G SA」の人口カバー率9割 品質向上へ新機器 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RR0hMWDhnU21QVXRDZHVvS1NUV0N1Ml9xZkhVdGoxVFJuWm5GTFFZa1RMWHBMQ1R0OW91VktkQ0hRTm44aE1zbnN2T211WTJqLXhKekNMN0tUZlpocy1Ta3lhQ0Jpa3hFanNTTg?oc=5",
+        "published": "Wed, 16 Dec 2026 09:16:02 GMT",
+        "publisher": "日本経済新聞"
+      },
+      {
+        "title": "KDDI、5G普及期の次なる一手 屋内補完と低遅延、AI基地局で品質競争を加速 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NbkZISWlWazYyWW1kU2hpREtNbEppRVlXckxqSEZvWms2Q3RaNm9UemJ6QmZKM3pKSnE1QThkTC0yMExTVWJqWTEtRExPMVQ0YTJxc1kxUnBSc3hpOGRpc3hDbWlxMVEtNE9FZHJiWU1vby1T?oc=5",
+        "published": "Wed, 16 Dec 2026 10:05:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "5Gミリ波を活用した通信品質向上に向け、量産型中継器を27年から全国展開へ - KDDI ニュースルーム",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZG9BVUstSzNKQnYwOG9UYklwLWl0aDI0d1ZlRm11NnZFMkdOWVdfSUxtcHl1N2Q4NW1pcHdpVzM3RUJja2RVQXVVWlVKVGh5V0xoNmFRMUF6ck1vVU9TZkFlSjM2cmRfZmg5cA?oc=5",
+        "published": "Wed, 16 Dec 2026 05:00:02 GMT",
+        "publisher": "KDDI ニュースルーム"
+      },
+      {
+        "title": "人混みや屋内でもつながる5Gへ――KDDIが通信品質への取り組みを説明、AI搭載基地局を2027年導入 (ケータイ Watch) - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWZWazM0QWRVcUN1eXp0a0M2cW9RNDcwV2ZxY1JNRmo0QTRRYldjek12MUVDSWFTNm5md2RrNGNpSVBqRzFNdmx6T3NSdWlMaUNTdEhoUFd0THdXbzFuaEctQzBBREZ6UkVyZzhKN0ZkWXp1Z01sanNZT1l1SFpCZmp2NlpyYzNocWJVR2Jn?oc=5",
+        "published": "Wed, 16 Dec 2026 11:08:00 GMT",
+        "publisher": "Yahoo!ニュース"
+      },
+      {
+        "title": "KDDI、「Xeon 6 SoC」搭載の仮想化基地局を全国展開へ - ケータイ Watch",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6Ukt6SUdGLWFjT3RCMmFHbWcyUVdJMXkwZmJRalR2ajMzQkxuUUtXcWhTTE9DUjVJeWVYY1JnTkQzZVczaVNtZ3VvVGFHc3hUV0MwMmdIYUJzcHdIVGJ2YW9SYndMMUU?oc=5",
+        "published": "Wed, 16 Dec 2026 09:15:02 GMT",
+        "publisher": "ケータイ Watch"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "東京証券取引所への「改善状況報告書」の提出に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261211595270.pdf",
+        "date": "2026-12-11 16:00:00"
+      },
+      {
+        "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578145.pdf",
+        "date": "2026-11-13 15:30:00"
+      },
+      {
+        "title": "2027年３月期　第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566017.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566585.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "2027年3月期　第2四半期決算詳細資料（データブック）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566593.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105566603.pdf",
+        "date": "2026-11-06 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545526.pdf",
+        "date": "2026-10-06 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260909533350.pdf",
+        "date": "2026-09-09 15:30:00"
+      },
+      {
+        "title": "業績連動型株式報酬制度の継続に伴う自己株式処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512616.pdf",
+        "date": "2026-08-07 15:45:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260806512648.pdf",
+        "date": "2026-08-07 15:45:00"
+      }
+    ]
+  }
+}

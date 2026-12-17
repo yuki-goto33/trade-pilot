@@ -1,0 +1,214 @@
+{
+  "code": "8306",
+  "name": "三菱UFJフィナンシャル・グループ",
+  "generated_at": "2026-12-17T11:16:04+09:00",
+  "price_as_of": "2026-12-17",
+  "signal": {
+    "signal": "hold",
+    "confidence": 65,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 60,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズは業績上方修正や自社株買い発表など非常に強力（strength: 75）であるが、テクニカル面で明確な下落トレンドが継続しているため、統合判断ルールに基づき押し目待ちのホールドとする。",
+        "evidence": "fundamental_view.points[0]: 2026-11-13 業績目標修正および自己株式取得 / technical_view.stance=bearish (strength=80)"
+      },
+      {
+        "reason": "テクニカル指標において中期騰落率が大幅なマイナスかつMACDも下落の勢いを示しており、落ちるナイフを掴むリスクを避けるべき局面である。",
+        "evidence": "technical_view.points[0]: change_60d_pct=-18.47 / technical_view.points[2]: macd=-93.4, macd_signal=-68.89"
+      },
+      {
+        "reason": "市場全体がdowntrendレジームにあり、個別株の好材料が相場の地合いに打ち消されやすい環境にある。",
+        "evidence": "reference.market_regime=downtrend / technical_view.points[3]: topix_close_vs_sma25=below"
+      }
+    ],
+    "risks": [
+      "本日（12/17〜18）開催中の日銀金融政策決定会合の結果による金利・為替の急変動リスク（reference.next_boj_meeting）",
+      "RSIが売られすぎ水準（23.4）にあることによる一時的な反発と、その後の下落トレンド継続の混迷",
+      "ADRのマイナス乖離（-2.8%）に伴う寄り付きでの売り圧力"
+    ]
+  },
+  "raw_response": "{\n  \"signal\": \"hold\",\n  \"confidence\": 65,\n  \"target_price\": null,\n  \"stop_loss\": null,\n  \"holding_period_days\": 60,\n  \"reasons\": [\n    {\n      \"reason\": \"ファンダメンタルズは業績上方修正や自社株買い発表など非常に強力（strength: 75）であるが、テクニカル面で明確な下落トレンドが継続しているため、統合判断ルールに基づき押し目待ちのホールドとする。\",\n      \"evidence\": \"fundamental_view.points[0]: 2026-11-13 業績目標修正および自己株式取得 / technical_view.stance=bearish (strength=80)\"\n    },\n    {\n      \"reason\": \"テクニカル指標において中期騰落率が大幅なマイナスかつMACDも下落の勢いを示しており、落ちるナイフを掴むリスクを避けるべき局面である。\",\n      \"evidence\": \"technical_view.points[0]: change_60d_pct=-18.47 / technical_view.points[2]: macd=-93.4, macd_signal=-68.89\"\n    },\n    {\n      \"reason\": \"市場全体がdowntrendレジームにあり、個別株の好材料が相場の地合いに打ち消されやすい環境にある。\",\n      \"evidence\": \"reference.market_regime=downtrend / technical_view.points[3]: topix_close_vs_sma25=below\"\n    }\n  ],\n  \"risks\": [\n    \"本日（12/17〜18）開催中の日銀金融政策決定会合の結果による金利・為替の急変動リスク（reference.next_boj_meeting）\",\n    \"RSIが売られすぎ水準（23.4）にあることによる一時的な反発と、その後の下落トレンド継続の混迷\",\n    \"ADRのマイナス乖離（-2.8%）に伴う寄り付きでの売り圧力\"\n  ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "bearish",
+      "strength": 80,
+      "summary": "中期・短期ともに明確な下落トレンドが継続しており、直近の反発も限定的。複数のテクニカル指標と市場地合いが一致して弱気を示唆しています。",
+      "points": [
+        {
+          "point": "60日騰落率および対TOPIX相対騰落率がともに大幅なマイナスであり、中期的な下落トレンドが非常に強い状態にあります。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=-18.47, relative_to_topix_60d_pct=-12.69"
+        },
+        {
+          "point": "短期トレンドにおいても5日線が25日線を下回るデッドクロス状態が続いており、25日線との乖離も拡大しています。",
+          "evidence": "price_technical.sma5_vs_sma25=dead, sma25=3198.52, last_close=2980.0"
+        },
+        {
+          "point": "MACDがシグナルを大きく下回って推移しており、ヒストグラムのマイナス圏も拡大しているため、下落の勢いが弱まっていないことが示されています。",
+          "evidence": "price_technical.macd=-93.4, macd_signal=-68.89, macd_histogram=-24.52"
+        },
+        {
+          "point": "市場全体もdowntrendレジームにあり、TOPIXが25日線を下回るなど、個別銘柄にとって逆風の地合いとなっています。",
+          "evidence": "macro.market_regime.market_regime=downtrend, topix_close_vs_sma25=below"
+        }
+      ],
+      "cautions": [
+        "RSI14が23.4と売られすぎの水準にあるため、自律反発による一時的な株価の押し上げには警戒が必要です。",
+        "前夜のADRが下落しているため（-2.8%）、寄り付きでの窓開けによる価格の織り込みが発生する可能性があります。"
+      ],
+      "key_levels": {
+        "support": 2807.5,
+        "resistance": 3198.52
+      }
+    },
+    "fundamental": {
+      "stance": "bullish",
+      "strength": 75,
+      "summary": "中間決算での業績上方修正・増配・自社株買いに加え、中小企業向けデジタルサービス開始やAI活用加速といった新規成長戦略が好材料。国内景況感の改善と高金利環境が追い風だが、日銀会合当日のためボラティリティへの警戒を要する。",
+      "points": [
+        {
+          "point": "2027年3月期の中間決算において、通期業績目標の上方修正と増配、さらに自己株式取得を同時に発表しており、極めて強い業績トレンドと株主還元姿勢が示されている。",
+          "evidence": "disclosures(2026-11-13 通期業績目標の修正および期末配当予想の修正について、自己株式取得に係る事項の決定に関するお知らせ)"
+        },
+        {
+          "point": "直近のニュースで中小企業向けデジタルサービス「ビズモ」の開始やAI活用の加速、社長による時価総額目標への言及など、既存の銀行業を超えた収益基盤強化への具体策が相次いでいる。",
+          "evidence": "news(2026-12-17 MUFG、中小企業向けデジタルサービス開始、三菱UFJがAI活用を加速、時価総額「世界トップ5」への道筋)"
+        },
+        {
+          "point": "四半期ベースの純利益が8,000億円規模で安定しており、通期計画2兆4,272億円に対して進捗は極めて良好である。",
+          "evidence": "fundamentals.earnings_trend.quarterly(2026-09期 net_income_oku_jpy=8215, 2026-06期 net_income_oku_jpy=8094)"
+        },
+        {
+          "point": "日銀短観での業況判断DI改善やPMIの拡大に加え、国内10年債利回りが2.6%台と高い水準にあることは、利ざや改善を通じた銀行業の収益環境にプラスに働く。",
+          "evidence": "macro.boj.tankan(12月大企業全産業DI=32.0), macro.rates.jgb_10y_percent(2.614), macro.japan_pmi.manufacturing(12月=54.8)"
+        }
+      ],
+      "cautions": [
+        "本日（12/17〜18）は日銀金融政策決定会合の当日であり、政策内容次第で円利回りや為替が急変動し、株価が大きく揺さぶられるイベントリスクがある。",
+        "市場全体（TOPIX）が25日移動平均線を下回り、機械的な判定でデフレ傾向（downtrend）にあるため、地合いに引きずられるリスクがある。",
+        "予想PER（19.6倍）が実績PER（12.2倍）を大きく上回っており、市場が将来的な利益成長の鈍化、あるいは一過性利益の剥落を警戒している可能性がある。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "(株)三菱ＵＦＪフィナンシャル・グループ【MUFG】：株価・株式情報 - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fb09UZ016WWhiUVBjc0RvWFltWjhxVkhJbkpyOEhKLXMzR2JuMk0wY1MybnpuUWNldldDSTJMak1rZV83N2JYNGFMWktSU3M?oc=5",
+        "published": "Wed, 16 Dec 2026 15:15:45 GMT",
+        "publisher": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "日経平均、前場に一時1100円高 AI・半導体株に海外マネー殺到 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQndCekI1ZkVBMHBXemtqdmxFNk5WcXhNTl8wZ0t0NV9OZXd2c1hWd2RXQVRhYVJYQzh6NmFRaTFsVXUzbDhOTTltSnlKc3I5eGxqeVpUZENob3VJM191U2tia3hfWFNKb2x6OThhMFNsajRX?oc=5",
+        "published": "Thu, 17 Dec 2026 01:45:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      },
+      {
+        "title": "ＭＵＦＧ、中小企業向けデジタルサービス開始 「法人営業変える取組」 - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdGVqcGN5YWRHTFBmWlBTdzUzakRuTkJyZEV5WHRFT3JaYS1UN1ZWV1J2RFNqeFlEZ3FSbl9vNWxLMDAwdTdyckM1Q2dpQUs2azV5MzdPNVJrZlg5S3lxTVlwcktGTlRxUVJ5eGF0RlJ4dzNNN2dFWnNyUXYtdUhCM2dsWmlWaWJWMlV0SllkLXNGZw?oc=5",
+        "published": "Thu, 17 Dec 2026 01:50:43 GMT",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "【3メガバンク対決】みずほの絶好調決算に潜む“金利ある世界”の死角、三菱UFJ・三井住友との「預金調達力」を徹底比較 - ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43bzJIU2lrTkEwQnZYT2ppZ0J3RV83ZnE2Z0ZNTGJxaEttRG9kcnpTV1c5OFFTYllZX09BWk5CTjdtd0w0ZC0yMGhRTlM?oc=5",
+        "published": "Wed, 16 Dec 2026 19:25:00 GMT",
+        "publisher": "ダイヤモンド・オンライン"
+      },
+      {
+        "title": "米大手、松尾研究所とも連携し、三菱UFJがAI活用を加速！ - 財界オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zM2RnNHlqVGhwTS1hUEtjaWNCSVJiNGdUMG5vVWJ5Q2hLY0h3anpSb0xqczlvd2hLM0p0T0dkOGFzc2xKeHBCcXFzX0U0VzVtRFc4aQ?oc=5",
+        "published": "Wed, 16 Dec 2026 22:00:38 GMT",
+        "publisher": "財界オンライン"
+      },
+      {
+        "title": "MUFG、「ビズモ」27年1月に始動 法人向けデジタルサービス - ニッキンONLINE",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEcGtzVkZzVDFDV0M1TF8tSG9Rb0dpbVlfY3gtQ2hfVlJhMGtLTFdobXdGc0FfZUlNa09GYjBrOTVNUnFiNDhTMlBwMXdUMGlWR0E0MWd3?oc=5",
+        "published": "Thu, 17 Dec 2026 01:57:00 GMT",
+        "publisher": "ニッキンONLINE"
+      },
+      {
+        "title": "ＭＵＦＧ、中小企業向けデジタルサービス開始 「法人営業変える取組」 - Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhR3d3eEUxcENPaGc5MHlxYUxwc3ExQ2tSa2tYVzRNREg2RTVleFpwWDZLOXBOdnR6WENISmtPV3NtVWhBX012RkZQQzhCMHZaTUdlb1BLY0ptcE1qb1VxaGVFRlEwcG5FQWVWdDhn?oc=5",
+        "published": "Thu, 17 Dec 2026 01:50:24 GMT",
+        "publisher": "Infoseek"
+      },
+      {
+        "title": "米国株式市場は反発、ハイテクが回復 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOek9pbzlGU29uVWFSazdleFExTFNoRUZDeTdsOHhyc042VHkwU2hVN0Zici00di02cXc0dTMxVGNOcFM4cVlxdktxX282V2RwLVFUT2wtX05wVkcxQlJCWjhWclNKbnBhZ2RFUFlJSDFiOXo5RW9xVHlaWWRUSkk4cDdHSUcwZ3VwYUp6VtIBjAFBVV95cUxOek9pbzlGU29uVWFSazdleFExTFNoRUZDeTdsOHhyc042VHkwU2hVN0Zici00di02cXc0dTMxVGNOcFM4cVlxdktxX282V2RwLVFUT2wtX05wVkcxQlJCWjhWclNKbnBhZ2RFUFlJSDFiOXo5RW9xVHlaWWRUSkk4cDdHSUcwZ3VwYUp6Vg?oc=5",
+        "published": "Wed, 16 Dec 2026 23:08:00 GMT",
+        "publisher": "ｄメニューニュース"
+      },
+      {
+        "title": "三菱UFJFG半沢社長が明言、時価総額「世界トップ5」への道筋付ける・SOMPOでトップ交代…奥村CEOが在任わずか3年で身を引いた「けじめ」・不祥事続発の共同通信が「緊急全社部長会」を招集 - ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vemFHOXJYRkVVY3phVVBvcWhBRnFwcXlvaEdiMG9VYzA3eFFGVkt5V1AwNTVkUlJIalRnTk5YamE1U1JaWkJmeXE3ZEI?oc=5",
+        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "publisher": "ダイヤモンド・オンライン"
+      },
+      {
+        "title": "東証続落　終値は165円安　値ごろ感のある銘柄買い戻しも　金利低下で三菱UFJは下落 - イザ！",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UYnNUbm1pa1JmM2hHSlE1anZ2TmFub2ZMY0pxblRkQWtVTVQzTklDc2VWNXFKZXNid1h5UVM1dEVMUXpYMmVUTGQ5WUJCbjYzTmdSQzk4R0tjS3dSM2dNNktuWTBJYTAwNFlCVFhUTF80bDNr0gGIAUFVX3lxTE9xbTBNQWtHZzhyUjY2NlE0Q01ieXFSem8wTElGRHpFd0p1S3gtNURwUUI0YUVyWGlnaW1YWVVQX2d6WHRwd3hTYmJRRkpuR1dRbE51ZXV2Q2l4MlFac1RqMU43UVNKWHU4ZDRJQ19TVDh5UXVaRURtcXNMdjlnSTFQNUhjRDkxX0U?oc=5",
+        "published": "Wed, 16 Dec 2026 07:24:28 GMT",
+        "publisher": "イザ！"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590073.pdf",
+        "date": "2026-12-01 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112577371.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "通期業績目標の修正および期末配当予想の修正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578527.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "自己株式取得に係る事項の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113578582.pdf",
+        "date": "2026-11-13 16:15:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期 自己資本比率について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260814520300.pdf",
+        "date": "2026-08-14 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕（連結）（公認会計士又は監査法人による期中レビューの完了）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510381.pdf",
+        "date": "2026-08-06 16:00:00"
+      },
+      {
+        "title": "2027年3月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260731505851.pdf",
+        "date": "2026-08-03 16:00:00"
+      },
+      {
+        "title": "2026年3月期 決算短信（連結）＜米国会計基準＞",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260707588680.pdf",
+        "date": "2026-07-07 10:00:00"
+      },
+      {
+        "title": "自己株式の取得状況および取得終了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260626582131.pdf",
+        "date": "2026-06-26 16:00:00"
+      },
+      {
+        "title": "（訂正）「2026年3月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260622576205.pdf",
+        "date": "2026-06-24 16:00:00"
+      }
+    ]
+  }
+}
