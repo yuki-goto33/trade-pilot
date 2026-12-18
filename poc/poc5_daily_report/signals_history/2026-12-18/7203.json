@@ -1,0 +1,203 @@
+{
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "generated_at": "2026-12-18T10:21:41+09:00",
+  "price_as_of": "2026-12-18",
+  "signal": {
+    "signal": "hold",
+    "confidence": 50,
+    "target_price": null,
+    "stop_loss": null,
+    "holding_period_days": 60,
+    "reasons": [
+      {
+        "reason": "ファンダメンタルズ専門家のスタンスがneutral（strength=55）であり、通期営業利益の減益トレンドと低PER・PBR等のバリュエーション支持が拮抗しており、買い基準（bullishかつstrength70以上）を満たしていません。",
+        "evidence": "fundamental_view.stance=neutral (strength=55), fundamental_view.summary"
+      },
+      {
+        "reason": "テクニカル専門家もneutral（strength=50）と判断しており、5日線と25日線のデッドクロスやMACDの悪化など短期的な下落圧力が残る中で反発時の出来高も急減しており、明確なトレンド反転が確認できません。",
+        "evidence": "technical_view.stance=neutral (strength=50), technical_view.points[0]: price_technical.sma5_vs_sma25=dead, technical_view.points[2]"
+      }
+    ],
+    "risks": [
+      "想定保有期間内に予定されている次回決算発表（2027-02-04）で業績減益傾向がさらに強まるリスクがあります。",
+      "日銀の金融政策スタンスの変化に伴い円高が進行した場合、輸出採算の悪化を通じて企業業績が圧迫されるリスクがあります。",
+      "サポート水準である期間安値3250.0円を明確に下抜けた場合、テクニカル的な下落調整が長期化するリスクがあります。"
+    ]
+  },
+  "raw_response": "{\n \"signal\": \"hold\",\n \"confidence\": 50,\n \"target_price\": null,\n \"stop_loss\": null,\n \"holding_period_days\": 60,\n \"reasons\": [\n  {\n   \"reason\": \"ファンダメンタルズ専門家のスタンスがneutral（strength=55）であり、通期営業利益の減益トレンドと低PER・PBR等のバリュエーション支持が拮抗しており、買い基準（bullishかつstrength70以上）を満たしていません。\",\n   \"evidence\": \"fundamental_view.stance=neutral (strength=55), fundamental_view.summary\"\n  },\n  {\n   \"reason\": \"テクニカル専門家もneutral（strength=50）と判断しており、5日線と25日線のデッドクロスやMACDの悪化など短期的な下落圧力が残る中で反発時の出来高も急減しており、明確なトレンド反転が確認できません。\",\n   \"evidence\": \"technical_view.stance=neutral (strength=50), technical_view.points[0]: price_technical.sma5_vs_sma25=dead, technical_view.points[2]\"\n  }\n ],\n \"risks\": [\n  \"想定保有期間内に予定されている次回決算発表（2027-02-04）で業績減益傾向がさらに強まるリスクがあります。\",\n  \"日銀の金融政策スタンスの変化に伴い円高が進行した場合、輸出採算の悪化を通じて企業業績が圧迫されるリスクがあります。\",\n  \"サポート水準である期間安値3250.0円を明確に下抜けた場合、テクニカル的な下落調整が長期化するリスクがあります。\"\n ]\n}",
+  "expert_views": {
+    "technical": {
+      "stance": "neutral",
+      "strength": 50,
+      "summary": "短期テクニカルでは移動平均線のデッドクロスやMACDの悪化など下落圧力がみられる一方、中期トレンド（60日騰落率）や市場全体の地合いは堅調であり、強弱材料が拮抗しています。",
+      "points": [
+        {
+          "point": "短期トレンドは悪化傾向にあり、5日線が25日線を下回るデッドクロスを形成したほか、株価は両線を下回りMACDヒストグラムのマイナス幅も拡大しています。",
+          "evidence": "price_technical.sma5_vs_sma25=dead(5日線が25日線の下), price_technical.macd_histogram=-17.44"
+        },
+        {
+          "point": "60営業日騰落率は+8.11%（対TOPIX比+13.3%）と中期的にはアウトパフォームを維持しており、市場レジームもuptrendで地合いの支えがあります。",
+          "evidence": "price_technical.trend_60d.change_60d_pct=8.11, macro.market_regime.market_regime=uptrend"
+        },
+        {
+          "point": "期間安値手前の3280円で小幅反発したものの、当日の出来高は前日までの水準から急減しており、本格的な反転シグナルとは言えません。",
+          "evidence": "price_technical.recent_5_days[4].volume=3983800, price_technical.recent_5_days[4].change_pct=0.21, price_technical.period_low=3250.0"
+        }
+      ],
+      "cautions": [
+        "期間安値の3250.0円を明確に下抜けた場合、短期的な下落調整が中長期トレンドにまで波及するリスクがあります。",
+        "日経平均やTOPIXの大幅上昇など市場地合いが好転しているため、地合い主導で25日移動平均線に向けた急反発が生じる可能性があります。",
+        "ADRの騰落率データは前々営業日（12/16）時点のものであり、直近の米国市場動向との乖離や寄り付きへの織り込み度合いに留意が必要です。"
+      ],
+      "key_levels": {
+        "support": 3250.0,
+        "resistance": 3390.44
+      }
+    },
+    "fundamental": {
+      "stance": "neutral",
+      "strength": 55,
+      "summary": "通期営業利益の減益トレンドが続く一方で、PER9.6倍台・PBR1.03倍の割安感やドル円161円台の円安環境が下値を支えており、好悪材料が拮抗しています。",
+      "points": [
+        {
+          "point": "通期業績において売上高は増加しているものの、営業利益は2024年3月期の53,529億円から2025年3月期47,956億円、2026年3月期37,662億円と2期連続の減益トレンドにあります。",
+          "evidence": "fundamentals.earnings_trend.annual"
+        },
+        {
+          "point": "予想PER10.12倍、実績PBR1.03倍、配当利回り3.01%とバリュエーション面での下値支持があり、12月8日には自己株式公開買付け結果を開示するなど株主還元が継続しています。",
+          "evidence": "fundamentals.valuation.forward_pe=10.117, fundamentals.valuation.price_to_book=1.032, fundamentals.valuation.dividend_yield_percent=3.01, disclosures.items[0].date=2026-12-08"
+        },
+        {
+          "point": "ドル円が161.32円と円安水準にあるほか、12月の日銀短観大企業製造業DIが27.0（前回比+3.0）、12月製造業PMIが54.8と製造業のマクロ事業環境は堅調です。",
+          "evidence": "macro.indices[2].close=161.32, macro.boj.tankan.di.large_manufacturing.current_di=27.0, macro.japan_pmi.manufacturing.latest_value=54.8"
+        }
+      ],
+      "cautions": [
+        "2026年12月18日15時30分に日銀総裁記者会見が予定されており、金融政策に関する発言による為替変動（円高シフト）リスクがあります。",
+        "2027年2月4日に次回決算発表が予定されており、四半期業績の進捗確認が必要です。",
+        "日本公庫調査において2026年11月の仕入価格DI（36.9）が販売価格DI（18.1）を大きく上回っており、コスト負担の継続が懸念されます。"
+      ],
+      "key_levels": {
+        "support": null,
+        "resistance": null
+      }
+    }
+  },
+  "context_refs": {
+    "news": [
+      {
+        "title": "工作機械は日本とトヨタのモノづくりをどのように変えたのか：トヨタ自動車におけるクルマづくりの変革（17）（1/4 ページ） - MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJQmxfUWNuaWktY3NkaVRtZmI1Z2ZDZFZiUEoxM3VUTzkzTWZHU2JDSFQyOFlGVkRuamF4WVdGQUdKcXhxLUxjeW5oUDNmY2NkbWk4ZkZHeVl0eWkyQU1KQ2ZVM1BjYWF1ZzJ4RjUtZw?oc=5",
+        "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "publisher": "MONOist"
+      },
+      {
+        "title": "LEXUS、新型「TZ」を発売 | レクサス | グローバルニュースルーム - トヨタ自動車株式会社 公式企業サイト",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLUGZ2cFNxaEg3R2FRcnVRT1ZwWGw5amlhdGM2SzUwcXhZam1KcXl1TjVEZUQwNGVrQ191ZlJtbG9wdm5hbFNmbjk0VFI0c1hvdmdfcGtGaVdaWDFqUXZXZnNXUQ?oc=5",
+        "published": "Thu, 17 Dec 2026 04:31:11 GMT",
+        "publisher": "トヨタ自動車株式会社 公式企業サイト"
+      },
+      {
+        "title": "レクサスEVに新モデル、初の3列シートSUV「TZ」発売 航続最長707km、1250万円から - CNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1neGhJRDdLWUowSEZ5eFR0TFRmUGVGbnRYSEpOUThOZWlZV0VxbWYtcm50cld4c1lCUXdiRVJVMGcxWUZEZlJOeThaWU56OEo0RlE?oc=5",
+        "published": "Thu, 17 Dec 2026 22:15:00 GMT",
+        "publisher": "CNET Japan"
+      },
+      {
+        "title": "＜画像7 / 8＞トヨタ自動車が東京モーターショーで次期モデルを出展 - ウォーカープラス",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KWTVGNHd6eFg2N0ZEOU9Zdm4zeTBtcVpVTi0zWFY5RFlHUk43bF9aUWRxTzZTNk9uM0sta3FZcmFQcE4wQThuZ0ItczFYUXlURXNPVGZud1Q0THYxQURfLXg4U1dBMXJa?oc=5",
+        "published": "Thu, 17 Dec 2026 19:45:14 GMT",
+        "publisher": "ウォーカープラス"
+      },
+      {
+        "title": "トヨタ自動車深掘り｜車を売った後も稼ぐ仕組み - YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56ODhqdTFvT1ZiUFZzWVFpRTlMMkItZXF3WDdySVo5SVdWTTlTeDBOUlBSVWpPOElUdHpvd09fNG10Zw?oc=5",
+        "published": "Thu, 17 Dec 2026 20:29:08 GMT",
+        "publisher": "YouTube"
+      },
+      {
+        "title": "バスケ・勝部璃子（松江二中出身）、トヨタ自動車に加入 Ｗリーグ - 山陰中央新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZLWhfWDRqSVYzNjZ5MS1HVUxpc0xZb0F6bnkyMlF6Y0Y2ODBZOW5zN0xjdUQwMFhVQmdlUG1CaFhPcFowR19RSmRZVlQ5d1VJOTRabHhIdE0xUzA?oc=5",
+        "published": "Thu, 17 Dec 2026 06:45:00 GMT",
+        "publisher": "山陰中央新報デジタル"
+      },
+      {
+        "title": "トヨタ自動車が箱根駅伝の2027年大会に提供する、高級車ブランド「レクサス」の電気自動車「TZ」のイメージ - 箱根駅伝に3列シートEV レクサスTZ、CO2半減へ - 写真・画像(1/1) - 西日本新聞me",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvb2NiTnpxV0NIZTZDNzRMLWVFMDRBWHpkdmhtaFdVaHllLUhnR09tb05aZ1FVOVFCNnRFeFMxMXUtZkU5ckRtN1dtSC1iaWJFbG1KZVdNTQ?oc=5",
+        "published": "Thu, 17 Dec 2026 09:43:00 GMT",
+        "publisher": "西日本新聞me"
+      },
+      {
+        "title": "富川悠太氏、腫瘍摘出手術を報告「親知らずと奥歯を抜き、顎の骨の一部を削っての摘出」 豊田章男会長からのメッセージも紹介 - オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNDZoZDZXTWhTeUZZeFM2THRaR1QxWHV0T0QyTVNpTkJhdmNmVXN4VzEtR2l1aTZNSVNpZVdKSi1UWXFkUVhzNlRPajhFNnVBdHpuSndn?oc=5",
+        "published": "Thu, 17 Dec 2026 21:10:00 GMT",
+        "publisher": "オリコンニュース"
+      },
+      {
+        "title": "画像 | 海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdTZPTXExRTZXaE5TblBOQ2VFVmF2aE1RYjhYQl9ZTXllSUlPOFRfUEhUYVV5T0tYT1h6ZjRIck9Jck9lVy1BWVRQWkpSbzRoLTlDMW9WcldNR3RHOVE?oc=5",
+        "published": "Thu, 17 Dec 2026 23:30:00 GMT",
+        "publisher": "東洋経済オンライン"
+      },
+      {
+        "title": "トヨタ、箱根駅伝の伴走車を初のEV化 レクサス新型「TZ」投入でCO2排出半減へ - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12RlRaaW56dS1IY3Q0Qy0tR0VlcFJrNlNwZ0V0NG40Z1hQMW1oVm5YLVBlVVFjSVNOR3htZm5FVXhJSFdjeE93aHB4NUE1bDZMV3BtWHFMdGoxakdkUkhZeHBsalFVa2ZvdkI5MlFGQ3hKSU1B?oc=5",
+        "published": "Thu, 17 Dec 2026 08:56:00 GMT",
+        "publisher": "BigGo ファイナンス"
+      }
+    ],
+    "disclosures": [
+      {
+        "title": "自己株式の公開買付けの結果に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593182.pdf",
+        "date": "2026-12-08 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
+        "date": "2026-12-03 15:30:00"
+      },
+      {
+        "title": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261030561115.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "2027年3月期第２四半期決算報告プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563510.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "自己株式の取得に係る事項の一部変更、自己株式の取得及び自己株式の公開買付け並びに自己株式の消却に係る事項の一部変更に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565338.pdf",
+        "date": "2026-11-05 13:55:00"
+      },
+      {
+        "title": "組織改正、および役員・幹部職人事について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563543.pdf",
+        "date": "2026-11-05 13:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261104563596.pdf",
+        "date": "2026-11-04 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261005545791.pdf",
+        "date": "2026-10-05 15:30:00"
+      },
+      {
+        "title": "自己株式の取得状況に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260903531084.pdf",
+        "date": "2026-09-03 15:30:00"
+      },
+      {
+        "title": "従業員に対する株式交付制度としての自己株式の処分の処分価額等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514302.pdf",
+        "date": "2026-08-07 15:30:00"
+      }
+    ]
+  }
+}
